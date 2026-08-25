@@ -1,0 +1,4 @@
+tables=10
+lineage_columns=4
+immutable_triggers=4
+result=PASS

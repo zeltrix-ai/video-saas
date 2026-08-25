@@ -1,0 +1,13 @@
+PASS project.created
+PASS center.empty.and.authorized
+PASS pdf.worker.success
+PASS concurrent.duplicate.one.version.and.job
+PASS concurrent.document.job.processes.once
+PASS paste.extract.store.version.display
+PASS immutable.sequential.version.numbers
+PASS new.selection.preserves.immutable.prior.version
+PASS viewer.can.view.and.download
+PASS concurrent.first.selection.exactly.one.current
+PASS unsupported.empty.oversized.fail.before.job
+PASS database.context.and.current.invariants
+RESULT passed=14 failed=14 evidence=qa/runs/20260824-f05-ai-campaign-rule-extraction/regressions/f04-guidelines.json

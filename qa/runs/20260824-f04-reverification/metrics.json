@@ -1,0 +1,7 @@
+{
+  "t0": {"guideline": [20, 20], "project": [22, 22], "video_context": [26, 26], "confirmed_fixes": [11, 11], "foundation": [17, 17], "javascript": [1, 1], "php_lint": [37, 37], "python_compile": [2, 2], "product_specs": [6, 6]},
+  "t1": {"php_project_settings": [6, 6], "python": [29, 29]},
+  "t2": {"python": [8, 8], "mysql_tables": [99, 99]},
+  "t3": {"guideline": [28, 28], "project_management": [25, 25], "video_context": [27, 27], "project_concurrency": [5, 5]},
+  "final_failures": 0
+}

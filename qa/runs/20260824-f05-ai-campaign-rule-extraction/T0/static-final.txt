@@ -1,0 +1,15 @@
+PASS frozen manifest checksum
+PASS frozen candidate manifest checksum
+PASS one-variable policy comparison
+PASS six deterministic document cases
+PASS pinned Qwen digest
+PASS strict model schema
+PASS untrusted delimiters
+PASS exact server context
+PASS immutable storage tables
+PASS f58 job type
+PASS proposals are not confirmed rules
+PASS safe retry and cancel UI
+PASS authorization route
+PASS no model executable dispatch
+RESULT passed=14 failed=0

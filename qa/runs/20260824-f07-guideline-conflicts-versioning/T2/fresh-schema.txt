@@ -1,0 +1,4 @@
+tables=5
+scope_columns=5
+immutable_triggers=10
+result=PASS

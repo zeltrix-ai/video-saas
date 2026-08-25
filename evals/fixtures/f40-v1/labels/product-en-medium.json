@@ -1,0 +1,1 @@
+{"schema_version":"f40-label.v1","case_id":"product-en-medium","expected":{"duration_ms":60000,"duration_tolerance_ms":100,"orientation":"landscape","has_video":true,"has_audio":true,"no_good_clip":false},"approved_moments":[{"start_ms":5000,"end_ms":25000,"grade":2}]}

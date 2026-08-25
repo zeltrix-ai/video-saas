@@ -1,0 +1,27 @@
+{
+  "objective": "Promote the full YouTube video by extracting high-value, emotionally resonant, and instructional moments.",
+  "primary_niche": "14 sub-niches | 4. YouTube Long-Form Channels | 13 sub-niches | Niche / user type: Tutorial/how-to channels",
+  "sub_niche": "Tutorial/how-to channels",
+  "confidence": 0.95,
+  "alternative_niches": [
+    "7 sub-niches | 15. Technology, Products & Reviews | 8 sub-niches | Niche / user type: AI/software creators",
+    "11 sub-niches | 6. Business, Marketing & Sales | 13 sub-niches | Niche / user type: Product demos"
+  ],
+  "evidence": [
+    "Structured step-by-step tutorial format with numbered steps and timestamps.",
+    "Host demonstrates a process to build a Shopify store using free tools.",
+    "Recurring activities include screen shows, procedure steps, and budget/time constraints.",
+    "Emotional tone includes excitement, confidence, and humor.",
+    "Strong candidate for 'before/after' moment and 'result' clipping.",
+    "AI signals: Screen/UI + speech + procedure segmentation + action recognition."
+  ],
+  "recommended_clip_strategy": "Extract key build steps, before/after transformations, and host’s enthusiastic reactions. Prioritize moments where the host highlights the final live store or celebrates the outcome. Also include quick cuts of tool interfaces and budget milestones to reinforce value proposition.",
+  "ideal_clip_duration_seconds": 30,
+  "signals_to_prioritize": [
+    "Procedure segmentation + action recognition",
+    "Screen/UI + speech",
+    "Object/state change + milestone detection",
+    "Emotional cues (excitement, confidence)",
+    "Before/after visual contrast"
+  ]
+}

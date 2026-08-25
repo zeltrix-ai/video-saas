@@ -1,0 +1,12 @@
+PASS frozen F06 manifest
+PASS immutable confirmation schema
+PASS canonical schema update/delete immutability
+PASS fail-closed state and concurrency
+PASS authorization boundary
+PASS no model-generated executable dispatch
+PASS exact active generation snapshot
+PASS proposal/confirmed UI boundary
+PASS review states and explicit uncertainty UI
+PASS responsive review UI
+PASS catalog evidence status
+RESULT passed=11 failed=0

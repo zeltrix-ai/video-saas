@@ -1,0 +1,44 @@
+{
+  "schema_version": "f05-browser-verification.v1",
+  "verified_at": "2026-08-24T13:38:00Z",
+  "tool": "in-app browser",
+  "url": "http://127.0.0.1:4173",
+  "fixture_context": {
+    "project_id": 159,
+    "guideline_version_id": 263,
+    "proposal_batch_id": 1,
+    "processing_job_id": 440
+  },
+  "workflow": {
+    "readable_guideline_visible": true,
+    "extraction_action_visible": true,
+    "authoritative_job_status": "succeeded",
+    "job_progress_percent": 100,
+    "proposal_cards": 4,
+    "category_wording_applicability_evidence_quote_confidence_visible": true,
+    "uncertainty_conflict_inferred_labels_supported": true,
+    "not_active_boundary_visible": true,
+    "enforceable_rule_count": 0,
+    "future_f06_explanation_visible": true
+  },
+  "mobile": {
+    "requested_viewport": "390x844",
+    "client_width_px": 375,
+    "body_scroll_width_px": 375,
+    "horizontal_overflow": false,
+    "proposal_card_width_px": 242,
+    "minimum_action_height_px": 44
+  },
+  "desktop": {
+    "client_width_px": 1265,
+    "body_scroll_width_px": 1265,
+    "horizontal_overflow": false,
+    "proposal_card_width_px": 394
+  },
+  "console": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "passed": 12,
+  "failed": 0
+}

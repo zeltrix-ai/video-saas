@@ -1,0 +1,46 @@
+{
+  "schema_version": "f41-quality-evidence-envelope.v1",
+  "evidence_id": "f41-known-pass",
+  "feature_id": "F41",
+  "change_type": "backend_media",
+  "target_status": "implemented",
+  "started_at": "2026-08-23T21:47:00Z",
+  "completed_at": "2026-08-23T21:48:00Z",
+  "frozen_inputs": {
+    "manifest_path": "evals/manifests/f40-multi-niche-v1.json",
+    "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+    "registry_sha256": "16E7717DC179AE8895BCA355F1519F7920147EE8C5B47AF4D7A6C4C3D7C2AA09"
+  },
+  "tiers": {
+    "T0": {"status": "pass", "artifact_ids": ["validation-report"]},
+    "T1": {"status": "pass", "artifact_ids": ["validation-report"]},
+    "T2": {"status": "pass", "artifact_ids": ["validation-report"]},
+    "T3": {"status": "pass", "artifact_ids": ["evaluation-result"]}
+  },
+  "metrics": {
+    "schema_valid_rate": 1.0,
+    "artifact_link_valid_rate": 1.0,
+    "critical_regression_count": 0,
+    "quality": {"pass_rate": 1.0, "mean_score": 0.9},
+    "failure_slices": [],
+    "latency_ms": {"p50": 50.0, "p95": 80.0, "p99": 90.0},
+    "peak_memory_bytes": 2000000,
+    "cost_usd": 0.0
+  },
+  "human_review": {
+    "required": false,
+    "status": "not_required",
+    "artifact_id": null,
+    "reviewer_ids": []
+  },
+  "rollback_target": {
+    "path": "qa/runs/20260824-f41-quality-release-gates/database-pre-slice.sql",
+    "sha256": "1CE641F5A6B22BEBBA0C92B414F31F883AFB08972F28BEA3808C27BC4FE1866F"
+  },
+  "artifacts": [
+    {"artifact_id": "validation-report", "path": "tests/fixtures/f41/known-pass-artifact.json", "sha256": "DED5C75F81EF833C8B27F0105734478EF1322150DF79EA43E2B1F54F32D32D2F"},
+    {"artifact_id": "comparison-report", "path": "tests/fixtures/f41/known-pass-artifact.json", "sha256": "DED5C75F81EF833C8B27F0105734478EF1322150DF79EA43E2B1F54F32D32D2F"},
+    {"artifact_id": "artifact-audit", "path": "tests/fixtures/f41/known-pass-artifact.json", "sha256": "DED5C75F81EF833C8B27F0105734478EF1322150DF79EA43E2B1F54F32D32D2F"},
+    {"artifact_id": "evaluation-result", "path": "tests/fixtures/f41/known-pass-artifact.json", "sha256": "DED5C75F81EF833C8B27F0105734478EF1322150DF79EA43E2B1F54F32D32D2F"}
+  ]
+}

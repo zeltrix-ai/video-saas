@@ -1,0 +1,17 @@
+{
+  "run_id": "20260824-f41-quality-release-gates",
+  "feature": "F41",
+  "result": "pass",
+  "promotion": "implemented",
+  "production_ready": false,
+  "evaluated_quality": false,
+  "registry_sha256": "16E7717DC179AE8895BCA355F1519F7920147EE8C5B47AF4D7A6C4C3D7C2AA09",
+  "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+  "required_tiers": ["T0", "T1", "T2", "T3"],
+  "passed_tiers": ["T0", "T1", "T2", "T3"],
+  "failed_final_assertions": 0,
+  "skipped": 0,
+  "t5_available": false,
+  "t6_available": false,
+  "rollback": "database-pre-slice.sql"
+}

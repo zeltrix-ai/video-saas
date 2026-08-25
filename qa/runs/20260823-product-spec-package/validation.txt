@@ -1,0 +1,19 @@
+Command: powershell -File scripts/validate_product_specs.ps1
+
+PASS: 59 unique manifest features (F01-F59).
+PASS: 59 specification files with all required sections.
+PASS: spec titles, domains, statuses, catalog rows, links, and roadmap phases match the manifest.
+PASS: 59 catalog rows and 59 roadmap entries, each exactly once.
+PASS: all local Markdown links resolve and all Fxx references are known.
+PASS: explicitly excluded product features are absent from the manifest.
+
+Manifest parse:
+product=takeclipps
+as_of=2026-08-23
+feature_count=59
+
+Package count at validation:
+feature_specifications=59
+markdown_files_under_docs_product=70
+all_files_under_docs_product=71
+documentation_lines_under_docs_product=2871

@@ -1,0 +1,13 @@
+{
+  "schema_version": "f45-run-metrics.v1",
+  "run_id": "20260824-f45-edit-history-undo",
+  "status": "pass",
+  "tiers": {
+    "T0": {"php": "45/45", "json": "159/159", "powershell": "16/16", "f45_static": "19/19", "d021": "12/12", "catalog_violations": 0, "failed": 0, "skipped": 0},
+    "T1": {"python": "57/57", "php_project": "6/6", "php_f45": "8/8", "total": "71/71", "failed": 0, "skipped": 0},
+    "T2": {"python": "15/15", "php_database": "10/10", "mysql_tables": "105/105", "fresh_schema_tables": 104, "failed": 0, "skipped": 0},
+    "T3": {"f45": "19/19", "f58": "16/16", "f37_core": "27/27", "guidelines": "28/28", "project_management": "25/25", "project_concurrency": "5/5", "f41": "8/8", "total": "128/128", "browser_console_errors": 0, "failed": 0, "skipped": 0}
+  },
+  "higher_tiers": {"T5": "unavailable", "T6": "unavailable"},
+  "promotion": "implemented"
+}

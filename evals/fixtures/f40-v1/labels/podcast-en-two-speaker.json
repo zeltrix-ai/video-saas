@@ -1,0 +1,1 @@
+{"schema_version":"f40-label.v1","case_id":"podcast-en-two-speaker","expected":{"duration_ms":12000,"duration_tolerance_ms":100,"orientation":"square","has_video":true,"has_audio":true,"no_good_clip":false},"approved_moments":[{"start_ms":1000,"end_ms":8000,"grade":2}]}

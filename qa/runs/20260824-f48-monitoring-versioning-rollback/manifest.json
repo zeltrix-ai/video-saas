@@ -1,0 +1,26 @@
+{
+  "schema_version": "takeclipps-frozen-input-manifest.v1",
+  "run_id": "20260824-f48-monitoring-versioning-rollback",
+  "inputs": [
+    {
+      "path": "tests/fixtures/f48/monitoring-cases.v1.json",
+      "sha256": "6441B7CE7566AFA19E53235F6FD33292757CCBB54C393261522B9F7F2D781935"
+    },
+    {
+      "path": "tests/fixtures/f45/edit-history-cases.v1.json",
+      "sha256": "DD6744BEF7FD1BD6D6B1FA21EB7C88BB28060C525EED0975F965DA38054E4F8F"
+    },
+    {
+      "path": "evals/manifests/f40-multi-niche-v1.json",
+      "sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E"
+    }
+  ],
+  "baseline_database": {
+    "path": "qa/runs/20260824-f48-monitoring-versioning-rollback/baseline/clip_saas-pre-f48.sql",
+    "sha256": "5F3B8B90DA4AEA62961C78B91E2660360C46BCD565758D12B405FC3EF1163716"
+  },
+  "promoted_evidence_index": {
+    "path": "qa/feature-evidence/feature-evidence-index.v6.json",
+    "sha256": "C35BF5E46BFFED329C28D9681EED1B3A5B29F20D3BD2206FA31C06D1AFECAA23"
+  }
+}

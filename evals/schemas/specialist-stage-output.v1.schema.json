@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://takeclipps.local/schemas/specialist-stage-output.v1.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "stage_key", "status", "evidence_status", "context", "input_hash", "cache_key", "component", "output", "failure"],
+  "properties": {
+    "schema_version": {"const": "specialist-stage-output.v1"}, "stage_key": {"type": "string"},
+    "status": {"enum": ["succeeded", "failed", "skipped", "cached"]},
+    "evidence_status": {"enum": ["complete", "partial", "unavailable"]},
+    "context": {"type": "object"}, "input_hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "cache_key": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "component": {"type": "object"}, "output": {"type": ["object", "null"]},
+    "failure": {"type": ["object", "null"]}
+  }
+}

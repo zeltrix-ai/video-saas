@@ -1,0 +1,48 @@
+{
+  "schema_version": "f45-edit-history-fixtures.v1",
+  "status": "frozen",
+  "context": {
+    "workspace_id": 101,
+    "project_id": 202,
+    "video_id": 303,
+    "clip_candidate_id": 404,
+    "guideline_version_id": null,
+    "generation_run_id": 505,
+    "processing_job_id": 606,
+    "project_defaults_revision": 7,
+    "policy_version_id": null
+  },
+  "states": {
+    "root": {
+      "source_start_ms": 1000,
+      "source_end_ms": 5000,
+      "hook_text": "Original grounded hook",
+      "captions_enabled": true,
+      "caption_style_id": 1,
+      "caption_placement": "auto",
+      "source_text_policy": "auto",
+      "caption_cues": [],
+      "reframe_mode": "auto",
+      "music_asset_id": null,
+      "music_mix_percent": 20,
+      "speech_ducking_enabled": true,
+      "beat_sync_strength": "balanced"
+    },
+    "manual": {
+      "source_start_ms": 1200,
+      "source_end_ms": 5000,
+      "hook_text": "Revised grounded hook",
+      "captions_enabled": true,
+      "caption_style_id": 1,
+      "caption_placement": "auto",
+      "source_text_policy": "auto",
+      "caption_cues": [],
+      "reframe_mode": "face",
+      "music_asset_id": null,
+      "music_mix_percent": 20,
+      "speech_ducking_enabled": true,
+      "beat_sync_strength": "balanced"
+    }
+  },
+  "locks": ["captions", "music"]
+}

@@ -1,0 +1,5 @@
+No syntax errors detected in web/src/CampaignRuleService.php
+No syntax errors detected in web/src/JobService.php
+No syntax errors detected in web/src/bootstrap.php
+No syntax errors detected in web/public/api/campaign-rules.php
+PASS no executable dispatch in F05 boundary

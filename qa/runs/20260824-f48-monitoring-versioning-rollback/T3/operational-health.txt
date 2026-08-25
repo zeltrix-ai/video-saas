@@ -1,0 +1,7 @@
+F48 final operational health
+- PASS: 10/10 F48 tables present.
+- PASS: 4/4 required release_snapshot_id lineage columns present.
+- PASS: zero expired running jobs remained.
+- PASS: initially interrupted test job 316 recovered to succeeded/complete on attempt 3 at 100% progress.
+- PASS: local session API returned HTTP 200.
+- PASS: worker started, drained the remaining deterministic test queue, and returned to its MariaDB wait loop.

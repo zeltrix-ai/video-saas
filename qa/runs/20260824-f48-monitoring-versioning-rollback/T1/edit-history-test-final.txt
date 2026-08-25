@@ -1,0 +1,9 @@
+PASS state boundaries normalize inside source
+PASS affected properties are deterministic and sorted
+PASS unchanged caption state is preserved
+PASS allowlisted locks normalize
+PASS untrusted caller cannot claim repair source
+PASS trusted server path can record repair source
+PASS invalid media bounds fail closed
+PASS state checksum is deterministic
+8/8 edit-history unit checks passed

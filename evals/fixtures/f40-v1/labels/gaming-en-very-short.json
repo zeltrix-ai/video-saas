@@ -1,0 +1,1 @@
+{"schema_version":"f40-label.v1","case_id":"gaming-en-very-short","expected":{"duration_ms":3000,"duration_tolerance_ms":100,"orientation":"landscape","has_video":true,"has_audio":true,"no_good_clip":false},"approved_moments":[{"start_ms":0,"end_ms":3000,"grade":2}]}

@@ -1,0 +1,23 @@
+{
+  "run_id": "20260822-185315-subtitle-alignment-fix",
+  "failure": "Summary captions omitted spoken phrases and appeared out of sync",
+  "fix": "Replace summary captions with all eight exact transcript segments and enforce two-line safe-area layout",
+  "challengers": [
+    {
+      "path": "challenger/video1-new-reasoning-hook-subtitles-fixed.mp4",
+      "sha256": "C979F4EF67E518644D84D7718FF198B91034DB8B89EAB12DE72FCCEB5DC7F056"
+    },
+    {
+      "path": "challenger/video1-new-reasoning-hook-subtitles-fixed-mobile.mp4",
+      "sha256": "65FDDDD07A960ABBA88DA8727F26B151FCEF5FD047D941FBFB1D49321CF46295"
+    }
+  ],
+  "acceptance": {
+    "speech_segments": 8,
+    "caption_segments": 8,
+    "contiguous_timeline": true,
+    "maximum_caption_lines": 2,
+    "visual_safe_area_check": true,
+    "full_decode": true
+  }
+}

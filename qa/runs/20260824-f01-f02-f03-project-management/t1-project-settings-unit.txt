@@ -1,0 +1,7 @@
+PASS video override wins for exactly one field
+PASS non-overridden value remains inherited
+PASS reset immediately resolves the current project default
+PASS duration defaults normalize inside bounds
+PASS invalid duration order fails closed
+PASS generation snapshot is detached from later default mutation
+6/6 project-settings unit checks passed

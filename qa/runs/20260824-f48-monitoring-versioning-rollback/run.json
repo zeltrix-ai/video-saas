@@ -1,0 +1,12 @@
+{
+  "schema_version": "takeclipps-qa-run.v1",
+  "run_id": "20260824-f48-monitoring-versioning-rollback",
+  "feature_ids": ["F48"],
+  "status": "pass",
+  "highest_completed_tier": "T3",
+  "required_gate_failures": 0,
+  "required_gate_skips": 0,
+  "production_ready": false,
+  "evidence_index": "qa/feature-evidence/feature-evidence-index.v6.json",
+  "rollback_target": "qa/runs/20260824-f48-monitoring-versioning-rollback/baseline/clip_saas-pre-f48.sql"
+}

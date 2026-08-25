@@ -1,0 +1,24 @@
+0/23 video-context checks passed
+FAIL schema defines immutable project video identities
+FAIL processing_jobs carries video_id
+FAIL analysis_runs carries video_id
+FAIL generation_runs carries video_id
+FAIL edits carries video_id
+FAIL render_jobs carries video_id
+FAIL new videos default to up to three clips
+FAIL generation snapshot defaults to three clips
+FAIL database enforces the five-clip ceiling
+FAIL upload API creates and returns a video identity
+FAIL generation API resolves exact video context
+FAIL generation jobs support an idempotent request identity
+FAIL candidate queries are video scoped
+FAIL job progress exposes video scope and attempts
+FAIL edits and transcript lookup preserve candidate video scope
+FAIL worker source loader requires exact video_id
+FAIL worker no longer selects the first project source
+FAIL worker transcript reuse is video scoped
+FAIL worker caps requested candidates at five with default three
+FAIL project manager exposes video selection
+FAIL create workflow exposes per-video clip count and warning
+FAIL UI holds and loads exact video selection
+FAIL generation request sends selected video_id

@@ -1,0 +1,25 @@
+{
+  "run_id": "20260823-confirmed-problem-fixes",
+  "baseline_run": "qa/runs/20260823-full-app-audit",
+  "frozen_video_sha256": "A4D751BE823D78A435D36B6F8C8EFD7CD28325267B94A11F0CEDF4FB481ACBF7",
+  "frozen_music_sha256": "CD1261969027B923DA0E862BE0218ADAAE37B29CDCA9056D5EBD41880420BF91",
+  "declared_changes": [
+    "candidate object authorization",
+    "authenticated auth-route exit",
+    "caption confidence and immutable correction",
+    "source-text-aware caption suppression/placement",
+    "small.en ASR provenance and cache invalidation",
+    "accessible deletion dialog"
+  ],
+  "results": {
+    "api": "72/72",
+    "python_tests": "26/26",
+    "confirmed_fix_checks": "11/11",
+    "foundation_checks": "17/17",
+    "php_lint": "28/28",
+    "database_orphans": 0,
+    "browser_errors": 0,
+    "real_fixed_edit_version_id": 18,
+    "real_fixed_output_asset_id": 30
+  }
+}

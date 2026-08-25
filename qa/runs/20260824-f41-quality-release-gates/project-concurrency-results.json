@@ -1,0 +1,39 @@
+{
+  "run_id": "20260824-f01-f02-f03-project-management-local-concurrency",
+  "generated_at": "2026-08-23T21:56:42.3968978Z",
+  "project_id": 88,
+  "video_ids": [
+    102,
+    103,
+    104
+  ],
+  "passed": 5,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "concurrent.empty.create.one.project",
+      "pass": true,
+      "detail": "statuses=201,200;ids=88,88;rows=1"
+    },
+    {
+      "name": "concurrent.upload.one.asset.video",
+      "pass": true,
+      "detail": "statuses=409,201;replay=200;row=1|1|1|completed"
+    },
+    {
+      "name": "concurrent.reorder.optimistic.lock",
+      "pass": true,
+      "detail": "statuses=200,409;ids=104,103,102"
+    },
+    {
+      "name": "concurrent.defaults.one_revision_wins",
+      "pass": true,
+      "detail": "statuses=200,409;revision=2"
+    },
+    {
+      "name": "batch.archive.race.exactly_one_wins",
+      "pass": true,
+      "detail": "statuses=202,409;siblings=104,103,102"
+    }
+  ]
+}

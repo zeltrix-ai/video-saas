@@ -1,0 +1,26 @@
+{
+  "total": 72,
+  "passed": 71,
+  "failed": 1,
+  "failure": {
+    "name": "candidates.cross_user",
+    "actual_status": 200,
+    "expected_status": 404,
+    "returned_candidates": 0
+  },
+  "generation": {
+    "project_id": 10,
+    "candidate_id": 9,
+    "processing_job_id": 17,
+    "terminal_status": "succeeded"
+  },
+  "render": {
+    "processing_job_id": 18,
+    "terminal_status": "succeeded",
+    "output_asset_id": 29,
+    "byte_size": 32229,
+    "duration_ms": 3000,
+    "width_px": 720,
+    "height_px": 1280
+  }
+}

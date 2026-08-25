@@ -1,0 +1,69 @@
+{
+  "schema_version": "f41-feature-evidence-index.v1",
+  "index_id": "takeclipps-feature-evidence",
+  "version": "4.0.0",
+  "status": "frozen",
+  "frozen_at": "2026-08-24T09:07:35Z",
+  "features": [
+    {
+      "feature_id": "F01",
+      "status": "implemented",
+      "passed_tiers": ["T0", "T1", "T2", "T3"],
+      "artifacts": [{"path": "qa/runs/20260824-f01-f02-f03-project-management/REPORT.md", "sha256": "8AA510B65C0A6FCAB098E012EFB6F7563231C506CAD640DA63EA373CB044F8F7"}]
+    },
+    {
+      "feature_id": "F02",
+      "status": "implemented",
+      "passed_tiers": ["T0", "T1", "T2", "T3"],
+      "artifacts": [{"path": "qa/runs/20260824-f01-f02-f03-project-management/REPORT.md", "sha256": "8AA510B65C0A6FCAB098E012EFB6F7563231C506CAD640DA63EA373CB044F8F7"}]
+    },
+    {
+      "feature_id": "F03",
+      "status": "implemented",
+      "passed_tiers": ["T0", "T1", "T2", "T3"],
+      "artifacts": [{"path": "qa/runs/20260824-f01-f02-f03-project-management/REPORT.md", "sha256": "8AA510B65C0A6FCAB098E012EFB6F7563231C506CAD640DA63EA373CB044F8F7"}]
+    },
+    {
+      "feature_id": "F04",
+      "status": "implemented",
+      "passed_tiers": ["T0", "T1", "T2", "T3"],
+      "artifacts": [{"path": "qa/runs/20260824-f04-guideline-center/REPORT.md", "sha256": "7C6A8DC88EA7D118906F2292EB629BF4AE35B5BC9FC8DDEA9BCFFB0E3BBABC7C"}]
+    },
+    {
+      "feature_id": "F12",
+      "status": "implemented",
+      "passed_tiers": ["T0", "T1", "T2", "T3"],
+      "artifacts": [{"path": "qa/runs/20260823-f02-f12-f37-f58-slice/REPORT.md", "sha256": "3C898CB716C1ADC5358E2F94A3F4D0B960FD51E2484B66BD08490E3C68DBED92"}]
+    },
+    {
+      "feature_id": "F40",
+      "status": "implemented",
+      "passed_tiers": ["T0", "T1", "T2", "T3"],
+      "artifacts": [{"path": "qa/runs/20260824-f40-frozen-evaluation/REPORT.md", "sha256": "13B8C0DD0769D6666D78FECBA4FC3EE90F949665E6BE1352FFBDC52BEB01A1BF"}]
+    },
+    {
+      "feature_id": "F41",
+      "status": "implemented",
+      "passed_tiers": ["T0", "T1", "T2", "T3"],
+      "artifacts": [
+        {"path": "qa/runs/20260824-f41-quality-release-gates/promotion-decision.json", "sha256": "8B3C4AEDEBFFB1A79E214DDE3EA8A2C42F7EF7181AC1F271348B663D0EA3FEBB"},
+        {"path": "qa/runs/20260824-f41-quality-release-gates/t3-results.json", "sha256": "748D485046609FBD680318030AB6ADDF3EAE98C98C77273B567BD97D35FB660A"}
+      ]
+    },
+    {
+      "feature_id": "F45",
+      "status": "implemented",
+      "passed_tiers": ["T0", "T1", "T2", "T3"],
+      "artifacts": [
+        {"path": "qa/runs/20260824-f45-edit-history-undo/T3/results-final.json", "sha256": "0D3ADC67F26DA1669A4BD154EA55B82D1561028EBC67527E5137022087AD128C"},
+        {"path": "qa/runs/20260824-f45-edit-history-undo/T3/browser-ui-final.txt", "sha256": "D3758F9BBA915A94F7ADB31BA38728DC0F5B879C386A9EE665E217369BE463F2"}
+      ]
+    },
+    {
+      "feature_id": "F58",
+      "status": "implemented",
+      "passed_tiers": ["T0", "T1", "T2", "T3"],
+      "artifacts": [{"path": "qa/runs/20260824-f58-reliable-job-management/REPORT.md", "sha256": "9700F06D7CD071457E3E2211ABEDBAF14F07207B37CBC8A9DB696CF459043A0D"}]
+    }
+  ]
+}

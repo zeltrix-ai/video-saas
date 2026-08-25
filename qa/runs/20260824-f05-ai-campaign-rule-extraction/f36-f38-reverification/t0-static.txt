@@ -1,0 +1,15 @@
+PASS edit plan schemas exist
+PASS specialist stage schemas exist
+PASS phase12 migration exists
+PASS edit plan persistence exists
+PASS pipeline persistence exists
+PASS bootstrap loads edit plan service
+PASS api exposes preview confirmation execution
+PASS model trusted ids are rejected
+PASS compiler is application owned
+PASS worker uses specialist pipeline contracts
+PASS worker continues to use F58 job authority
+PASS worker never executes model commands
+PASS editor exposes inspectable plan preview
+PASS canonical contracts mark dependency scope
+14/14 F36/F38 static checks passed

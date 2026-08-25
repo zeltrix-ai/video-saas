@@ -1,0 +1,51 @@
+{
+  "schema_version": "edit-plan-fixtures.v1",
+  "source_duration_ms": 60000,
+  "current_edit_version_id": 41,
+  "current_state": {
+    "schema_version": "edit-state.v1",
+    "source_start_ms": 10000,
+    "source_end_ms": 30000,
+    "hook_text": "Original hook",
+    "captions_enabled": true,
+    "caption_style_id": 1,
+    "caption_placement": "bottom",
+    "source_text_policy": "auto",
+    "caption_cues": [],
+    "reframe_mode": "auto",
+    "music_asset_id": null,
+    "music_mix_percent": 20,
+    "speech_ducking_enabled": true,
+    "beat_sync_strength": "balanced"
+  },
+  "valid_proposal": {
+    "schema_version": "edit-plan-proposal.v1",
+    "actions": [
+      {
+        "action_type": "set_hook_text",
+        "scope": "clip",
+        "parameters": {"hook_text": "Three changes that protect your profit"},
+        "reason": "Clarifies the payoff without inventing a result",
+        "evidence": [{"kind": "transcript", "start_ms": 10000, "end_ms": 16000, "reference": "segment:7"}]
+      },
+      {
+        "action_type": "set_caption_placement",
+        "scope": "clip",
+        "parameters": {"placement": "top"},
+        "reason": "Preserves the detected lower-third region",
+        "evidence": [{"kind": "visual", "start_ms": 10000, "end_ms": 30000, "reference": "text-region:2"}]
+      }
+    ],
+    "preserved_properties": ["boundaries", "music", "reframe"],
+    "assumptions": ["The detected lower third remains present for this interval"],
+    "reason": "Move captions away from source text and improve the grounded opening",
+    "confirmation_required": true
+  },
+  "invalid_cases": [
+    {"name": "unknown_action", "mutation": {"action_type": "run_shell"}},
+    {"name": "model_context", "top_level": {"workspace_id": 999}},
+    {"name": "executable_parameter", "parameters": {"command": "ffmpeg -i source.mp4"}},
+    {"name": "invalid_bounds", "action": {"action_type": "set_boundaries", "scope": "interval", "parameters": {"start_ms": -1, "end_ms": 70000}}},
+    {"name": "unknown_field", "top_level": {"surprise": true}}
+  ]
+}

@@ -1,0 +1,12 @@
+param([string]$EvidencePath='E:\Clip SAAS\qa\runs\20260824-f06-user-confirmation-campaign-rules\T2\fresh-schema.txt')
+$ErrorActionPreference='Stop';$mysql='E:\Xamppp\mysql\bin\mysql.exe';$stamp=[DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds();$Database="clip_saas_f06_$stamp";$temp=Join-Path ([IO.Path]::GetTempPath()) "$Database.sql"
+try{
+  if($Database-notmatch'^clip_saas_f06_[0-9]+$'){throw 'Unsafe temporary database name.'}
+  $schema=(Get-Content -Raw -LiteralPath 'database/schema.sql').Replace('CREATE DATABASE IF NOT EXISTS clip_saas',"CREATE DATABASE IF NOT EXISTS $Database").Replace('USE clip_saas;',"USE $Database;")
+  $seed=(Get-Content -Raw -LiteralPath 'database/seed.sql').Replace('USE clip_saas;',"USE $Database;")
+  [IO.File]::WriteAllText($temp,$schema+"`r`n"+$seed,[Text.UTF8Encoding]::new($false));& $mysql -uroot --execute="source $($temp.Replace('\','/'))"
+  if($LASTEXITCODE-ne0){throw 'schema import failed'}
+  $v=@(& $mysql -uroot -N -B $Database -e "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='$Database' AND table_name IN ('campaign_rule_review_drafts','campaign_rule_versions','campaign_rule_version_items','campaign_rule_active_versions','campaign_rule_confirmation_events'); SELECT COUNT(*) FROM information_schema.columns WHERE table_schema='$Database' AND column_name='campaign_rule_version_id' AND table_name IN ('processing_jobs','generation_runs','generation_setting_snapshots'); SELECT COUNT(*) FROM information_schema.triggers WHERE trigger_schema='$Database' AND trigger_name IN ('trg_campaign_rule_versions_immutable','trg_campaign_rule_version_items_immutable','trg_campaign_rule_confirmation_events_immutable','trg_campaign_rule_versions_no_delete','trg_campaign_rule_version_items_no_delete','trg_campaign_rule_confirmation_events_no_delete');"|ForEach-Object{[int]$_})
+  $result="tables=$($v[0])`nsnapshot_columns=$($v[1])`nimmutable_triggers=$($v[2])`nresult=$(if($v[0]-eq5-and$v[1]-eq3-and$v[2]-eq6){'PASS'}else{'FAIL'})";New-Item -ItemType Directory -Force (Split-Path -Parent $EvidencePath)|Out-Null;Set-Content -Encoding utf8 -LiteralPath $EvidencePath -Value $result;$result
+  if($v[0]-ne5-or$v[1]-ne3-or$v[2]-ne6){throw 'F06 clean schema contract failed'}
+}finally{if($Database-match'^clip_saas_f06_[0-9]+$'){& $mysql -uroot -e "DROP DATABASE IF EXISTS $Database"|Out-Null};Remove-Item -LiteralPath $temp -Force -ErrorAction SilentlyContinue}

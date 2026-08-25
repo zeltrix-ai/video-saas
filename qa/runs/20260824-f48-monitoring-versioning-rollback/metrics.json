@@ -1,0 +1,18 @@
+{
+  "schema_version": "takeclipps-qa-metrics.v1",
+  "t0_php_files": 51,
+  "t0_json_files": 265,
+  "t0_static_assertions": 193,
+  "t1_python_tests": 57,
+  "t1_php_checks": 28,
+  "t2_python_tests": 15,
+  "t2_php_checks": 26,
+  "t2_clean_schema_checks": 1,
+  "t3_f48_checks": 13,
+  "t3_regression_checks": 120,
+  "browser_checks": 14,
+  "final_required_failures": 0,
+  "final_required_skips": 0,
+  "t5_available": false,
+  "t6_available": false
+}

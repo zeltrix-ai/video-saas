@@ -1,0 +1,16 @@
+{
+  "t0_static": {"passed": 96, "failed": 0},
+  "php_lint_files": {"passed": 37, "failed": 0},
+  "javascript_syntax_files": {"passed": 1, "failed": 0},
+  "python_compile_files": {"passed": 2, "failed": 0},
+  "t1_php": {"passed": 6, "failed": 0},
+  "t1_python": {"passed": 29, "failed": 0},
+  "t2_python": {"passed": 8, "failed": 0},
+  "t3_f04": {"passed": 28, "failed": 0},
+  "t3_project_regression": {"passed": 25, "failed": 0},
+  "t3_video_context_regression": {"passed": 27, "failed": 0},
+  "t3_concurrency_regression": {"passed": 5, "failed": 0},
+  "fresh_schema": {"tables": 99, "foreign_keys": 196, "guideline_tables": 3},
+  "browser_console": {"warnings": 0, "errors": 0},
+  "mobile": {"width": 390, "height": 844, "horizontal_overflow": false, "minimum_action_height_px": 44}
+}

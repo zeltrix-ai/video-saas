@@ -1,0 +1,12 @@
+{
+  "captured_at": "2026-08-23T21:59:06Z",
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.4",
+  "node": "v24.13.0",
+  "php": "8.2.12",
+  "mariadb": "10.4.32",
+  "pypdf": "6.16.2",
+  "ffprobe": "9.0-full_build-www.gyan.dev",
+  "gpu_required": false,
+  "local_cost_usd": 0.0
+}

@@ -1,0 +1,13 @@
+{
+  "run_id": "20260823-020500-xampp-live-pipeline",
+  "decision": "accept_local_mvp",
+  "tiers": ["T0", "T1", "T2", "T3"],
+  "schema_tables": 86,
+  "unit_tests_passed": 12,
+  "component_tests_passed": 4,
+  "browser_console_errors": 0,
+  "mobile_horizontal_overflow": false,
+  "qwen_live_candidate_valid": true,
+  "render_decode_valid": true,
+  "external_api_cost_usd": 0
+}

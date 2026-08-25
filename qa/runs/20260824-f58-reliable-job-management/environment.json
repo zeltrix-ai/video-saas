@@ -1,0 +1,14 @@
+{
+  "captured_at": "2026-08-24T05:33:32.9220656Z",
+  "os": "Microsoft Windows NT 10.0.26200.0",
+  "machine": "LAPTOP-FRN7FKRH",
+  "python": "Python 3.11.4",
+  "php": "8.2.12",
+  "mariadb": "E:\\Xamppp\\mysql\\bin\\mysql.exe  Ver 15.1 Distrib 10.4.32-MariaDB, for Win64 (AMD64), source revision c4143f909528e3fab0677a28631d10389354c491",
+  "node": "v24.13.0",
+  "ffmpeg": "ffmpeg version 9.0-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "database_tables": 103,
+  "f40_manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+  "f41_registry_sha256": "16E7717DC179AE8895BCA355F1519F7920147EE8C5B47AF4D7A6C4C3D7C2AA09",
+  "f58_fixture_sha256": "F4AC1449656024315C84AE9F13F953D2C7A47BD3D8C4929BB47CF9BE60F9DE40"
+}

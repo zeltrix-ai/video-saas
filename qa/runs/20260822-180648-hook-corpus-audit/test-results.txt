@@ -1,0 +1,4 @@
+T0: Python compilation and JSON parsing passed.
+T1: 7 hook knowledge unit tests passed; 0 failed.
+T2: 4 generated-artifact and frozen-hash component tests passed; 0 failed.
+Determinism: corpus_audit.json, niche_profiles.jsonl, and retrieval_policy.json retained identical SHA-256 hashes across consecutive rebuilds.

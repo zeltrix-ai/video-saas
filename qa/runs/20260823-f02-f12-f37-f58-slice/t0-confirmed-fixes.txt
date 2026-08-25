@@ -1,0 +1,11 @@
+FAIL candidate lookup explicitly authorizes the project
+PASS authenticated auth route exits to Home
+PASS accessible deletion dialog exists
+PASS native deletion prompt is removed
+PASS editor exposes immutable caption corrections
+PASS editor sends source-text and placement policy
+PASS edit API validates caption correction and placement input
+PASS caption schema stores collision policy and outcome
+PASS caption cue confidence is stored
+PASS renderer detects source text before caption burn-in
+PASS ASR defaults to small.en and records model provenance

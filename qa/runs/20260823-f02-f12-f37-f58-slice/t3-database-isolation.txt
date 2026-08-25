@@ -1,0 +1,22 @@
+section	video_id	project_id	media_asset_id	name	sort_order	clip_count_mode	requested_clip_count	status	archived_at
+project_videos	30	27	63	Source C ? Shopify excerpt	0	fixed	5	uploaded	NULL
+project_videos	29	27	62	Source B ? renamed but same identity	1	fixed	5	ready	NULL
+project_videos	28	27	61	Source A ? scene silence	2	fixed	1	archived	2026-08-23 17:44:27.191
+section	processing_job_id	project_id	video_id	request_id	attempts	status_key	stage_key	progress_percent
+job	31	27	29	slice-generate-1787507060319	1	succeeded	complete	100.00
+section	generation_run_id	project_id	video_id	requested_candidate_count	clip_count_mode	status
+generation	17	27	29	5	fixed	succeeded
+section	video_id	type_key	status	run_count
+analysis	29	audio_events	succeeded	1
+analysis	29	shots	succeeded	1
+analysis	29	transcript	succeeded	1
+section	video_id	transcript_id	segment_count
+transcript	29	15	0
+section	clip_candidate_id	video_id	media_asset_id	expected_asset	exact_match
+candidate_source	17	29	62	62	1
+section	edit_id	project_id	video_id	render_job_id	render_project_id	render_video_id	status	storage_key
+edit_render_qa	17	27	29	30	27	29	succeeded	outputs/project-27/video-29/candidate-17-preview.mp4
+section	jobs	analyses	generations	edits	renders
+cross_scope_violations	0	0	0	0	0
+section	videos	generations
+over_limit	0	0

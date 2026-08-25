@@ -1,0 +1,481 @@
+{
+  "schema_version": "1.0",
+  "product": "takeclipps",
+  "as_of": "2026-08-23",
+  "feature_count": 59,
+  "features": [
+    {
+      "id": "F01",
+      "title": "Project Creation and Video Upload",
+      "domain": "project",
+      "phase": "Phase 1",
+      "baseline_status": "partial",
+      "spec": "features/F01-project-creation-upload.md"
+    },
+    {
+      "id": "F02",
+      "title": "Multi-Video Project Manager",
+      "domain": "project",
+      "phase": "Phase 1",
+      "baseline_status": "partial",
+      "spec": "features/F02-multi-video-project-manager.md"
+    },
+    {
+      "id": "F03",
+      "title": "Project Defaults and Video Overrides",
+      "domain": "project",
+      "phase": "Phase 1",
+      "baseline_status": "missing",
+      "spec": "features/F03-project-defaults-video-overrides.md"
+    },
+    {
+      "id": "F04",
+      "title": "Campaign Guideline Center",
+      "domain": "campaign",
+      "phase": "Phase 2",
+      "baseline_status": "missing",
+      "spec": "features/F04-campaign-guideline-center.md"
+    },
+    {
+      "id": "F05",
+      "title": "AI Campaign Rule Extraction",
+      "domain": "campaign",
+      "phase": "Phase 2",
+      "baseline_status": "missing",
+      "spec": "features/F05-ai-campaign-rule-extraction.md"
+    },
+    {
+      "id": "F06",
+      "title": "User Confirmation of Campaign Rules",
+      "domain": "campaign",
+      "phase": "Phase 2",
+      "baseline_status": "missing",
+      "spec": "features/F06-user-confirmation-campaign-rules.md"
+    },
+    {
+      "id": "F07",
+      "title": "Guideline Conflicts and Versioning",
+      "domain": "campaign",
+      "phase": "Phase 2",
+      "baseline_status": "missing",
+      "spec": "features/F07-guideline-conflicts-versioning.md"
+    },
+    {
+      "id": "F08",
+      "title": "AI Video Map",
+      "domain": "understanding",
+      "phase": "Phase 2",
+      "baseline_status": "partial",
+      "spec": "features/F08-ai-video-map.md"
+    },
+    {
+      "id": "F09",
+      "title": "Grounded Video Understanding",
+      "domain": "understanding",
+      "phase": "Phase 2",
+      "baseline_status": "partial",
+      "spec": "features/F09-grounded-video-understanding.md"
+    },
+    {
+      "id": "F10",
+      "title": "Searchable Transcript to Clip",
+      "domain": "understanding",
+      "phase": "Phase 2",
+      "baseline_status": "missing",
+      "spec": "features/F10-searchable-transcript-to-clip.md"
+    },
+    {
+      "id": "F11",
+      "title": "Speaker Management",
+      "domain": "understanding",
+      "phase": "Phase 2",
+      "baseline_status": "missing",
+      "spec": "features/F11-speaker-management.md"
+    },
+    {
+      "id": "F12",
+      "title": "Per-Video Clip Quantity",
+      "domain": "project",
+      "phase": "Phase 1",
+      "baseline_status": "partial",
+      "spec": "features/F12-per-video-clip-quantity.md"
+    },
+    {
+      "id": "F13",
+      "title": "Quality-First Candidate Generation",
+      "domain": "discovery",
+      "phase": "Phase 3",
+      "baseline_status": "partial",
+      "spec": "features/F13-quality-first-candidate-generation.md"
+    },
+    {
+      "id": "F14",
+      "title": "Directed Discovery Constraints",
+      "domain": "discovery",
+      "phase": "Phase 3",
+      "baseline_status": "partial",
+      "spec": "features/F14-directed-discovery-constraints.md"
+    },
+    {
+      "id": "F15",
+      "title": "Ranked Candidates with Evidence",
+      "domain": "discovery",
+      "phase": "Phase 3",
+      "baseline_status": "partial",
+      "spec": "features/F15-ranked-candidates-evidence.md"
+    },
+    {
+      "id": "F16",
+      "title": "Find More from Cached Video Map",
+      "domain": "discovery",
+      "phase": "Phase 3",
+      "baseline_status": "missing",
+      "spec": "features/F16-find-more-cached-video-map.md"
+    },
+    {
+      "id": "F17",
+      "title": "Exact Boundary Control",
+      "domain": "discovery",
+      "phase": "Phase 3",
+      "baseline_status": "partial",
+      "spec": "features/F17-exact-boundary-control.md"
+    },
+    {
+      "id": "F18",
+      "title": "Lock and Regenerate",
+      "domain": "discovery",
+      "phase": "Phase 3",
+      "baseline_status": "missing",
+      "spec": "features/F18-lock-and-regenerate.md"
+    },
+    {
+      "id": "F19",
+      "title": "Opening Lab for Grounded Hooks",
+      "domain": "discovery",
+      "phase": "Phase 3",
+      "baseline_status": "partial",
+      "spec": "features/F19-opening-lab-grounded-hooks.md"
+    },
+    {
+      "id": "F20",
+      "title": "Caption Editor",
+      "domain": "editing",
+      "phase": "Phase 4",
+      "baseline_status": "partial",
+      "spec": "features/F20-caption-editor.md"
+    },
+    {
+      "id": "F21",
+      "title": "Visual Focus and Layout Control",
+      "domain": "editing",
+      "phase": "Phase 4",
+      "baseline_status": "partial",
+      "spec": "features/F21-visual-focus-layout-control.md"
+    },
+    {
+      "id": "F22",
+      "title": "Pacing Cleanup",
+      "domain": "editing",
+      "phase": "Phase 4",
+      "baseline_status": "partial",
+      "spec": "features/F22-pacing-cleanup.md"
+    },
+    {
+      "id": "F23",
+      "title": "B-Roll and Supporting Media",
+      "domain": "editing",
+      "phase": "Phase 4",
+      "baseline_status": "missing",
+      "spec": "features/F23-b-roll-supporting-media.md"
+    },
+    {
+      "id": "F24",
+      "title": "Audio and Music Control",
+      "domain": "editing",
+      "phase": "Phase 4",
+      "baseline_status": "partial",
+      "spec": "features/F24-audio-music-control.md"
+    },
+    {
+      "id": "F25",
+      "title": "Brand and CTA Control",
+      "domain": "editing",
+      "phase": "Phase 4",
+      "baseline_status": "partial",
+      "spec": "features/F25-brand-cta-control.md"
+    },
+    {
+      "id": "F26",
+      "title": "Platform-Specific Versions",
+      "domain": "editing",
+      "phase": "Phase 4",
+      "baseline_status": "partial",
+      "spec": "features/F26-platform-specific-versions.md"
+    },
+    {
+      "id": "F27",
+      "title": "Campaign Compliance Verification",
+      "domain": "campaign",
+      "phase": "Phase 5",
+      "baseline_status": "missing",
+      "spec": "features/F27-campaign-compliance-verification.md"
+    },
+    {
+      "id": "F28",
+      "title": "Clip Recipes",
+      "domain": "editing",
+      "phase": "Phase 4",
+      "baseline_status": "missing",
+      "spec": "features/F28-clip-recipes.md"
+    },
+    {
+      "id": "F29",
+      "title": "Review and Version Comparison",
+      "domain": "review",
+      "phase": "Phase 6",
+      "baseline_status": "partial",
+      "spec": "features/F29-review-version-comparison.md"
+    },
+    {
+      "id": "F30",
+      "title": "Export, Publishing, and Learning",
+      "domain": "distribution",
+      "phase": "Phase 6",
+      "baseline_status": "partial",
+      "spec": "features/F30-export-publishing-learning.md"
+    },
+    {
+      "id": "F31",
+      "title": "Context-Aware Video Chat",
+      "domain": "chat",
+      "phase": "Phase 4",
+      "baseline_status": "missing",
+      "spec": "features/F31-context-aware-video-chat.md"
+    },
+    {
+      "id": "F32",
+      "title": "Conversational Troubleshooting and Intent-to-Edit",
+      "domain": "chat",
+      "phase": "Phase 4",
+      "baseline_status": "missing",
+      "spec": "features/F32-conversational-troubleshooting.md"
+    },
+    {
+      "id": "F33",
+      "title": "ClipGuard Automated Test-Run Engine",
+      "domain": "qa",
+      "phase": "Phase 5",
+      "baseline_status": "partial",
+      "spec": "features/F33-clipguard-test-run-engine.md"
+    },
+    {
+      "id": "F34",
+      "title": "Adaptive Portrayal and Layout Diversity",
+      "domain": "editing",
+      "phase": "Phase 4",
+      "baseline_status": "missing",
+      "spec": "features/F34-adaptive-layout-diversity.md"
+    },
+    {
+      "id": "F35",
+      "title": "User-Accessible Creative Library",
+      "domain": "editing",
+      "phase": "Phase 4",
+      "baseline_status": "missing",
+      "spec": "features/F35-user-accessible-creative-library.md"
+    },
+    {
+      "id": "F36",
+      "title": "Structured AI Edit Plan Engine",
+      "domain": "platform",
+      "phase": "Phase 0",
+      "baseline_status": "missing",
+      "spec": "features/F36-structured-ai-edit-plan-engine.md"
+    },
+    {
+      "id": "F37",
+      "title": "Exact Project-Video-Clip Context",
+      "domain": "platform",
+      "phase": "Phase 0",
+      "baseline_status": "missing",
+      "spec": "features/F37-exact-project-video-clip-context.md"
+    },
+    {
+      "id": "F38",
+      "title": "Specialized Processing Pipeline",
+      "domain": "platform",
+      "phase": "Phase 0",
+      "baseline_status": "partial",
+      "spec": "features/F38-specialized-processing-pipeline.md"
+    },
+    {
+      "id": "F39",
+      "title": "Versioned Creative Library",
+      "domain": "platform",
+      "phase": "Phase 0",
+      "baseline_status": "missing",
+      "spec": "features/F39-versioned-creative-library.md"
+    },
+    {
+      "id": "F40",
+      "title": "Frozen Multi-Niche Evaluation System",
+      "domain": "qa",
+      "phase": "Phase 0",
+      "baseline_status": "missing",
+      "spec": "features/F40-frozen-multi-niche-evaluation.md"
+    },
+    {
+      "id": "F41",
+      "title": "Measurable Quality Release Gates",
+      "domain": "qa",
+      "phase": "Phase 0",
+      "baseline_status": "missing",
+      "spec": "features/F41-measurable-quality-release-gates.md"
+    },
+    {
+      "id": "F42",
+      "title": "Quality-Gated Results and Abstention",
+      "domain": "discovery",
+      "phase": "Phase 3",
+      "baseline_status": "missing",
+      "spec": "features/F42-quality-gated-results-abstention.md"
+    },
+    {
+      "id": "F43",
+      "title": "Advanced Technical and Semantic ClipGuard",
+      "domain": "qa",
+      "phase": "Phase 5",
+      "baseline_status": "partial",
+      "spec": "features/F43-advanced-clipguard.md"
+    },
+    {
+      "id": "F44",
+      "title": "Bounded Automatic Repair",
+      "domain": "qa",
+      "phase": "Phase 5",
+      "baseline_status": "missing",
+      "spec": "features/F44-bounded-automatic-repair.md"
+    },
+    {
+      "id": "F45",
+      "title": "Complete Edit History and Undo",
+      "domain": "platform",
+      "phase": "Phase 0",
+      "baseline_status": "partial",
+      "spec": "features/F45-edit-history-undo.md"
+    },
+    {
+      "id": "F46",
+      "title": "Change Receipts",
+      "domain": "chat",
+      "phase": "Phase 4",
+      "baseline_status": "missing",
+      "spec": "features/F46-change-receipts.md"
+    },
+    {
+      "id": "F47",
+      "title": "Failure Reporting and Human Review",
+      "domain": "discovery",
+      "phase": "Phase 3",
+      "baseline_status": "partial",
+      "spec": "features/F47-failure-reporting-human-review.md"
+    },
+    {
+      "id": "F48",
+      "title": "Monitoring, Versioning, and Rollback",
+      "domain": "platform",
+      "phase": "Phase 0",
+      "baseline_status": "partial",
+      "spec": "features/F48-monitoring-versioning-rollback.md"
+    },
+    {
+      "id": "F49",
+      "title": "Staged Release System",
+      "domain": "qa",
+      "phase": "Phase 5",
+      "baseline_status": "missing",
+      "spec": "features/F49-staged-release-system.md"
+    },
+    {
+      "id": "F50",
+      "title": "Multilingual Clipping System",
+      "domain": "understanding",
+      "phase": "Phase 2",
+      "baseline_status": "missing",
+      "spec": "features/F50-multilingual-clipping-system.md"
+    },
+    {
+      "id": "F51",
+      "title": "Multi-Speaker and Screenshare Intelligence",
+      "domain": "understanding",
+      "phase": "Phase 2",
+      "baseline_status": "partial",
+      "spec": "features/F51-multi-speaker-screenshare-intelligence.md"
+    },
+    {
+      "id": "F52",
+      "title": "Content Coverage and Duplicate Prevention",
+      "domain": "discovery",
+      "phase": "Phase 3",
+      "baseline_status": "partial",
+      "spec": "features/F52-content-coverage-duplicate-prevention.md"
+    },
+    {
+      "id": "F53",
+      "title": "Existing Caption and Text Detection",
+      "domain": "understanding",
+      "phase": "Phase 2",
+      "baseline_status": "partial",
+      "spec": "features/F53-existing-caption-text-detection.md"
+    },
+    {
+      "id": "F54",
+      "title": "Team and Client Review",
+      "domain": "review",
+      "phase": "Phase 6",
+      "baseline_status": "partial",
+      "spec": "features/F54-team-client-review.md"
+    },
+    {
+      "id": "F55",
+      "title": "Social Publishing and Content Calendar",
+      "domain": "distribution",
+      "phase": "Phase 6",
+      "baseline_status": "partial",
+      "spec": "features/F55-social-publishing-content-calendar.md"
+    },
+    {
+      "id": "F56",
+      "title": "Performance Analytics and Learning Loop",
+      "domain": "learning",
+      "phase": "Phase 6",
+      "baseline_status": "partial",
+      "spec": "features/F56-performance-analytics-learning-loop.md"
+    },
+    {
+      "id": "F57",
+      "title": "A/B Clip Variants",
+      "domain": "learning",
+      "phase": "Phase 6",
+      "baseline_status": "missing",
+      "spec": "features/F57-ab-clip-variants.md"
+    },
+    {
+      "id": "F58",
+      "title": "Reliable Job Management",
+      "domain": "platform",
+      "phase": "Phase 0",
+      "baseline_status": "partial",
+      "spec": "features/F58-reliable-job-management.md"
+    },
+    {
+      "id": "F59",
+      "title": "Mobile-Responsive Review and Approval",
+      "domain": "review",
+      "phase": "Phase 6",
+      "baseline_status": "partial",
+      "spec": "features/F59-mobile-review-approval.md"
+    }
+  ]
+}
+

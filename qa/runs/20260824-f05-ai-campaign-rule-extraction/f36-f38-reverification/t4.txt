@@ -1,0 +1,10 @@
+{"failed": 0, "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E", "passed": 6}
+PASS frozen.manifest.unchanged
+PASS all.six.multiniche.cases.pass
+PASS resource.metrics.recorded
+PASS failure.and.cache.contracts.per.case
+PASS quality.slices.recorded
+PASS fake.is.explicit.no.Qwen.claim
+PASS human.review.correctly.not.required
+PASS promotion.scope.is.bounded
+RESULT passed=8 failed=0

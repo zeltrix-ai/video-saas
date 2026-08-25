@@ -1,0 +1,20 @@
+FAIL schema.current_edit_version_id
+FAIL schema.source_kind
+FAIL schema.request_source
+FAIL schema.state_snapshot
+FAIL schema.affected_properties
+FAIL schema.preserved_properties
+FAIL schema.locks_snapshot
+FAIL schema.component_versions
+FAIL schema.version_checksum
+FAIL schema.restored_from_edit_version_id
+FAIL schema.distinct.autosave.drafts
+FAIL schema.qa.references
+FAIL service.optimistic.concurrency
+FAIL service.server.owns.sources.and.context
+FAIL service.undo.is.append.only
+FAIL api.exposes.history.draft.commit.undo.restore
+FAIL api.rejects.untrusted.identity
+FAIL ui.shows.history.undo.and.draft
+FAIL worker.records.regeneration.lineage
+0/19 edit-history static checks passed

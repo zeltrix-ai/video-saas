@@ -1,0 +1,7 @@
+PASS: ASS subtitle file parsed by libass (11 events, 4 styles).
+PASS: Full video decoded with FFmpeg without reported errors.
+PASS: H.264/AAC, 1080x1920, 25 fps, 48 kHz stereo, 1:1 SAR, 9:16 DAR.
+PASS: Five representative frames inspected for title, caption, presenter, and source-graphic visibility.
+PASS: Result, $50 marketing, $1 Shopify fee/setup, total cost, and scaling context are present.
+NOTE: Target 27.10 seconds rendered as 27.12 seconds because 25-fps frames are spaced at 0.04-second intervals.
+PENDING: Paired human preference against the preserved baseline.

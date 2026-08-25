@@ -1,0 +1,9 @@
+
+   Id ProcessName Path                                         StartTime
+   -- ----------- ----                                         ---------
+22100 python      E:\Clip SAAS\worker\.venv\Scripts\python.exe 8/24/2026 12:41:07 AM
+43	44	54	succeeded	1
+44	44	55	succeeded	1
+2	44	54	43	27
+2	44	55	44	28
+

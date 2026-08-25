@@ -1,0 +1,9 @@
+php -l web PHP sources
+node --check web/public/assets/app.js
+node tests/web/validate-foundation.mjs
+worker/.venv/Scripts/python.exe -m unittest discover -s tests/unit -p test_*.py
+worker/.venv/Scripts/python.exe -m unittest discover -s tests/component -p test_*.py
+worker/.venv/Scripts/python.exe scripts/test-live-qwen.py 3
+worker/.venv/Scripts/python.exe worker/takeclipps_worker.py --once
+ffprobe and full FFmpeg decode check on the final project-3 preview
+browser upload, progress, result playback, mobile layout, and refresh-recovery checks

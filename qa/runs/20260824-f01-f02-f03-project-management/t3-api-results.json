@@ -1,0 +1,145 @@
+{
+  "run_id": "20260824-f01-f02-f03-project-management",
+  "generated_at": "2026-08-24T14:56:01.4791291Z",
+  "project_id": 200,
+  "video_ids": [
+    219,
+    220,
+    221
+  ],
+  "generation_run_id": 135,
+  "batch_request_id": 17,
+  "batch_job_ids": [
+    578,
+    579
+  ],
+  "passed": 25,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "auth.owner",
+      "pass": true,
+      "detail": "status=201"
+    },
+    {
+      "name": "auth.outsider",
+      "pass": true,
+      "detail": "status=201"
+    },
+    {
+      "name": "empty.project.created",
+      "pass": true,
+      "detail": "status=201;project=200"
+    },
+    {
+      "name": "empty.project.idempotent",
+      "pass": true,
+      "detail": "status=200;project=200"
+    },
+    {
+      "name": "empty.project.has.zero.videos",
+      "pass": true,
+      "detail": "count=0"
+    },
+    {
+      "name": "project.settings.authorization",
+      "pass": true,
+      "detail": "status=404"
+    },
+    {
+      "name": "malformed.upload.safe.failure",
+      "pass": true,
+      "detail": "status=422;error=invalid_video;videos=0"
+    },
+    {
+      "name": "upload.first.into.empty.project",
+      "pass": true,
+      "detail": "status=201;video=219"
+    },
+    {
+      "name": "upload.completed.idempotent",
+      "pass": true,
+      "detail": "status=200;video=219"
+    },
+    {
+      "name": "project.contains.three.videos",
+      "pass": true,
+      "detail": "219,220,221"
+    },
+    {
+      "name": "f12.defaults.preserved",
+      "pass": true,
+      "detail": "all new videos fixed:3"
+    },
+    {
+      "name": "settings.initially.inherited",
+      "pass": true,
+      "detail": "all sources inherited"
+    },
+    {
+      "name": "override.affects.only.video.b",
+      "pass": true,
+      "detail": "b=Drive clicks from B only;c=Teach one idea"
+    },
+    {
+      "name": "default.change.preserves.override",
+      "pass": true,
+      "detail": "b=Drive clicks from B only;c=Promote the full video"
+    },
+    {
+      "name": "override.reset.current.default",
+      "pass": true,
+      "detail": "source=inherited;value=Promote the full video"
+    },
+    {
+      "name": "generation.uses.resolved.override",
+      "pass": true,
+      "detail": "run=135;objective=Snapshot B objective;source=video"
+    },
+    {
+      "name": "generation.snapshot.immutable",
+      "pass": true,
+      "detail": "Snapshot B objective|video|3"
+    },
+    {
+      "name": "rename.reorder.identity.stable",
+      "pass": true,
+      "detail": "rename=200;reorder=200"
+    },
+    {
+      "name": "archive.preserves.siblings",
+      "pass": true,
+      "detail": "status=200;remaining=220,219"
+    },
+    {
+      "name": "archived.batch.zero.side.effects",
+      "pass": true,
+      "detail": "status=409;before=0;after=0"
+    },
+    {
+      "name": "batch.authorization.zero.side.effects",
+      "pass": true,
+      "detail": "status=404"
+    },
+    {
+      "name": "batch.separate.traceable.children",
+      "pass": true,
+      "detail": "status=202;jobs=578,579;videos=219,220"
+    },
+    {
+      "name": "batch.idempotent.replay",
+      "pass": true,
+      "detail": "status=200;jobs=578,579"
+    },
+    {
+      "name": "active.batch.blocks.archive.race",
+      "pass": true,
+      "detail": "status=409;error=video_has_active_jobs"
+    },
+    {
+      "name": "single.video.compatibility",
+      "pass": true,
+      "detail": "upload=201;candidates=200"
+    }
+  ]
+}

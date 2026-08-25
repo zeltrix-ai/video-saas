@@ -1,0 +1,39 @@
+{
+  "run_id": "20260824-f40-frozen-evaluation",
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    {
+      "pass": true,
+      "name": "manifest.identity.repeated"
+    },
+    {
+      "pass": true,
+      "name": "champion.six.real.cases"
+    },
+    {
+      "pass": true,
+      "name": "challenger.six.real.cases"
+    },
+    {
+      "pass": true,
+      "name": "comparison.slice.metrics"
+    },
+    {
+      "pass": true,
+      "name": "comparison.resources.cost"
+    },
+    {
+      "pass": true,
+      "name": "objective.human.review.explicit"
+    },
+    {
+      "pass": true,
+      "name": "subjective.without.review.fails.closed"
+    },
+    {
+      "pass": true,
+      "name": "promotion.gate.pass"
+    }
+  ]
+}

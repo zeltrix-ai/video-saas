@@ -1,0 +1,18 @@
+test_comparison_rejects_manifest_mismatch (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_comparison_rejects_manifest_mismatch) ... ok
+test_customer_data_requires_complete_governance (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_customer_data_requires_complete_governance) ... ok
+test_frozen_lock_matches_manifest (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_frozen_lock_matches_manifest) ... ok
+test_human_review_and_results_reject_unknown_schema_fields (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_human_review_and_results_reject_unknown_schema_fields) ... ok
+test_manifest_mutation_is_rejected_by_lock (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_manifest_mutation_is_rejected_by_lock) ... ok
+test_missing_required_coverage_fails_closed (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_missing_required_coverage_fails_closed) ... ok
+test_objective_comparison_reports_slices_resources_and_cost (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_objective_comparison_reports_slices_resources_and_cost) ... ok
+test_rejects_source_or_creator_split_leakage (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_rejects_source_or_creator_split_leakage) ... ok
+test_rejects_training_registry_overlap_with_test (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_rejects_training_registry_overlap_with_test) ... ok
+test_rejects_unsafe_paths (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_rejects_unsafe_paths) ... ok
+test_subjective_comparison_requires_two_distinct_blinded_reviews (tests.unit.test_evaluation_system.EvaluationSystemUnitTests.test_subjective_comparison_requires_two_distinct_blinded_reviews) ... ok
+test_all_frozen_files_hash_and_media_probes_match (tests.component.test_f40_evaluation_corpus.FrozenEvaluationCorpusComponentTests.test_all_frozen_files_hash_and_media_probes_match) ... ok
+test_real_probe_runs_repeat_manifest_identity_and_compare (tests.component.test_f40_evaluation_corpus.FrozenEvaluationCorpusComponentTests.test_real_probe_runs_repeat_manifest_identity_and_compare) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.737s
+
+OK

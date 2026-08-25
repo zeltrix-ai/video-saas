@@ -1,0 +1,14 @@
+PASS edit plan schemas exist
+PASS specialist stage schemas exist
+file:///E:/Clip%20SAAS/tests/web/validate-f36-f38-foundation.mjs:4
+const pass = (name, condition) => { if (!condition) throw new Error(`FAIL ${name}`); checks.push(name); console.log(`PASS ${name}`); };
+                                                          ^
+
+Error: FAIL phase12 migration exists
+    at pass (file:///E:/Clip%20SAAS/tests/web/validate-f36-f38-foundation.mjs:4:59)
+    at file:///E:/Clip%20SAAS/tests/web/validate-f36-f38-foundation.mjs:12:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:660:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.13.0

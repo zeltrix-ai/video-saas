@@ -1,0 +1,26 @@
+PASS upload.first
+PASS upload.second.same_project
+PASS upload.third.same_project
+PASS three.unique.video_ids
+PASS project.contains.three.videos
+PASS new.videos.default.three
+PASS settings.video.20.1
+PASS settings.video.21.3
+PASS settings.video.22.5
+PASS generation.maximum.five
+PASS rename.stable.identity
+PASS reorder.stable.identities
+PASS authorization.outside.workspace
+PASS multi.project.requires.selection
+PASS generation.selected.video
+PASS generation.idempotent.replay
+[33;1mWARNING: FAIL worker.once.succeeds :: [0m
+[33;1mWARNING: FAIL job.video.progress.attempts :: {"job":{"processing_job_id":29,"project_id":23,"video_id":21,"request_id":"slice-generate-1787506900758","context_schema_version":"context-envelope.v1","attempts":1,"type_key":"generate","status_key":"running","stage_key":"transcribing","progress_percent":18,"error_code":null,"error_message":null,"queued_at":"2026-08-23 17:41:41.847","started_at":"2026-08-23 17:41:42.110","completed_at":null}}[0m
+[33;1mWARNING: FAIL candidates.only.video.b :: {"project_id":23,"video_id":21,"context":{"schema_version":"context-envelope.v1","request_id":null,"user_id":34,"workspace_id":27,"project_id":23,"video_id":21,"media_asset_id":53,"clip_candidate_id":null,"edit_version_id":null},"personalization_applied":false,"candidates":[]}[0m
+PASS requested.count.is.ceiling
+PASS video.a.has.no.video.b.candidates
+PASS chat.ready.context.exact
+[33;1mWARNING: FAIL stale.cross.video.context.rejected :: {"context":{"schema_version":"context-envelope.v1","request_id":null,"user_id":34,"workspace_id":27,"project_id":23,"video_id":20,"media_asset_id":52,"clip_candidate_id":null,"edit_version_id":null}}[0m
+PASS archive.one.preserves.siblings
+PASS single.video.project.compatibility
+RESULT passed=23 failed=4 evidence=E:\Clip SAAS\qa\runs\20260823-f02-f12-f37-f58-slice\t3-api-results.json

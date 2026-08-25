@@ -1,0 +1,13 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"takeclipps:f40-evaluation-result.v1",
+  "type":"object",
+  "additionalProperties":false,
+  "required":["schema_version","run_id","generated_at","manifest_id","manifest_version","manifest_sha256","system_id","adapter","environment","aggregate","slices","cases","failures"],
+  "properties":{
+    "schema_version":{"const":"f40-evaluation-result.v1"},"run_id":{"type":"string"},"generated_at":{"type":"string"},
+    "manifest_id":{"type":"string"},"manifest_version":{"type":"string"},"manifest_sha256":{"type":"string","pattern":"^[A-F0-9]{64}$"},
+    "system_id":{"type":"string"},"adapter":{"type":"string"},"environment":{"type":"object"},
+    "aggregate":{"type":"object"},"slices":{"type":"object"},"cases":{"type":"array"},"failures":{"type":"array"}
+  }
+}

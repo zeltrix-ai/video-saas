@@ -1,0 +1,42 @@
+{
+  "schema_version": "f48-monitoring-cases.v1",
+  "telemetry_retention_days": 30,
+  "required_lineage_slots": [
+    "model", "prompt", "schema", "policy", "guideline", "creative_library",
+    "renderer", "dependency", "hardware", "dataset"
+  ],
+  "safe_dimensions": {
+    "operation": "generation",
+    "stage": "candidate_generation",
+    "error_code": "schema_validation_failed",
+    "duration_ms": 1250,
+    "input_class": "synthetic-short"
+  },
+  "sensitive_dimensions": [
+    {"transcript": "private source words"},
+    {"prompt_text": "private prompt"},
+    {"source_path": "E:/private/video.mp4"},
+    {"url": "https://example.invalid/private"},
+    {"sql": "SELECT secret"}
+  ],
+  "alert_rule": {
+    "window_minutes": 10,
+    "minimum_events": 4,
+    "minimum_distinct_inputs": 3,
+    "failure_rate_threshold": 0.5
+  },
+  "isolated_events": [
+    {"input_key": "invalid-a", "outcome": "failure", "error_code": "invalid_input"},
+    {"input_key": "valid-b", "outcome": "success", "error_code": null},
+    {"input_key": "valid-c", "outcome": "success", "error_code": null},
+    {"input_key": "valid-d", "outcome": "success", "error_code": null}
+  ],
+  "systemic_events": [
+    {"input_key": "source-a", "outcome": "failure", "error_code": "renderer_crash"},
+    {"input_key": "source-b", "outcome": "failure", "error_code": "renderer_crash"},
+    {"input_key": "source-c", "outcome": "failure", "error_code": "renderer_crash"},
+    {"input_key": "source-d", "outcome": "success", "error_code": null}
+  ],
+  "authorized_roles": ["owner", "admin"],
+  "unauthorized_roles": ["editor", "reviewer", "viewer"]
+}

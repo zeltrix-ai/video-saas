@@ -1,0 +1,14 @@
+{
+  "run_id":"20260824-f40-frozen-evaluation",
+  "feature":"F40",
+  "result":"pass",
+  "promotion":"implemented",
+  "production_ready":false,
+  "evaluated_model_quality":false,
+  "manifest_sha256":"1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+  "required_tiers":["T0","T1","T2","T3"],
+  "passed_tiers":["T0","T1","T2","T3"],
+  "failed_final_assertions":0,
+  "t5_available":false,
+  "rollback":"database-pre-slice.sql"
+}

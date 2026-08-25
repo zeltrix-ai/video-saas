@@ -1,0 +1,59 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+/worker/.venv/
+
+# Node
+node_modules/
+
+# Downloaded dependencies
+/.deps/
+
+# Local AI binaries and models
+/tools/ollama/
+/tools/ffmpeg/
+/models/
+/downloads/
+/runtime/
+
+# Uploaded / generated / local media
+/data/uploads/
+/data/inputs/
+/data/outputs/
+/data/work/
+/data/generated/
+
+# Large local research datasets
+/data/hook-sources/
+
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Logs / cache / temp
+/logs/
+/cache/
+/tmp/
+/temp/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Keep small videos that are required for automated tests
+!tests/fixtures/*.mp4
+!qa/**/concurrency-fixtures/*.mp4

@@ -1,0 +1,3 @@
+{"stage":"red","case":"module-and-cli-absent","result":"fixed","expected":true,"final_regression":"tests/unit/test_evaluation_system.py and tests/web/validate-f40-evaluation.mjs"}
+{"stage":"preliminary","case":"coverage-test-hit-minimum-first","result":"test-fixture-corrected","product_defect":false,"final_regression":"test_missing_required_coverage_fails_closed"}
+{"stage":"preliminary","case":"untrusted-schema-error-boundary","result":"fixed","product_defect":true,"final_regression":"test_human_review_and_results_reject_unknown_schema_fields"}

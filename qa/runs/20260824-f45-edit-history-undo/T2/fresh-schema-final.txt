@@ -1,0 +1,3 @@
+tables=104
+trigger=1
+sources=enum('manual','chat','regeneration','repair','undo','restore')

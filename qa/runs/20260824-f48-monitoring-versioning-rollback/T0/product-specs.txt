@@ -1,0 +1,7 @@
+PASS: 59 unique manifest features (F01-F59).
+PASS: 59 specification files with all required sections.
+PASS: spec titles/domains/baseline statuses and catalog identity/link/domain/phase/current-status vocabulary are valid.
+PASS: 59 catalog rows and 59 roadmap entries, each exactly once.
+PASS: feature dependency references are known, non-self-referential, and acyclic.
+PASS: all local Markdown links resolve and all Fxx references are known.
+PASS: explicitly excluded product features are absent from the manifest.

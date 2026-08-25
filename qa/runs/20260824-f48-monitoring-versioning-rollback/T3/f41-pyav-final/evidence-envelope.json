@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "validation-report",
+      "path": "qa/runs/20260824-f48-monitoring-versioning-rollback/T3/f41-pyav-final/t0-f41-static.txt",
+      "sha256": "5A3ABE2262390BB76E267223A98F9999389EE981FE20BECDE62C62F0B87D3085"
+    },
+    {
+      "artifact_id": "unit-report",
+      "path": "qa/runs/20260824-f48-monitoring-versioning-rollback/T3/f41-pyav-final/t1-f41-unit.txt",
+      "sha256": "1D0F08EFBB4227398D6A4B547755EBCFC9CF9583CFF79E760CB6622B32D567B0"
+    },
+    {
+      "artifact_id": "artifact-audit",
+      "path": "qa/runs/20260824-f48-monitoring-versioning-rollback/T3/f41-pyav-final/t2-f41-component.txt",
+      "sha256": "794A1CE50FDFBFB600410234027D6B6E62D2A88C749D276DD4B5BA631903183F"
+    },
+    {
+      "artifact_id": "t3-report",
+      "path": "qa/runs/20260824-f48-monitoring-versioning-rollback/T3/f41-pyav-final/t3-f41-workflow.txt",
+      "sha256": "45F4F9DC3B5FB0936970C60FD8A6566560A3B09F2DF85C7491CF9259C53B1BF8"
+    },
+    {
+      "artifact_id": "evaluation-result",
+      "path": "qa/runs/20260824-f48-monitoring-versioning-rollback/T3/f41-pyav-final/f41-challenger-results.json",
+      "sha256": "6A9885DE51DE3799AC8CE45EBD847F4C47D53527E5FADCC6006FD43F820544A4"
+    },
+    {
+      "artifact_id": "comparison-report",
+      "path": "qa/runs/20260824-f48-monitoring-versioning-rollback/T3/f41-pyav-final/f41-comparison.json",
+      "sha256": "77FE0865CC6593C80787560A073A8F5330CE683B424E29F96921D8D3E4A9FBFD"
+    }
+  ],
+  "change_type": "backend_media",
+  "completed_at": "2026-08-24T10:44:25.915086Z",
+  "evidence_id": "f41-f41-gate-challenger.v1-1787568265070",
+  "feature_id": "F41",
+  "frozen_inputs": {
+    "manifest_path": "evals/manifests/f40-multi-niche-v1.json",
+    "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+    "registry_sha256": "16E7717DC179AE8895BCA355F1519F7920147EE8C5B47AF4D7A6C4C3D7C2AA09"
+  },
+  "human_review": {
+    "artifact_id": null,
+    "required": false,
+    "reviewer_ids": [],
+    "status": "not_required"
+  },
+  "metrics": {
+    "artifact_link_valid_rate": 1.0,
+    "cost_usd": 0.0,
+    "critical_regression_count": 0,
+    "failure_slices": [],
+    "latency_ms": {
+      "p50": 6.008,
+      "p95": 15.443,
+      "p99": 17.219,
+      "total": 96.985
+    },
+    "peak_memory_bytes": 2142485,
+    "quality": {
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "schema_valid_rate": 1.0
+  },
+  "rollback_target": {
+    "path": "qa/runs/20260824-f48-monitoring-versioning-rollback/T3/f41-pyav-final/database-pre-slice.sql",
+    "sha256": "1CE641F5A6B22BEBBA0C92B414F31F883AFB08972F28BEA3808C27BC4FE1866F"
+  },
+  "schema_version": "f41-quality-evidence-envelope.v1",
+  "started_at": "2026-08-24T10:44:25.070041Z",
+  "target_status": "implemented",
+  "tiers": {
+    "T0": {
+      "artifact_ids": [
+        "validation-report"
+      ],
+      "status": "pass"
+    },
+    "T1": {
+      "artifact_ids": [
+        "unit-report"
+      ],
+      "status": "pass"
+    },
+    "T2": {
+      "artifact_ids": [
+        "artifact-audit"
+      ],
+      "status": "pass"
+    },
+    "T3": {
+      "artifact_ids": [
+        "t3-report"
+      ],
+      "status": "pass"
+    }
+  }
+}

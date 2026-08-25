@@ -1,0 +1,19 @@
+PASS schema defines 90 normalized tables (expected at least 65)
+PASS all 164 foreign keys target defined tables
+PASS training consent, provenance, and promotion gates exist
+PASS beat-sync constraints protect speech and captions
+PASS mobile viewport and safe-area mode are configured
+PASS adaptive mobile and desktop navigation exist
+PASS all primary customer workflow views exist
+PASS 44px touch-target rule exists
+PASS bottom controls account for device safe areas
+PASS reduced-motion preference is supported
+PASS PWA manifest defines standalone launch behavior
+PASS PWA manifest includes an icon
+PASS PWA manifest includes 192px and 512px install icons
+PASS every PWA icon file exists
+PASS service worker does not pre-cache API data
+PASS service worker bypasses API requests
+PASS online asset requests prefer fresh network content
+
+All foundation checks passed.

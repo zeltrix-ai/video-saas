@@ -1,0 +1,16 @@
+No broken requirements found.
+PASS json evals/schemas/edit-plan-proposal.v1.schema.json
+PASS json evals/schemas/edit-plan.v1.schema.json
+PASS json evals/schemas/specialist-stage-contract.v1.schema.json
+PASS json evals/schemas/specialist-stage-output.v1.schema.json
+PASS json tests/fixtures/f36/edit-plan-cases.v1.json
+PASS json tests/fixtures/f38/pipeline-cases.v1.json
+PASS absent unsafe boundary pattern shell_exec
+PASS absent unsafe boundary pattern passthru(
+PASS absent unsafe boundary pattern proc_open(
+PASS absent unsafe boundary pattern eval(
+PASS absent unsafe boundary pattern system(
+PASS absent unsafe boundary pattern os.system
+PASS absent unsafe boundary pattern subprocess.run(model
+PASS absent unsafe boundary pattern cursor.execute(model
+T0 dependency_security_failed=0

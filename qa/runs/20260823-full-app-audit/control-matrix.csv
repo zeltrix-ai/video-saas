@@ -1,0 +1,29 @@
+area,control_or_connection,expected,status,evidence
+baseline,environment_and_services,Apache MariaDB Ollama and worker available,PASS,"Health ok; PHP 8.2.12; MariaDB 10.4.32; Ollama 0.32.15; FFmpeg 9.0; Python 3.11.4"
+desktop,navigation_and_routes,Every desktop route opens correct view,PASS,"Home Create Projects Learning Settings profile brand and back routes exercised"
+mobile,navigation_and_routes,Every mobile route opens correct view,PASS,"All five bottom-nav routes and notifications exercised at 390px"
+auth,register_login_logout_session,Session boundaries work and passwords remain hashed,FAIL,"API auth passed and hashes are valid; local-mode reload creates a session but leaves the UI on the auth view"
+home,new_project_continue_view_all_learning,Controls route or load correct project,PASS,"All four actions plus a live continue card passed"
+create,file_picker_drag_drop_and_validation,Valid video accepted and invalid input rejected,PASS,"Browse/file chooser accepted frozen MP4 and rejected text; OS drag source not available in harness"
+create,simple_advanced_and_all_options,Every option changes submitted generation configuration,PASS,"Both modes all 20 select options range text and two switches exercised"
+create,upload_to_generation_pipeline,Live pipeline reaches terminal state,PASS,"UI project scene-silence and API project 10 reached results"
+projects,search_filter_and_open,Filtering and project loading are correct,PASS,"Match no-match All In progress Ready Exported and row open passed"
+results,details_media_like_rank_reason_edit,All candidate controls respond and persist where applicable,PASS,"Details open/close like/unlike feedback reason editor and video candidate present"
+editor,preview_and_five_tabs,All controls render and update draft state,PASS,"Play/pause Captions Hook Audio Style Review exercised"
+editor,captions_music_beats_reframe_render,Edit reaches terminal state and output validates,FAIL,"Technical render passed; human QA found bad ASR cues and collisions with source-burned graphics"
+editor,comments_and_review,Comment persists and authorization holds,PASS,"Disposable comment create/list/resolve and outsider 404 passed; empty UI comment was inert"
+learning,consent_preferences_reset_export,Consent and preference operations persist; export is valid JSON,PASS,"Consent restored; Blob JSON prepared; reset passed on disposable user"
+settings,motion_captions_language_export_signout,Settings persist and session ends correctly,PASS,"Switches and four languages restored; account Blob export; sign-out reached auth"
+settings,account_deletion_boundary,Cancel/invalid confirmation safe; valid erasure not executed,BLOCKED,"Invalid API confirmation returned 422; native prompt is unsupported by the in-app audit browser"
+notifications,list_and_mark_read,Unread count and read update persist,PASS,"Mobile toast and GET/PATCH assertions passed"
+api,all_routes_methods_validation,Every endpoint and supported method tested,PASS,"72 assertions; 71 passed; one object-authorization contract failure recorded separately"
+security,csrf_auth_and_object_authorization,Mutations require CSRF and cross-workspace objects are hidden,FAIL,"All tested CSRF and cross-user checks passed except candidates.php returns 200 empty instead of 404"
+database,schema_foreign_keys_and_orphans,Schema validates and tested relations have no orphans,PASS,"90 tables; 156 foreign keys; zero orphans; 29/29 asset files present"
+worker,job_state_and_retry_contract,Queued work reaches valid terminal state,PASS,"Generation job 17 and render job 18 succeeded at complete/100; all 17 jobs terminal succeeded"
+media,range_decode_dimensions_audio_captions,Outputs are playable and match the edit plan,FAIL,"Range/decode/720x1280 H.264+Aac/music/beat plan passed; caption accuracy and occupancy QA failed"
+responsive,desktop_mobile_overflow_touch_accessibility,No overflow or unnamed enabled controls,PASS,"320 360 768 959 960 1024 1440 had zero overflow; primary views had no unnamed buttons/links"
+browser,console_and_network_errors,No unexpected errors,BLOCKED,"Native prompt produced one unsupported-operation console error in the in-app audit browser"
+gap,secure_link_import,Documented disabled feature,GAP,
+gap,oauth_and_external_publishing,Documented absent adapters,GAP,
+gap,shared_ranker_training_worker,Documented absent worker,GAP,
+gap,final_erasure_processor,Documented absent processor,GAP,

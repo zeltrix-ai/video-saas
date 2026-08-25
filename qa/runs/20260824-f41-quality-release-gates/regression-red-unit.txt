@@ -1,0 +1,19 @@
+test_quality_gates (unittest.loader._FailedTest.test_quality_gates) ... ERROR
+
+======================================================================
+ERROR: test_quality_gates (unittest.loader._FailedTest.test_quality_gates)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_quality_gates
+Traceback (most recent call last):
+  File "E:\Python\Lib\unittest\loader.py", line 154, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Clip SAAS\tests\unit\test_quality_gates.py", line 16, in <module>
+    from clip_saas.quality_gates import (  # noqa: E402
+ModuleNotFoundError: No module named 'clip_saas.quality_gates'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

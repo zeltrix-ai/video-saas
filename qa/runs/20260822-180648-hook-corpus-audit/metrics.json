@@ -1,0 +1,39 @@
+{
+  "large_corpus": {
+    "records": 200000,
+    "categories": 25,
+    "niches": 237,
+    "families": 25,
+    "platforms": 3,
+    "csv_jsonl_parity_mismatches": 0,
+    "unique_exact_hooks": 110655,
+    "exact_duplicate_rows": 89345,
+    "unique_surface_templates": 22003,
+    "surface_template_reuse_ratio": 0.889985,
+    "top_30_template_share": 0.158365,
+    "likely_grammar_risk_rows": 1859,
+    "niches_with_exactly_one_platform": 237,
+    "niches_containing_all_25_families": 237
+  },
+  "small_corpus": {
+    "records": 2400,
+    "unique_hooks": 2400,
+    "patterns": 24,
+    "suggested_niches": 10,
+    "tier_a": 1064,
+    "tier_b": 1336,
+    "tier_has_supplied_performance_evidence": false
+  },
+  "knowledge_base": {
+    "family_definitions": 25,
+    "niche_profiles": 237,
+    "profiles_containing_raw_hook_field": 0,
+    "deterministic_rebuild": true
+  },
+  "tests": {
+    "unit_passed": 7,
+    "unit_failed": 0,
+    "component_passed": 4,
+    "component_failed": 0
+  }
+}

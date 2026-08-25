@@ -1,0 +1,18 @@
+test_executable_fields_are_rejected (tests.unit.test_edit_plans.EditPlanTests.test_executable_fields_are_rejected) ... ok
+test_incompatible_actions_fail_closed (tests.unit.test_edit_plans.EditPlanTests.test_incompatible_actions_fail_closed) ... ok
+test_invalid_bounds_fail_closed (tests.unit.test_edit_plans.EditPlanTests.test_invalid_bounds_fail_closed) ... ok
+test_stale_parent_and_locks_fail_closed (tests.unit.test_edit_plans.EditPlanTests.test_stale_parent_and_locks_fail_closed) ... ok
+test_trusted_identity_from_model_is_rejected (tests.unit.test_edit_plans.EditPlanTests.test_trusted_identity_from_model_is_rejected) ... ok
+test_unknown_action_fails_closed (tests.unit.test_edit_plans.EditPlanTests.test_unknown_action_fails_closed) ... ok
+test_valid_plan_preview_and_compiler_are_exact (tests.unit.test_edit_plans.EditPlanTests.test_valid_plan_preview_and_compiler_are_exact) ... ok
+test_cache_identity_is_exact_and_context_scoped (tests.unit.test_specialist_pipeline.SpecialistPipelineTests.test_cache_identity_is_exact_and_context_scoped) ... ok
+test_cached_outputs_require_compatible_versions (tests.unit.test_specialist_pipeline.SpecialistPipelineTests.test_cached_outputs_require_compatible_versions) ... ok
+test_every_output_preserves_lineage_and_truthful_evidence (tests.unit.test_specialist_pipeline.SpecialistPipelineTests.test_every_output_preserves_lineage_and_truthful_evidence) ... ok
+test_every_stage_contract_is_complete_and_ordered (tests.unit.test_specialist_pipeline.SpecialistPipelineTests.test_every_stage_contract_is_complete_and_ordered) ... ok
+test_optional_failure_is_visible_and_pipeline_continues_partial (tests.unit.test_specialist_pipeline.SpecialistPipelineTests.test_optional_failure_is_visible_and_pipeline_continues_partial) ... ok
+test_required_failure_blocks_downstream (tests.unit.test_specialist_pipeline.SpecialistPipelineTests.test_required_failure_blocks_downstream) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.050s
+
+OK

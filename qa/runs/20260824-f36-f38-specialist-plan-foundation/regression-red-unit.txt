@@ -1,0 +1,35 @@
+test_edit_plans (unittest.loader._FailedTest.test_edit_plans) ... ERROR
+test_specialist_pipeline (unittest.loader._FailedTest.test_specialist_pipeline) ... ERROR
+
+======================================================================
+ERROR: test_edit_plans (unittest.loader._FailedTest.test_edit_plans)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_edit_plans
+Traceback (most recent call last):
+  File "E:\Python\Lib\unittest\loader.py", line 154, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Clip SAAS\tests\unit\test_edit_plans.py", line 10, in <module>
+    from clip_saas.edit_plans import PlanValidationError, compile_plan, validate_proposal  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'clip_saas.edit_plans'
+
+
+======================================================================
+ERROR: test_specialist_pipeline (unittest.loader._FailedTest.test_specialist_pipeline)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_specialist_pipeline
+Traceback (most recent call last):
+  File "E:\Python\Lib\unittest\loader.py", line 154, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Clip SAAS\tests\unit\test_specialist_pipeline.py", line 9, in <module>
+    from clip_saas.specialist_pipeline import (PipelineBlocked, SpecialistPipeline, contracts, exact_cache_key)  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'clip_saas.specialist_pipeline'
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+FAILED (errors=2)

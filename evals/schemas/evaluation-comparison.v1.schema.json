@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"takeclipps:f40-comparison.v1",
+  "type":"object",
+  "additionalProperties":false,
+  "required":["schema_version","generated_at","manifest_sha256","champion","challenger","quality_delta","slice_deltas","resource_delta","critical_regressions","human_review","promotion_gate"],
+  "properties":{
+    "schema_version":{"const":"f40-comparison.v1"},"generated_at":{"type":"string"},"manifest_sha256":{"type":"string","pattern":"^[A-F0-9]{64}$"},
+    "champion":{"type":"object"},"challenger":{"type":"object"},"quality_delta":{"type":"object"},"slice_deltas":{"type":"object"},
+    "resource_delta":{"type":"object"},"critical_regressions":{"type":"array"},"human_review":{"type":"object"},"promotion_gate":{"type":"object"}
+  }
+}

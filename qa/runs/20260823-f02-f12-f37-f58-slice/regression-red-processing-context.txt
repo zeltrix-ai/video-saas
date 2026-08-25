@@ -1,0 +1,27 @@
+PASS schema defines immutable project video identities
+FAIL processing UI keeps the exact job video visible
+PASS processing_jobs carries video_id
+PASS analysis_runs carries video_id
+PASS generation_runs carries video_id
+PASS edits carries video_id
+PASS render_jobs carries video_id
+PASS new videos default to up to three clips
+PASS generation snapshot defaults to three clips
+PASS database enforces the five-clip ceiling
+PASS upload API creates and returns a video identity
+PASS generation API resolves exact video context
+PASS generation jobs support an idempotent request identity
+PASS candidate queries are video scoped
+PASS job progress exposes video scope and attempts
+PASS edits and transcript lookup preserve candidate video scope
+PASS worker source loader requires exact video_id
+PASS worker no longer selects the first project source
+PASS worker transcript reuse is video scoped
+PASS worker caps requested candidates at five with default three
+PASS project manager exposes video selection
+PASS create workflow exposes per-video clip count and warning
+PASS UI holds and loads exact video selection
+PASS generation request sends selected video_id
+PASS existing-video count changes show the quality warning immediately
+PASS each new video workflow resets to the documented three-clip default
+25/26 video-context checks passed

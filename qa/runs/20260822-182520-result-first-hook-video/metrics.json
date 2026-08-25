@@ -1,0 +1,35 @@
+{
+  "champion": {
+    "duration_seconds": 41.64,
+    "width": 1080,
+    "height": 1920,
+    "size_bytes": 9447403
+  },
+  "challenger": {
+    "target_duration_seconds": 27.10,
+    "actual_duration_seconds": 27.12,
+    "duration_difference_seconds": 0.02,
+    "frame_rate": 25,
+    "width": 1080,
+    "height": 1920,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "9:16",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "channels": 2,
+    "size_bytes": 5971404,
+    "decode_check": "pass",
+    "representative_frame_checks": 5,
+    "visual_safe_area_check": "pass"
+  },
+  "mobile_preview": {
+    "width": 540,
+    "height": 960,
+    "size_bytes": 1049369
+  },
+  "human_review": {
+    "status": "pending",
+    "primary_question": "Does the result-first version make the value clear faster while remaining honest about total costs?"
+  }
+}

@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Arial,68,&H00FFFFFF,&H00FFFFFF,&H00101010,&H50000000,-1,0,0,0,100,100,0,0,1,6,2,8,70,70,105,1
+Style: Caption,Arial,56,&H00FFFFFF,&H00FFFFFF,&H00101010,&H70000000,-1,0,0,0,100,100,0,0,1,6,2,2,72,72,260,1
+Style: Accent,Arial,60,&H0000FFFF,&H0000FFFF,&H00101010,&H70000000,-1,0,0,0,100,100,0,0,1,6,2,2,72,72,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.60,Title,,0,0,0,,{\c&H00FFFF&}$1 SHOPIFY SETUP{\c&H00FFFFFF&}\N→ $80 PROFIT?
+Dialogue: 0,0:00:04.60,0:00:16.56,Title,,0,0,0,,HERE'S THE REAL MATH
+Dialogue: 0,0:00:16.56,0:00:27.10,Title,,0,0,0,,WHY THIS MATTERS
+Dialogue: 0,0:00:00.00,0:00:04.60,Accent,,0,0,0,,PROFIT: $80.35
+Dialogue: 0,0:00:04.60,0:00:07.96,Caption,,0,0,0,,FIRST, FACTOR IN\NTHE $50 MARKETING COST
+Dialogue: 0,0:00:07.96,0:00:12.24,Caption,,0,0,0,,PLUS THE $1 SHOPIFY FEE\NAFTER THE FREE TRIAL
+Dialogue: 0,0:00:12.24,0:00:16.56,Accent,,0,0,0,,TOTAL COST:\NABOUT $90.50
+Dialogue: 0,0:00:16.56,0:00:18.82,Caption,,0,0,0,,DONE WITH\NMINIMAL EFFORT
+Dialogue: 0,0:00:18.82,0:00:21.74,Accent,,0,0,0,,AI TOOLS +\NJUST $1 TO SET UP
+Dialogue: 0,0:00:21.74,0:00:24.90,Caption,,0,0,0,,PLUS $50\NFOR MARKETING
+Dialogue: 0,0:00:24.90,0:00:27.10,Accent,,0,0,0,,NOW IMAGINE\NSCALING THIS

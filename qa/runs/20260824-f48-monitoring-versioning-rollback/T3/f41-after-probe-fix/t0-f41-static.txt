@@ -1,0 +1,17 @@
+PASS gate registry is versioned and frozen
+PASS gate registry hash lock matches
+PASS feature evidence index is versioned and frozen
+PASS feature evidence index hash lock matches
+PASS all current catalog gates default to the latest frozen evidence index
+PASS all F41 top-level schemas reject unknown fields
+PASS every gate names metric threshold slice artifact owner and rollback
+PASS every gate requires a rollback target
+PASS status ceilings require T4 and T5/T6 evidence
+PASS model/prompt changes require T4
+PASS runtime enforces critical precedence and predeclared thresholds
+PASS runtime enforces human promotion authority
+PASS runtime rejects untrusted paths
+PASS CLI exposes real registry audit and evaluation workflow
+PASS F41 acceptance contract remains canonical
+PASS roadmap selects F41 after verified F40
+16/16 F41 static checks passed

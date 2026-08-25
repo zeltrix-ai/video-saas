@@ -1,0 +1,4 @@
+{"stage":"preimplementation","case":"module-absent","expected":"red","actual":"ModuleNotFoundError","final_status":"resolved"}
+{"stage":"T1","case":"raw-index-shape","expected":"valid persisted index","actual":"optional runtime hash treated as required","final_status":"fixed-and-regression-green"}
+{"stage":"T1","case":"decision-identity","expected":"evidence-content-specific ID","actual":"same ID for changed payload","final_status":"fixed-and-regression-green"}
+{"stage":"T3-regression","case":"guideline-one-shot-worker","expected":"exclusive one-shot worker","actual":"background daemon raced queued jobs; 23/28","final_status":"environment-precondition-restored-and-rerun-28-of-28"}

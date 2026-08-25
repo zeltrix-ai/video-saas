@@ -1,0 +1,38 @@
+{
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "frozen.manifest.unchanged",
+      "pass": true
+    },
+    {
+      "name": "all.six.multiniche.cases.pass",
+      "pass": true
+    },
+    {
+      "name": "resource.metrics.recorded",
+      "pass": true
+    },
+    {
+      "name": "failure.and.cache.contracts.per.case",
+      "pass": true
+    },
+    {
+      "name": "quality.slices.recorded",
+      "pass": true
+    },
+    {
+      "name": "fake.is.explicit.no.Qwen.claim",
+      "pass": true
+    },
+    {
+      "name": "human.review.correctly.not.required",
+      "pass": true
+    },
+    {
+      "name": "promotion.scope.is.bounded",
+      "pass": true
+    }
+  ]
+}

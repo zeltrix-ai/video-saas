@@ -1,0 +1,17 @@
+{
+  "schema_version": "takeclipps-qa-run.v1",
+  "run_id": "20260824-f36-f38-specialist-plan-foundation",
+  "features": ["F36", "F38"],
+  "status": "passed",
+  "tiers": {
+    "T0": {"status": "passed", "failed_commands": 0},
+    "T1": {"status": "passed", "python_tests": 70, "php_checks": 40, "failed": 0},
+    "T2": {"status": "passed", "python_tests": 20, "database_checks": 37, "clean_schema_checks": 4, "failed": 0},
+    "T3": {"status": "passed", "checks": 20, "failed": 0},
+    "T4": {"status": "technical_pass_only", "frozen_cases": 6, "gates": 8, "failed": 0, "real_qwen_quality": false},
+    "T5": {"status": "unavailable"},
+    "T6": {"status": "not_executed"}
+  },
+  "feature_status": {"F36": "implemented", "F38": "implemented", "F37": "partial"},
+  "next_dependency_complete_slice": "F05"
+}

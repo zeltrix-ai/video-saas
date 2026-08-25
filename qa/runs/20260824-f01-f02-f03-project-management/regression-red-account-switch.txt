@@ -1,0 +1,23 @@
+PASS schema defines project_defaults
+FAIL account switches clear stale project, video, job, and settings context
+PASS schema defines project_video_setting_overrides
+PASS schema defines generation_setting_snapshots
+PASS schema defines upload_requests
+PASS schema defines batch_generation_requests
+PASS schema defines batch_generation_items
+PASS empty-project creation has a database idempotency key
+PASS empty-project API replays completed requests
+PASS upload API replays a completed request without a duplicate asset
+PASS settings API exposes effective values and reset-to-inherit
+PASS single generation uses the shared resolved-settings service
+PASS batch API creates separately traceable per-video children
+PASS batch creation locks and validates active videos
+PASS UI exposes empty-project creation
+PASS UI exposes project defaults
+PASS UI exposes explicit selected-video batch generation
+PASS UI displays inherited/overridden setting sources
+PASS UI can override and reset selected-video settings
+PASS UI submits explicit selected video IDs for a batch
+PASS F12 new-video default remains three
+PASS F12 database maximum remains enforced
+21/22 project-management checks passed

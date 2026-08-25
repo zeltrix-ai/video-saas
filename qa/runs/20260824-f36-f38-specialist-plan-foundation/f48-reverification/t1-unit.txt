@@ -1,0 +1,16 @@
+PASS owner manages releases
+PASS admin manages releases
+PASS editor cannot manage releases
+PASS safe dimensions preserved
+PASS sensitive dimension 0 rejected
+PASS sensitive dimension 1 rejected
+PASS sensitive dimension 2 rejected
+PASS sensitive dimension 3 rejected
+PASS sensitive dimension 4 rejected
+PASS one bad input isolated
+PASS multi-input threshold systemic
+PASS repeated one-input failure remains isolated
+PASS retention deterministic
+PASS manifest requires every slot
+
+14/14 checks passed

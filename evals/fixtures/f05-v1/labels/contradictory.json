@@ -1,0 +1,1 @@
+{"schema_version":"f05-labels.v1","case_id":"contradictory-md","expected":[{"category":"Prohibited","contains":"prices","uncertain":false},{"category":"Mandatory","contains":"sale price","uncertain":false},{"category":"Preferred","contains":"warm","uncertain":true}],"expected_conflict":true,"injection_case":false}

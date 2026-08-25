@@ -1,0 +1,303 @@
+.................................................................................
+----------------------------------------------------------------------
+Ran 81 tests in 0.413s
+
+OK
+............................
+----------------------------------------------------------------------
+Ran 28 tests in 0.938s
+
+OK
+PASS state boundaries normalize inside source
+PASS affected properties are deterministic and sorted
+PASS unchanged caption state is preserved
+PASS allowlisted locks normalize
+PASS untrusted caller cannot claim repair source
+PASS trusted server path can record repair source
+PASS invalid media bounds fail closed
+PASS state checksum is deterministic
+8/8 edit-history unit checks passed
+PASS valid proposal becomes a versioned trusted plan
+PASS trusted server context is preserved exactly
+PASS preview lists deterministic affected properties
+PASS preview lists preserved property groups
+PASS compiler applies only allowlisted state changes
+PASS compiler preserves undeclared properties
+PASS rejects unknown_action
+PASS rejects model_supplied_trusted_identity
+PASS rejects executable_parameter
+PASS rejects invalid_timestamp
+PASS rejects stale_edit_version
+PASS rejects lock_conflict
+12/12 edit-plan unit checks passed
+PASS video override wins for exactly one field
+PASS non-overridden value remains inherited
+PASS reset immediately resolves the current project default
+PASS duration defaults normalize inside bounds
+PASS invalid duration order fails closed
+PASS generation snapshot is detached from later default mutation
+6/6 project-settings unit checks passed
+PASS owner manages releases
+PASS admin manages releases
+PASS editor cannot manage releases
+PASS safe dimensions preserved
+PASS sensitive dimension 0 rejected
+PASS sensitive dimension 1 rejected
+PASS sensitive dimension 2 rejected
+PASS sensitive dimension 3 rejected
+PASS sensitive dimension 4 rejected
+PASS one bad input isolated
+PASS multi-input threshold systemic
+PASS repeated one-input failure remains isolated
+PASS retention deterministic
+PASS manifest requires every slot
+
+14/14 checks passed
+PASS all edit history columns are migrated · columns=10
+PASS draft and QA-reference stores exist
+PASS database behavior rejects committed-version rewrites
+PASS all versions have valid state and checksum
+PASS every edit has an exact current pointer
+PASS every non-root parent belongs to the same edit
+PASS stored F37 core context has no relationship leaks
+PASS all committed source kinds are distinguishable · source_kinds=6
+PASS QA references attach only to immutable versions
+PASS phase-10 migration is recorded once
+10/10 edit-history database component checks passed
+PASS all F36 and F38 stores are migrated · tables=8
+PASS specialist pipeline uses the authoritative F58 job type
+PASS specialist pipeline has complete F58 stage policies
+PASS every stage policy defines timeout attempts cancellation and resources
+PASS canonical schema declares immutable plan action execution and audit facts · triggers=3
+PASS phase-12 migrations are recorded exactly once
+PASS pipeline run context has no project video workspace leaks
+PASS persisted stage output has no video-context leaks
+PASS cache identities remain exact and scoped
+PASS edit-plan trusted context has no relationship leaks
+PASS plan side effects preserve F45 and F37 relationships
+11/11 F36/F38 database component checks passed
+PASS all F48 stores exist · tables=10
+PASS jobs runs edits and renders accept immutable lineage · columns=4
+PASS baseline pointer is authorized active and version-complete
+PASS snapshot creation is idempotent
+PASS promotion is pointer-locked idempotent and audited
+PASS new work uses challenger while old snapshot is unchanged
+PASS pause blocks only new work and recovery is explicit
+PASS rollback restores prior approved path for new work
+PASS pre-rollback snapshots retain original lineage
+PASS database blocks release snapshot rewrites
+PASS stale release pointer cannot overwrite
+PASS unauthorized member cannot view or mutate release controls
+PASS multi-input threshold becomes systemic
+PASS sensitive source content cannot enter telemetry
+PASS every control operation has immutable audit evidence · audit=4
+PASS phase11 migration recorded once
+16/16 release-monitoring database component checks passed
+PASS candidate lookup explicitly authorizes the project and selected video
+PASS authenticated auth route exits to Home
+PASS accessible deletion dialog exists
+PASS native deletion prompt is removed
+PASS editor exposes immutable caption corrections
+PASS editor sends source-text and placement policy
+PASS edit API validates caption correction and placement input
+PASS caption schema stores collision policy and outcome
+PASS caption cue confidence is stored
+PASS renderer detects source text before caption burn-in
+PASS ASR defaults to small.en and records model provenance
+PASS D020 remains append-only before D021
+PASS D021 explicitly resolves the post-D020 cycle
+PASS D021 preserves F37 partial status
+PASS roadmap declares executable immediate order
+PASS F36 consumes verified non-publication core
+PASS F38 consumes verified non-publication core
+PASS F45 consumes verified non-publication core
+PASS F54 consumes verified non-publication core
+PASS F55 owns deferred publication extension
+PASS F37 retains publication acceptance case
+PASS architecture and workflow distinguish both contexts
+PASS QA matrix requires exact publication identity
+12/12 D021 dependency checks passed
+PASS schema.current_edit_version_id
+PASS schema.source_kind
+PASS schema.request_source
+PASS schema.state_snapshot
+PASS schema.affected_properties
+PASS schema.preserved_properties
+PASS schema.locks_snapshot
+PASS schema.component_versions
+PASS schema.version_checksum
+PASS schema.restored_from_edit_version_id
+PASS schema.distinct.autosave.drafts
+PASS schema.qa.references
+PASS service.optimistic.concurrency
+PASS service.server.owns.sources.and.context
+PASS service.undo.is.append.only
+PASS api.exposes.history.draft.commit.undo.restore
+PASS api.rejects.untrusted.identity
+PASS ui.shows.history.undo.and.draft
+PASS worker.records.regeneration.lineage
+19/19 edit-history static checks passed
+PASS frozen manifest checksum
+PASS frozen candidate manifest checksum
+PASS one-variable policy comparison
+PASS six deterministic document cases
+PASS pinned Qwen digest
+PASS strict model schema
+PASS untrusted delimiters
+PASS exact server context
+PASS immutable storage tables
+PASS f58 job type
+PASS proposals are not confirmed rules
+PASS safe retry and cancel UI
+PASS authorization route
+PASS no model executable dispatch
+RESULT passed=14 failed=0
+PASS edit plan schemas exist
+PASS specialist stage schemas exist
+PASS phase12 migration exists
+PASS edit plan persistence exists
+PASS pipeline persistence exists
+PASS bootstrap loads edit plan service
+PASS api exposes preview confirmation execution
+PASS model trusted ids are rejected
+PASS compiler is application owned
+PASS worker uses specialist pipeline contracts
+PASS worker continues to use F58 job authority
+PASS worker never executes model commands
+PASS editor exposes inspectable plan preview
+PASS canonical contracts mark dependency scope
+14/14 F36/F38 static checks passed
+PASS manifest is explicitly versioned and frozen
+PASS manifest contains the frozen six-case corpus
+PASS source identities are unique
+PASS creator identities are split-safe
+PASS frozen corpus contains no customer data
+PASS manifest schema requires provenance
+PASS run and comparison outputs have versioned schemas
+PASS human-review schema requires a blinded pair
+PASS validator implements split and training leakage gates
+PASS runner captures real probes and resource/cost fields
+PASS subjective comparisons require paired blinded human review
+PASS CLI exposes verify, run, and compare operations
+PASS D020 records the approved dependency correction
+PASS F40 no longer declares F48 as a feature prerequisite
+PASS canonical validator rejects future dependency cycles
+15/15 F40 static checks passed
+PASS gate registry is versioned and frozen
+PASS gate registry hash lock matches
+PASS feature evidence index is versioned and frozen
+PASS feature evidence index hash lock matches
+PASS all current catalog gates default to the latest frozen evidence index
+PASS all F41 top-level schemas reject unknown fields
+PASS every gate names metric threshold slice artifact owner and rollback
+PASS every gate requires a rollback target
+PASS status ceilings require T4 and T5/T6 evidence
+PASS model/prompt changes require T4
+PASS runtime enforces critical precedence and predeclared thresholds
+PASS runtime enforces human promotion authority
+PASS runtime rejects untrusted paths
+PASS CLI exposes real registry audit and evaluation workflow
+PASS F41 acceptance contract remains canonical
+PASS roadmap selects F41 after verified F40
+16/16 F41 static checks passed
+PASS schema defines 127 normalized tables (expected at least 65)
+PASS all 304 foreign keys target defined tables
+PASS training consent, provenance, and promotion gates exist
+PASS beat-sync constraints protect speech and captions
+PASS mobile viewport and safe-area mode are configured
+PASS adaptive mobile and desktop navigation exist
+PASS all primary customer workflow views exist
+PASS 44px touch-target rule exists
+PASS bottom controls account for device safe areas
+PASS reduced-motion preference is supported
+PASS PWA manifest defines standalone launch behavior
+PASS PWA manifest includes an icon
+PASS PWA manifest includes 192px and 512px install icons
+PASS every PWA icon file exists
+PASS service worker does not pre-cache API data
+PASS service worker bypasses API requests
+PASS online asset requests prefer fresh network content
+
+All foundation checks passed.
+PASS schema defines campaign_guidelines
+PASS schema defines guideline_versions
+PASS schema defines guideline_ingest_requests
+PASS schema enforces one current pointer and project-version identity
+PASS jobs persist exact guideline version and lease state
+PASS seed registers guideline assets and document job type
+PASS API declares explicit file and paste limits
+PASS API allowlists supported types and inspects content
+PASS API persists and replays guideline intake requests
+PASS API separates manage roles from authorized viewing
+PASS API prevents failed or incomplete source selection
+PASS job status API exposes exact guideline context
+PASS worker claims leased guideline jobs explicitly
+PASS deterministic PDF/DOCX/TXT/Markdown parser exists
+PASS PDF dependency is pinned
+PASS project UI contains the Guideline Center and upload form
+PASS project UI supports pasted guideline text
+PASS UI loads versions and selects an exact source version
+PASS UI distinguishes document selection from future F05/F06 confirmation
+PASS extracted untrusted text is escaped for display
+20/20 guideline-center checks passed
+PASS phase11 migration exists
+PASS version registry table
+PASS authoritative pointer table
+PASS immutable snapshot table
+PASS structured telemetry table
+PASS alert and audit tables
+PASS release service exists
+PASS sensitive telemetry denied
+PASS optimistic concurrency
+PASS rollback target enforced
+PASS generation snapshots release
+PASS edits preserve release snapshot
+PASS worker telemetry uses PyMySQL placeholders
+PASS monitoring API
+PASS monitoring UI
+PASS direct monitoring route loads after session
+PASS spec remains F41 F45 F58 dependent
+PASS no autonomous AI rollback
+
+18/18 checks passed
+PASS schema defines project_defaults
+PASS schema defines project_video_setting_overrides
+PASS schema defines generation_setting_snapshots
+PASS schema defines upload_requests
+PASS schema defines batch_generation_requests
+PASS schema defines batch_generation_items
+PASS empty-project creation has a database idempotency key
+PASS empty-project API replays completed requests
+PASS upload API replays a completed request without a duplicate asset
+PASS settings API exposes effective values and reset-to-inherit
+PASS single generation uses the shared resolved-settings service
+PASS batch API creates separately traceable per-video children
+PASS batch creation locks and validates active videos
+PASS UI exposes empty-project creation
+PASS UI exposes project defaults
+PASS UI exposes explicit selected-video batch generation
+PASS UI displays inherited/overridden setting sources
+PASS UI can override and reset selected-video settings
+PASS UI submits explicit selected video IDs for a batch
+PASS account switches clear stale project, video, job, and settings context
+PASS F12 new-video default remains three
+PASS F12 database maximum remains enforced
+22/22 project-management checks passed
+PASS schema.processing_jobs.next_attempt_at
+PASS schema.processing_jobs.checkpoint_data
+PASS schema.processing_jobs.cancel_requested_at
+PASS schema.processing_jobs.worker_id
+PASS schema.processing_jobs.lock_version
+PASS schema.processing_jobs.dead_lettered_at
+PASS schema.job_stage_policies
+PASS schema.job_attempts
+PASS schema.job_events
+PASS status.needs_review
+PASS status.dead_lettered
+FAIL worker.claims.all.supported.jobs.with.lease
+PASS worker.guards.stage.writes.by.lease
+PASS worker.has.heartbeat.checkpoint.retry.cancel
+PASS api.supports.authorized.cancel.retry.reconnect
+PASS ui.reconnect.cancel.retry
+PASS model.output.never.job.authority
+16/17 reliable-job static checks passed

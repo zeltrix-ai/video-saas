@@ -1,0 +1,18 @@
+{
+  "schema_version": "phase0-dependency-audit.v1",
+  "candidate": "F05",
+  "candidate_dependencies": ["F04", "F36", "F38"],
+  "phase0_edges": {
+    "F36": ["F37", "F41", "F45", "F48"],
+    "F37": ["F58"],
+    "F38": ["F37", "F40", "F41", "F48", "F58"],
+    "F40": ["F48"],
+    "F41": ["F40"],
+    "F45": ["F37", "F41"],
+    "F48": ["F41", "F45", "F58"],
+    "F58": ["F41"]
+  },
+  "strongly_connected_group": ["F37", "F40", "F41", "F45", "F48", "F58"],
+  "smallest_cycle": ["F40", "F48", "F41", "F40"],
+  "recommended_bootstrap_decision": "Remove F48 as an implementation prerequisite of F40 while preserving F40 rollback evidence requirements, then implement F40 first."
+}

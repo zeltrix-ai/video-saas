@@ -1,0 +1,7 @@
+Superseded first attempt (not a final gate result):
+
+MariaDB rejected creation of the self-referential composite edit-version parent
+foreign key when the referenced composite unique index was being created in the
+same ALTER TABLE operation (errno 150). No schema_migrations success record was
+written. The migration was made resumable and split into index-before-foreign-
+key steps; the rerun completed and the migration is recorded exactly once.

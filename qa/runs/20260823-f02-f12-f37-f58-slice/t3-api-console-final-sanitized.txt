@@ -1,0 +1,26 @@
+PASS upload.first
+PASS upload.second.same_project
+PASS upload.third.same_project
+PASS three.unique.video_ids
+PASS project.contains.three.videos
+PASS new.videos.default.three
+PASS settings.video.28.1
+PASS settings.video.29.3
+PASS settings.video.30.5
+PASS generation.maximum.five
+PASS rename.stable.identity
+PASS reorder.stable.identities
+PASS authorization.outside.workspace
+PASS multi.project.requires.selection
+PASS generation.selected.video
+PASS generation.idempotent.replay
+PASS worker.dispatch.claimed
+PASS job.video.progress.attempts
+PASS candidates.only.video.b
+PASS requested.count.is.ceiling
+PASS video.a.has.no.video.b.candidates
+PASS chat.ready.context.exact
+PASS stale.cross.video.context.rejected
+PASS archive.one.preserves.siblings
+PASS single.video.project.compatibility
+RESULT passed=27 failed=0 evidence=E:\Clip SAAS\qa\runs\20260823-f02-f12-f37-f58-slice\t3-api-results.json

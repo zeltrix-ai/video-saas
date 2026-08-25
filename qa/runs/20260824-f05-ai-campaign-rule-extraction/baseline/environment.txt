@@ -1,0 +1,7 @@
+database_sha256=66653D6AC0C6AEA7FC18D31D6FFF3C1D79068B79D3FA3EF945B2B741384F61B9
+python=Python 3.11.4
+gpu=NVIDIA GeForce RTX 3050 Laptop GPU, 610.62, 4096 MiB
+model=qwen3-vl:2b-instruct
+model_digest=ea422f1e73652a95479954d8572d3c8c6022f628ce2d38a1a04aae1b7f2d5300
+model_size=1889519783
+Name: PyMySQL Version: 1.1.2 Summary: Pure Python MySQL Driver Home-page:  Author:  Author-email: Inada Naoki <songofacandy@gmail.com>, Yutaka Matsubara <yutaka.matsubara@gmail.com> License:  Location: E:\Clip SAAS\worker\.venv\Lib\site-packages Requires:  Required-by:  --- Name: pypdf Version: 6.16.2 Summary: A pure-python PDF library capable of splitting, merging, cropping, and transforming PDF files Home-page:  Author:  Author-email: Mathieu Fenniak <biziqe@mathieu.fenniak.net> License:  Location: E:\Clip SAAS\worker\.venv\Lib\site-packages Requires:  Required-by: 

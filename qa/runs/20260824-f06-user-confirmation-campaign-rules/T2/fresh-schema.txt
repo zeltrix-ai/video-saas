@@ -1,0 +1,4 @@
+tables=5
+snapshot_columns=3
+immutable_triggers=6
+result=PASS

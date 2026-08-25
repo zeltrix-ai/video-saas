@@ -1,0 +1,9 @@
+Database final state:
+- 20260824_phase10_edit_history.sql recorded exactly once
+- trg_edit_versions_immutable count: 1
+- committed edit versions missing checksums: 0
+
+Runtime restoration:
+- takeclipps worker launcher PID 10016 is running from worker/.venv
+- worker child PID 17880 is running from E:/Python/python.exe
+- GET http://127.0.0.1/takeclipps/api/health.php returned status=ok, database=connected

@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "status": "reference_logic_not_performance_labels",
+  "global_rule": "Choose a hook because its reasoning matches the niche, moment, audience desire, and available evidence. Never copy a sentence and swap nouns.",
+  "families": [
+    {
+      "name": "Curiosity Gap",
+      "core_logic": "Expose enough of an unusual outcome or unresolved situation to create a precise unanswered question.",
+      "best_when": "The clip contains a genuine surprise, reversal, hidden cause, or delayed explanation.",
+      "evidence_tags": ["unexpected_event", "reveal", "contrast", "unresolved_question"],
+      "failure_modes": ["Vague mystery with no identifiable topic", "Teasing a reveal absent from the clip", "Hiding so much context that the viewer is confused"]
+    },
+    {
+      "name": "Result First",
+      "core_logic": "Lead with the outcome the target viewer wants, then make them watch for the method, proof, or explanation.",
+      "best_when": "A measurable or clearly demonstrated result is visible or stated and the clip explains how it happened.",
+      "evidence_tags": ["measured_result", "demonstrated_outcome", "before_after"],
+      "failure_modes": ["Presenting aspiration as achieved fact", "Removing costs or conditions that change the meaning", "Opening with a number that the payoff does not support"]
+    },
+    {
+      "name": "Specificity",
+      "core_logic": "Use a verified number, time, object, place, or sharply defined event to make the promise concrete and credible.",
+      "best_when": "The source provides exact details that matter to the niche.",
+      "evidence_tags": ["verified_number", "verified_time", "named_object", "precise_event"],
+      "failure_modes": ["Invented precision", "A number without context", "Specific wording that misstates the source"]
+    },
+    {
+      "name": "Identity / Fan Callout",
+      "core_logic": "Signal immediately that the clip is for a recognizable community, role, skill level, or fandom.",
+      "best_when": "The content genuinely addresses or rewards knowledge specific to that audience.",
+      "evidence_tags": ["audience_identity", "fandom_context", "role_specific_problem"],
+      "failure_modes": ["Calling out an audience the content does not serve", "Using identity as decoration", "Overly broad labels that add no relevance"]
+    },
+    {
+      "name": "Contrarian / Hot Take",
+      "core_logic": "Challenge a familiar belief and create tension between the default view and a defensible alternative.",
+      "best_when": "The speaker clearly argues against a known norm and provides reasoning or evidence.",
+      "evidence_tags": ["contrarian_claim", "myth_correction", "norm_challenge"],
+      "failure_modes": ["Manufacturing controversy", "Removing qualifying context", "Claiming disagreement where none exists"]
+    },
+    {
+      "name": "Question",
+      "core_logic": "Turn the clip's central uncertainty into a question the payoff can answer.",
+      "best_when": "The question is specific, relevant to the niche, and resolved or meaningfully explored.",
+      "evidence_tags": ["answerable_question", "testable_claim", "decision_point"],
+      "failure_modes": ["Generic rhetorical question", "Question unrelated to the payoff", "Implying certainty while using question punctuation as cover"]
+    },
+    {
+      "name": "Warning / Mistake",
+      "core_logic": "Surface a costly, risky, or common error so viewers watch to avoid it.",
+      "best_when": "The clip identifies a real mistake, consequence, and corrective lesson.",
+      "evidence_tags": ["mistake", "risk", "failure", "corrective_action"],
+      "failure_modes": ["Fear without a real consequence", "Calling a preference a mistake", "Withholding the correction beyond the clip"]
+    },
+    {
+      "name": "POV / Relatable",
+      "core_logic": "Frame the moment as a recognizable experience that lets the target viewer see themselves in it.",
+      "best_when": "The situation, reaction, or frustration is common and visually or verbally legible.",
+      "evidence_tags": ["relatable_situation", "shared_frustration", "recognizable_behavior"],
+      "failure_modes": ["Forcing a meme frame onto unrelated footage", "Assuming an identity not supported by context", "Relatability so broad it becomes generic"]
+    },
+    {
+      "name": "Story Cold Open",
+      "core_logic": "Begin inside the most consequential moment, then let the viewer reconstruct how the situation developed.",
+      "best_when": "A narrative has clear stakes, sequence, and enough surrounding context to remain understandable.",
+      "evidence_tags": ["narrative_turn", "high_stakes_moment", "cause_and_effect"],
+      "failure_modes": ["Starting after essential setup", "Using a dramatic line with no resolution", "Reordering events into a false story"]
+    },
+    {
+      "name": "Reaction",
+      "core_logic": "Use an authentic emotional response as evidence that something significant, funny, shocking, or impressive happened.",
+      "best_when": "The triggering event and reaction are both present or immediately connected.",
+      "evidence_tags": ["visible_reaction", "audio_reaction", "trigger_event"],
+      "failure_modes": ["Reaction detached from its cause", "Exaggerating weak emotion", "Using a reaction shot from another moment"]
+    },
+    {
+      "name": "Quote / Statement",
+      "core_logic": "Lead with the speaker's strongest self-contained claim when the wording itself carries authority, conflict, insight, or emotion.",
+      "best_when": "The quote is exact, understandable alone, and supported by the following context.",
+      "evidence_tags": ["strong_quote", "self_contained_claim", "speaker_authority"],
+      "failure_modes": ["Paraphrasing as a direct quote", "Removing qualifiers", "Selecting a sentence that depends on missing context"]
+    },
+    {
+      "name": "Debate / Comment",
+      "core_logic": "Expose a defensible disagreement or unresolved choice that naturally invites viewers to take a side.",
+      "best_when": "The source contains competing views, a disputed judgment, or a meaningful tradeoff.",
+      "evidence_tags": ["disagreement", "tradeoff", "competing_views"],
+      "failure_modes": ["Fabricated conflict", "Engagement bait without substance", "Reducing a nuanced point to a false binary"]
+    },
+    {
+      "name": "Comparison",
+      "core_logic": "Place two options, states, methods, or outcomes side by side so the difference becomes the reason to watch.",
+      "best_when": "The clip provides a fair comparison with a visible or explained dimension.",
+      "evidence_tags": ["comparison", "alternative_options", "performance_difference"],
+      "failure_modes": ["Comparing unlike conditions", "Declaring a winner before evidence", "Omitting the comparison criterion"]
+    },
+    {
+      "name": "Authority / Lesson",
+      "core_logic": "Use credible expertise or lived experience to promise a distilled lesson.",
+      "best_when": "The speaker's authority is established in the source and the clip contains an actionable insight.",
+      "evidence_tags": ["speaker_authority", "experience", "actionable_lesson"],
+      "failure_modes": ["Invented credentials", "Authority without a useful lesson", "Treating confidence as expertise"]
+    },
+    {
+      "name": "Prediction / Stakes",
+      "core_logic": "Make a future outcome matter by naming what could happen and why the viewer should care.",
+      "best_when": "The source supports a forecast, live uncertainty, deadline, or consequence.",
+      "evidence_tags": ["forecast", "future_consequence", "live_uncertainty", "stakes"],
+      "failure_modes": ["Certainty without evidence", "Artificial stakes", "Prediction unrelated to the selected moment"]
+    },
+    {
+      "name": "Tease / Reveal",
+      "core_logic": "Promise a concrete visual, answer, object, result, or identity that appears within the clip.",
+      "best_when": "The reveal is real, legible, and worth the short delay.",
+      "evidence_tags": ["reveal", "visual_payoff", "answer", "discovery"],
+      "failure_modes": ["Reveal outside the clip", "Payoff too weak for the tease", "Giving away the entire reveal before tension forms"]
+    },
+    {
+      "name": "Educational Value",
+      "core_logic": "State the useful skill, explanation, framework, or takeaway the viewer will gain quickly.",
+      "best_when": "The clip independently teaches something accurate and usable.",
+      "evidence_tags": ["tutorial_step", "explanation", "framework", "actionable_lesson"],
+      "failure_modes": ["Promising a complete lesson from an incomplete fragment", "Generic value wording", "Advice without enough context to apply safely"]
+    },
+    {
+      "name": "Transformation / Before-After",
+      "core_logic": "Contrast an initial state with a meaningfully changed final state and create interest in the process.",
+      "best_when": "Both states or reliable evidence of them are present and causally connected.",
+      "evidence_tags": ["before_after", "progress", "transformation", "demonstrated_outcome"],
+      "failure_modes": ["Showing only the after state", "False causal attribution", "Using unrelated before and after footage"]
+    },
+    {
+      "name": "Urgency / Time",
+      "core_logic": "Use a real deadline, time limit, last chance, or rapid process to increase immediate stakes.",
+      "best_when": "Time materially affects the event or value.",
+      "evidence_tags": ["deadline", "time_limit", "last_second", "rapid_process"],
+      "failure_modes": ["Fake urgency", "A countdown that changes nothing", "Time claim absent from the source"]
+    },
+    {
+      "name": "Context / Clipping",
+      "core_logic": "Add the minimum missing setup that makes a powerful extracted moment understandable as a standalone short.",
+      "best_when": "The raw moment is strong but depends on a person, event, score, challenge, or prior statement.",
+      "evidence_tags": ["required_context", "event_setup", "speaker_setup", "score_state"],
+      "failure_modes": ["Explaining too much before the action", "Adding context not in the source", "Leaving pronouns or stakes unresolved"]
+    },
+    {
+      "name": "Visual Pattern Interrupt",
+      "core_logic": "Open on a visually unusual, high-motion, high-contrast, or immediately legible frame that interrupts scrolling before text explains it.",
+      "best_when": "The footage itself contains a relevant visual event, not a decorative effect added to weak content.",
+      "evidence_tags": ["visual_anomaly", "high_motion", "visual_payoff", "scene_change"],
+      "failure_modes": ["Effect unrelated to content", "Motion obscuring evidence", "Replacing semantic hook quality with editing noise"]
+    },
+    {
+      "name": "Emotion / Stakes",
+      "core_logic": "Make the emotional consequence or human cost immediately legible so the event matters beyond information alone.",
+      "best_when": "The source contains authentic emotion tied to a clear cause and consequence.",
+      "evidence_tags": ["emotion", "human_consequence", "stakes", "visible_reaction"],
+      "failure_modes": ["Manipulative emotion unsupported by footage", "Emotion detached from context", "Overstating mild stakes"]
+    },
+    {
+      "name": "Social Proof / Replay",
+      "core_logic": "Use verified adoption, performance, audience response, or a replay-worthy moment as evidence that attention is deserved.",
+      "best_when": "The source includes legitimate metrics, repeated success, audience reaction, or an event worth rewatching.",
+      "evidence_tags": ["verified_metric", "audience_response", "repeat_success", "replay_event"],
+      "failure_modes": ["Fake popularity", "Unverifiable metric", "Using views as the only reason the content matters"]
+    },
+    {
+      "name": "Challenge / Test",
+      "core_logic": "Define a constraint, experiment, opponent, or success condition so viewers watch to learn whether it can be completed.",
+      "best_when": "Rules, attempt, progress, and outcome are present or meaningfully advanced within the clip.",
+      "evidence_tags": ["challenge", "testable_claim", "constraint", "success_condition"],
+      "failure_modes": ["Missing rules", "No visible test or progress", "Ending before any meaningful outcome or milestone"]
+    },
+    {
+      "name": "Direct Promise",
+      "core_logic": "State a clear benefit the clip will deliver immediately, with minimal mystery.",
+      "best_when": "The clip provides the promised answer, method, resource, or decision support on its own.",
+      "evidence_tags": ["actionable_lesson", "answer", "resource", "demonstrated_method"],
+      "failure_modes": ["Benefit not delivered", "Generic promise", "Guarantee stronger than the evidence"]
+    }
+  ]
+}

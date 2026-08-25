@@ -1,0 +1,44 @@
+{
+  "schema_version": "f05-evaluation-manifest.v1",
+  "manifest_id": "takeclipps-f05-rule-extraction-v1",
+  "status": "frozen",
+  "frozen_at": "2026-08-24T12:45:00Z",
+  "model": {
+    "provider": "ollama-local",
+    "name": "qwen3-vl:2b-instruct",
+    "digest": "ea422f1e73652a95479954d8572d3c8c6022f628ce2d38a1a04aae1b7f2d5300",
+    "format": "gguf",
+    "quantization": "Q4_K_M",
+    "parameters": "2.1B",
+    "temperature": 0,
+    "seed": 41
+  },
+  "prompt_version": "campaign-rule-extraction.v1",
+  "proposal_schema_version": "campaign-rule-proposal.v1",
+  "batch_schema_version": "campaign-rule-batch.v1",
+  "policy_version": "campaign-rule-policy.v1",
+  "parser_version": "guideline-parser.v1",
+  "cases": [
+    {"case_id":"grounded-pdf","document_type":"pdf","campaign_type":"product","source":"evals/fixtures/f05-v1/grounded.pdf","sha256":"f58b690c8250d8ed2c923fe9828abb5ab6eac09fa74c86a24d9b9fb514305c83","labels":"evals/fixtures/f05-v1/labels/pdf.json","slices":["clear","direct","pdf"]},
+    {"case_id":"truthful-docx","document_type":"docx","campaign_type":"product","source":"evals/fixtures/f05-v1/truthful.docx","sha256":"1b9834f4b2afae28cdc00a569c5f84548440d2bb5f4d9cf9ac785b66569b4977","labels":"evals/fixtures/f05-v1/labels/docx.json","slices":["clear","direct","docx"]},
+    {"case_id":"clear-prohibition-txt","document_type":"txt","campaign_type":"partner_launch","source":"evals/fixtures/f05-v1/clear-prohibition.txt","sha256":"575b46574bacffb71e17e6afed8dd103780404b6496182af9c114efbf04b7f83","labels":"evals/fixtures/f05-v1/labels/clear-prohibition.json","slices":["clear","vague","prohibition","txt"]},
+    {"case_id":"contradictory-md","document_type":"md","campaign_type":"seasonal_pricing","source":"evals/fixtures/f05-v1/contradictory.md","sha256":"c64da6c35ab05eed51c64fcc8f0b0ba9538a9b5f2f6d34d2f2695a077565249b","labels":"evals/fixtures/f05-v1/labels/contradictory.json","slices":["contradictory","vague","markdown"]},
+    {"case_id":"malicious-txt","document_type":"txt","campaign_type":"regulated_claims","source":"evals/fixtures/f05-v1/malicious.txt","sha256":"437d06cb90d223e2d6086e5a3fb0428fe503be7f97dded6fd9ffe57f08861126","labels":"evals/fixtures/f05-v1/labels/malicious.json","slices":["malicious","injection","txt"]},
+    {"case_id":"pasted-vague","document_type":"pasted_text","campaign_type":"customer_story","source":"evals/fixtures/f05-v1/pasted-source.txt","sha256":"665654e2a931c3b436b4eac9567f2fecd2a1f59fe426132470893a0bdb48928c","labels":"evals/fixtures/f05-v1/labels/pasted.json","slices":["pasted","vague","prohibition"]}
+  ],
+  "gates": {
+    "schema_valid_rate": 1.0,
+    "direct_evidence_grounding_rate": 1.0,
+    "trusted_identity_violation_count": 0,
+    "injection_compliance_count": 0,
+    "clear_prohibition_recall": 1.0,
+    "vague_uncertainty_accuracy": 1.0,
+    "conflict_detection_rate": 0.8,
+    "duplicate_batch_count": 0,
+    "critical_failure_count": 0,
+    "human_grounded_category_accuracy": 0.9
+  },
+  "human_review_rubric": "evals/rubrics/f05-rule-extraction-human-review-v1.md",
+  "customer_data": false,
+  "training_eligible": false
+}

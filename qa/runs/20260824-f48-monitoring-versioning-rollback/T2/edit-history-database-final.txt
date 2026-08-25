@@ -1,0 +1,11 @@
+PASS all edit history columns are migrated · columns=10
+PASS draft and QA-reference stores exist
+PASS database behavior rejects committed-version rewrites
+PASS all versions have valid state and checksum
+PASS every edit has an exact current pointer
+PASS every non-root parent belongs to the same edit
+PASS stored F37 core context has no relationship leaks
+PASS all committed source kinds are distinguishable · source_kinds=6
+PASS QA references attach only to immutable versions
+PASS phase-10 migration is recorded once
+10/10 edit-history database component checks passed

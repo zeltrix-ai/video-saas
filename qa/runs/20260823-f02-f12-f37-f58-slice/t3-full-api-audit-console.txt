@@ -1,0 +1,517 @@
+[33;1mWARNING: generations.cross_user expected 403 but received 404[0m
+{
+  "total": 72,
+  "passed": 71,
+  "failed": 1,
+  "project_id": 30,
+  "candidate_id": 18,
+  "generation_job_id": 32,
+  "render_job_id": 33,
+  "output_asset_id": 69,
+  "results": [
+    {
+      "name": "health.get",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": "ok"
+    },
+    {
+      "name": "health.method_not_allowed",
+      "actual": 405,
+      "expected": "405",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "auth.register.validation",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "auth.register.owner",
+      "actual": 201,
+      "expected": "201",
+      "pass": true,
+      "detail": "registered"
+    },
+    {
+      "name": "auth.register.reviewer",
+      "actual": 201,
+      "expected": "201",
+      "pass": true,
+      "detail": "registered"
+    },
+    {
+      "name": "auth.register.outsider",
+      "actual": 201,
+      "expected": "201",
+      "pass": true,
+      "detail": "registered"
+    },
+    {
+      "name": "auth.register.duplicate",
+      "actual": 409,
+      "expected": "409",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "auth.session.owner",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "auth.login.invalid",
+      "actual": 401,
+      "expected": "401",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "auth.login.valid",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": "signed_in"
+    },
+    {
+      "name": "auth.logout.csrf_required",
+      "actual": 403,
+      "expected": "403",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "auth.logout.valid",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "projects.get.empty",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "projects.csrf_required",
+      "actual": 403,
+      "expected": "403",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "projects.cross_workspace",
+      "actual": 403,
+      "expected": "403",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "projects.create",
+      "actual": 201,
+      "expected": "201",
+      "pass": true,
+      "detail": 29
+    },
+    {
+      "name": "generations.no_source",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "projects.method_not_allowed",
+      "actual": 405,
+      "expected": "405",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "uploads.csrf_required",
+      "actual": 403,
+      "expected": "403",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "uploads.missing_video",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "uploads.valid_video",
+      "actual": 201,
+      "expected": "201",
+      "pass": true,
+      "detail": 30
+    },
+    {
+      "name": "music.get.empty",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "music.missing_file",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "music.upload",
+      "actual": 201,
+      "expected": "201",
+      "pass": true,
+      "detail": 67
+    },
+    {
+      "name": "music.cross_user",
+      "actual": 404,
+      "expected": "404",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "generations.validation",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "generations.cross_user",
+      "actual": 404,
+      "expected": "403",
+      "pass": false,
+      "detail": null
+    },
+    {
+      "name": "generations.queue",
+      "actual": 202,
+      "expected": "202",
+      "pass": true,
+      "detail": 32
+    },
+    {
+      "name": "jobs.generate.terminal",
+      "actual": "200:succeeded",
+      "expected": "200:succeeded",
+      "pass": true,
+      "detail": "complete:100"
+    },
+    {
+      "name": "jobs.validation",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "jobs.cross_user",
+      "actual": 404,
+      "expected": "404",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "candidates.validation",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "candidates.cross_user",
+      "actual": 404,
+      "expected": "404",
+      "pass": true,
+      "detail": "returned=0"
+    },
+    {
+      "name": "candidates.get",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "name": "media.validation",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media.cross_user",
+      "actual": 404,
+      "expected": "404",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "media.range",
+      "actual": 206,
+      "expected": "206",
+      "pass": true,
+      "detail": 100
+    },
+    {
+      "name": "media.invalid_range",
+      "actual": 416,
+      "expected": "416",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "consent.get",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "consent.cross_workspace",
+      "actual": 403,
+      "expected": "403",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "consent.grant",
+      "actual": 201,
+      "expected": "201",
+      "pass": true,
+      "detail": 10
+    },
+    {
+      "name": "feedback.validation",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feedback.cross_user",
+      "actual": 403,
+      "expected": "403",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "feedback.valid",
+      "actual": 201,
+      "expected": "201",
+      "pass": true,
+      "detail": "training=True"
+    },
+    {
+      "name": "feedback.idempotency",
+      "actual": 409,
+      "expected": "409",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "preferences.get",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "preferences.csrf_required",
+      "actual": 403,
+      "expected": "403",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "preferences.reset_disposable",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "comments.validation",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "comments.create",
+      "actual": 201,
+      "expected": "201",
+      "pass": true,
+      "detail": 8
+    },
+    {
+      "name": "comments.get",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "comments.cross_user",
+      "actual": 404,
+      "expected": "404",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "comments.resolve",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "comments.resolve.cross_user",
+      "actual": 404,
+      "expected": "404",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "approvals.nonmember_reviewer",
+      "actual": 403,
+      "expected": "403",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "approvals.create",
+      "actual": 201,
+      "expected": "201",
+      "pass": true,
+      "detail": 8
+    },
+    {
+      "name": "approvals.get.reviewer",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "approvals.decide",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "approvals.decide.cross_user",
+      "actual": 404,
+      "expected": "404",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "notifications.get.owner",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "name": "notifications.mark_all",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "notifications.get.reviewer",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "edits.get",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "edits.cross_user",
+      "actual": 404,
+      "expected": "404",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "edits.invalid_boundaries",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "edits.queue",
+      "actual": 202,
+      "expected": "202",
+      "pass": true,
+      "detail": "cues=0"
+    },
+    {
+      "name": "jobs.render.terminal",
+      "actual": "200:succeeded",
+      "expected": "200:succeeded",
+      "pass": true,
+      "detail": "complete:100"
+    },
+    {
+      "name": "edits.output",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": "render=succeeded,asset=69"
+    },
+    {
+      "name": "media.rendered_output",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": 32229
+    },
+    {
+      "name": "account_data.get",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "deletion.invalid_confirmation_only",
+      "actual": 422,
+      "expected": "422",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "projects.get.final",
+      "actual": 200,
+      "expected": "200",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

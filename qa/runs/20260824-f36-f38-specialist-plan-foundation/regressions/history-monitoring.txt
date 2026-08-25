@@ -1,0 +1,33 @@
+## edit-history
+PASS two.video.context.created
+PASS regeneration.produced.two.exact.clips
+PASS regeneration.root.complete.lineage
+PASS autosave.draft.not.committed
+PASS manual.commit.parent.actor.and.idempotency
+PASS concurrent.same.parent.single.winner
+PASS stale.parent.zero.side.effects
+PASS undo.append.only.restores.expected.state
+PASS undo.is.undoable
+PASS repair.version.distinct.and.audited
+PASS chat.version.trusted.distinct.and.locked
+PASS restore.is.append.only.checkpoint
+PASS public.model.source.cannot.forge.repair
+PASS outside.workspace.version.hidden
+PASS cross.video.version.rejected
+PASS graph.context.and.draft.invariants
+PASS database.blocks.history.rewrite
+RESULT passed=19 failed=0 evidence=E:\Clip SAAS\qa\runs\20260824-f36-f38-specialist-plan-foundation\regressions\edit-history.json
+## monitoring-release
+PASS authorized.dashboard.bootstraps.version.complete.pointer
+PASS outside.workspace.telemetry.hidden
+PASS viewer.cannot.view.or.control.release
+PASS new.generation.freezes.release.snapshot
+PASS promotion.authorized.idempotent.and.rollback.targeted
+PASS generation.job.edit.render.share.exact.challenger.lineage
+PASS pause.blocks.new.work.with.zero.job.side.effects
+PASS rollback.restores.baseline.for.only.new.work
+PASS historical.artifacts.retain.challenger.after.rollback
+PASS structured.telemetry.and.audit.are.safe.and.complete
+PASS dashboard.shows.restored.pointer.and.immutable.audit
+RESULT passed=13 failed=0 evidence=E:\Clip SAAS\qa\runs\20260824-f36-f38-specialist-plan-foundation\regressions\monitoring-release.json
+failed_commands=0

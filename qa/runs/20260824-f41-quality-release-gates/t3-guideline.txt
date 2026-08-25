@@ -1,0 +1,27 @@
+PASS project.created
+PASS center.empty.and.authorized
+PASS upload.idempotent.same.version.job
+PASS pdf.worker.success
+PASS job.exact.context.visible
+PASS concurrent.duplicate.one.version.and.job
+PASS concurrent.document.job.processes.once
+PASS extract.valid-guideline.docx
+PASS extract.valid-guideline.txt
+PASS extract.valid-guideline.md
+PASS paste.extract.store.version.display
+PASS immutable.sequential.version.numbers
+PASS select.current.source.explicit
+PASS new.selection.preserves.immutable.prior.version
+PASS outsider.denied.project.and.job
+PASS viewer.can.view.and.download
+PASS viewer.cannot.upload.or.select
+PASS project.context.isolation
+PASS concurrent.first.selection.exactly.one.current
+PASS unsupported.empty.oversized.fail.before.job
+PASS failure.corrupt_pdf
+PASS failure.encrypted_pdf
+PASS corrupt.docx.fails.safely
+PASS embedded.instructions.remain.untrusted.data
+PASS expired.lease.recovered.safely
+PASS database.context.and.current.invariants
+RESULT passed=28 failed=0 evidence=E:\Clip SAAS\qa\runs\20260824-f41-quality-release-gates\guideline-results.json

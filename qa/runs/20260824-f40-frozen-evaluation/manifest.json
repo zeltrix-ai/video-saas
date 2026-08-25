@@ -1,0 +1,12 @@
+{
+  "schema_version":"qa-frozen-input-reference.v1",
+  "evaluation_manifest":"evals/manifests/f40-multi-niche-v1.json",
+  "evaluation_manifest_sha256":"1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+  "evaluation_schema":"evals/schemas/frozen-evaluation-manifest.v1.schema.json",
+  "evaluation_schema_sha256":"224E44E5445B27C2DECC9B26814AFE89E5BB3D8C0F648A315CB17C3C319225FE",
+  "fixture_count":6,
+  "fixture_bytes":2365526,
+  "customer_data":false,
+  "generator_sha256":"9CD2FE64AE0FB47423E9483790803C1043FA9C7BDA943DC5BE36758E45209E57",
+  "training_registry_sha256":"85EA3019DC99817302E7F2227198708A3AC2C7C0AE79DEC8D8BBA7A87F4F8F10"
+}

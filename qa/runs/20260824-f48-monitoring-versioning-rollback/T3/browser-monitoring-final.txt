@@ -1,0 +1,27 @@
+F48 browser verification
+Date: 2026-08-24 Asia/Dhaka
+Route: http://127.0.0.1/takeclipps/#monitoring
+
+Desktop direct-link verification:
+- PASS: authenticated direct navigation loaded the Monitoring & rollback view.
+- PASS: all 10 required version slots were visible.
+- PASS: unavailable lineage was shown with explicit unavailable/not-applicable reasons.
+- PASS: the current release pointer and manifest checksum were visible.
+- PASS: rollback remained disabled when the active bundle had no explicit rollback target.
+- PASS: promotion/pause/recovery audit entries were visible.
+- PASS: browser console contained zero errors.
+
+Mobile verification (390x844 CSS viewport):
+- PASS: monitoring content remained usable with the full mobile navigation.
+- PASS: no horizontal overflow (viewport 390px; document client and scroll width 375px).
+- PASS: primary action controls were 48px high.
+
+Authorized control verification:
+- PASS: Pause changed the authoritative pointer state to paused and exposed Recover.
+- PASS: Recover restored the pointer state to active and exposed Pause.
+- PASS: both operations created audit entries.
+- PASS: browser console contained zero errors after both operations.
+
+Regression found and fixed during browser verification:
+- Direct #monitoring navigation initially left the view in a loading state because session initialization did not dispatch the monitoring loader.
+- The route now invokes loadMonitoring after session restoration, with a permanent static regression assertion.

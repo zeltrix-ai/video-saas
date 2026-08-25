@@ -1,0 +1,11 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"takeclipps:f40-human-review.v1",
+  "type":"object",
+  "additionalProperties":false,
+  "required":["schema_version","blinded","reviews"],
+  "properties":{
+    "schema_version":{"const":"f40-human-review.v1"},"blinded":{"const":true},
+    "reviews":{"type":"array","minItems":2,"items":{"type":"object","additionalProperties":false,"required":["reviewer_id","completed_at","preference"],"properties":{"reviewer_id":{"type":"string"},"completed_at":{"type":"string"},"preference":{"enum":["champion","challenger","tie"]}}}}
+  }
+}

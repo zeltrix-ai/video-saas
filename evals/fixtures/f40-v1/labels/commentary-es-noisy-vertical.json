@@ -1,0 +1,1 @@
+{"schema_version":"f40-label.v1","case_id":"commentary-es-noisy-vertical","expected":{"duration_ms":45000,"duration_tolerance_ms":100,"orientation":"portrait","has_video":true,"has_audio":true,"no_good_clip":false},"approved_moments":[{"start_ms":3000,"end_ms":18000,"grade":2}]}

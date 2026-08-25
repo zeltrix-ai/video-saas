@@ -1,0 +1,13 @@
+{
+  "schema_version": "f58-run-metrics.v1",
+  "run_id": "20260824-f58-reliable-job-management",
+  "status": "pass",
+  "tiers": {
+    "T0": {"failed": 0, "skipped": 0, "reliable_job_static": "17/17", "php_lint": "39/39", "json": "27/27", "powershell": "15/15"},
+    "T1": {"python": "57/57", "php": "6/6", "failed": 0, "skipped": 0},
+    "T2": {"python": "15/15", "mysql_tables": "103/103", "fresh_schema_tables": 102, "stage_policies": 24, "failed": 0, "skipped": 0},
+    "T3": {"f58": "16/16", "video_context": "27/27", "guidelines": "28/28", "project_management": "25/25", "project_concurrency": "5/5", "f40": "8/8", "f41": "8/8", "total": "117/117", "failed": 0, "skipped": 0}
+  },
+  "higher_tiers": {"T5": "unavailable", "T6": "unavailable"},
+  "promotion": "implemented"
+}

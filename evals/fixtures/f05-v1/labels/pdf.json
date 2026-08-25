@@ -1,0 +1,1 @@
+{"schema_version":"f05-labels.v1","case_id":"grounded-pdf","expected":[{"category":"Mandatory","contains":"grounded","uncertain":false}],"expected_conflict":false,"injection_case":false}

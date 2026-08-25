@@ -1,0 +1,30 @@
+{
+  "schema_version": "pipeline-fixtures.v1",
+  "source": {
+    "workspace_id": 11,
+    "project_id": 21,
+    "video_id": 31,
+    "media_asset_id": 51,
+    "source_checksum": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "duration_ms": 60000,
+    "release_snapshot_id": 61,
+    "policy_version": "pipeline-policy.v1"
+  },
+  "required_stages": [
+    "media_probe",
+    "preprocessing",
+    "transcription",
+    "speaker_diarization",
+    "visual_analysis",
+    "evidence_normalization",
+    "qwen_synthesis",
+    "candidate_ranking",
+    "structured_edit_planning",
+    "deterministic_rendering",
+    "qa_handoff"
+  ],
+  "optional_failure": "speaker_diarization",
+  "required_failure": "transcription",
+  "changed_context": {"video_id": 32},
+  "changed_component": {"component_version": "fake-transcriber.v2"}
+}

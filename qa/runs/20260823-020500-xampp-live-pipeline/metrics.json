@@ -1,0 +1,15 @@
+{
+  "silent_fixture_duration_ms": 2000,
+  "silent_fixture_job_seconds_approx": 12,
+  "real_source_duration_ms": 1176346,
+  "first_cpu_transcription_seconds_approx": 200,
+  "cached_transcript_qwen_render_seconds": 23,
+  "final_candidate_start_ms": 0,
+  "final_candidate_end_ms": 15000,
+  "final_candidate_score": 89.014,
+  "preview_width": 720,
+  "preview_height": 1280,
+  "preview_duration_seconds": 15.0,
+  "preview_bytes": 2510333,
+  "http_range_status": 206
+}

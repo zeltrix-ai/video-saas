@@ -1,0 +1,12 @@
+
+Warning: require_once(E:\Clip SAAS/web/src/ReleaseService.php): Failed to open stream: No such file or directory in E:\Clip SAAS\tests\unit\release-monitoring-test.php on line 3
+PHP Warning:  require_once(E:\Clip SAAS/web/src/ReleaseService.php): Failed to open stream: No such file or directory in E:\Clip SAAS\tests\unit\release-monitoring-test.php on line 3
+PHP Fatal error:  Uncaught Error: Failed opening required 'E:\Clip SAAS/web/src/ReleaseService.php' (include_path='E:\Xamppp\php\PEAR') in E:\Clip SAAS\tests\unit\release-monitoring-test.php:3
+Stack trace:
+#0 {main}
+  thrown in E:\Clip SAAS\tests\unit\release-monitoring-test.php on line 3
+
+Fatal error: Uncaught Error: Failed opening required 'E:\Clip SAAS/web/src/ReleaseService.php' (include_path='E:\Xamppp\php\PEAR') in E:\Clip SAAS\tests\unit\release-monitoring-test.php:3
+Stack trace:
+#0 {main}
+  thrown in E:\Clip SAAS\tests\unit\release-monitoring-test.php on line 3

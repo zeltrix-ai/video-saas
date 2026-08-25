@@ -1,0 +1,24 @@
+PASS empty.project.created
+PASS empty.project.idempotent
+PASS empty.project.has.zero.videos
+PASS project.settings.authorization
+PASS malformed.upload.safe.failure
+PASS upload.first.into.empty.project
+PASS upload.completed.idempotent
+PASS project.contains.three.videos
+PASS f12.defaults.preserved
+PASS settings.initially.inherited
+PASS override.affects.only.video.b
+PASS default.change.preserves.override
+PASS override.reset.current.default
+PASS generation.uses.resolved.override
+PASS generation.snapshot.immutable
+PASS rename.reorder.identity.stable
+PASS archive.preserves.siblings
+PASS archived.batch.zero.side.effects
+PASS batch.authorization.zero.side.effects
+PASS batch.separate.traceable.children
+PASS batch.idempotent.replay
+PASS active.batch.blocks.archive.race
+PASS single.video.compatibility
+RESULT passed=25 failed=0 evidence=E:\Clip SAAS\qa\runs\20260824-f41-quality-release-gates\project-management-results.json

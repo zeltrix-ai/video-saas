@@ -1,0 +1,16 @@
+PASS manifest is explicitly versioned and frozen
+PASS manifest contains the frozen six-case corpus
+PASS source identities are unique
+PASS creator identities are split-safe
+PASS frozen corpus contains no customer data
+PASS manifest schema requires provenance
+PASS run and comparison outputs have versioned schemas
+PASS human-review schema requires a blinded pair
+PASS validator implements split and training leakage gates
+PASS runner captures real probes and resource/cost fields
+PASS subjective comparisons require paired blinded human review
+PASS CLI exposes verify, run, and compare operations
+PASS D020 records the approved dependency correction
+PASS F40 no longer declares F48 as a feature prerequisite
+PASS canonical validator rejects future dependency cycles
+15/15 F40 static checks passed

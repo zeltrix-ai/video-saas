@@ -1,0 +1,8 @@
+{
+  "schema_version": "human-review-decision.v1",
+  "run_id": "20260824-f36-f38-specialist-plan-foundation",
+  "required": false,
+  "status": "not_required",
+  "reason": "No production prompt, model revision, retrieval behavior, or ranking output was changed. The T4 synthesis adapter is explicitly deterministic and no real-Qwen quality claim is made.",
+  "subjective_quality_promotion": false
+}

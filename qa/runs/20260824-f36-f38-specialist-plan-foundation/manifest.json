@@ -1,0 +1,15 @@
+{
+  "schema_version": "qa-run-manifest.v1",
+  "run_id": "20260824-f36-f38-specialist-plan-foundation",
+  "frozen_inputs": [
+    {"path": "evals/manifests/f40-multi-niche-v1.json", "sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E"},
+    {"path": "tests/fixtures/f36/edit-plan-cases.v1.json", "sha256": "3CB160186FF0093CC34708A09D162B1DC5CB582E60EFD7BDA3C4D0AC5DA944D6"},
+    {"path": "tests/fixtures/f38/pipeline-cases.v1.json", "sha256": "A3416B99052CD78E43F2D68D31FD1F8C97B6E8AA9D494C9A72902A5FCC5A4190"}
+  ],
+  "rollback_database": {
+    "path": "baseline/clip_saas-pre-f36-f38.sql",
+    "sha256": "7DEDA85B68799753B5469678D56608EC3ECF0C37B8DBE8BEDA75F5E154ABE1A8"
+  },
+  "primary_results": ["T3/results.json", "T4/results.json", "browser/RESULTS.md"],
+  "status": "passed"
+}

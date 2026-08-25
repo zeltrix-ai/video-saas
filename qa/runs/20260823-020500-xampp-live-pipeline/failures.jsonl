@@ -1,0 +1,4 @@
+{"case":"php_optional_mode","stage":"generation_api","expected":"missing mode defaults to simple","actual":"null insert caused HTTP 500","severity":"high","fixed":true,"regression":"PHP syntax and live generation API"}
+{"case":"qwen_context_overflow","stage":"qwen_analysis","expected":"structured candidate response","actual":"9266 prompt tokens exceeded 8192 context","severity":"high","fixed":true,"regression":"scripts/test-live-qwen.py"}
+{"case":"refresh_recovery","stage":"frontend","expected":"database job/result resumes after refresh","actual":"runtime IDs were memory-only","severity":"medium","fixed":true,"regression":"browser refresh recovery flow"}
+{"case":"database_restart","stage":"worker","expected":"idle worker survives transient database outage","actual":"connection failure exited loop","severity":"medium","fixed":true,"regression":"reconnect before writes and retry loop"}

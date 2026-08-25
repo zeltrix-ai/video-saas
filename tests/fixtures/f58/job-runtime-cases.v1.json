@@ -1,0 +1,33 @@
+{
+  "schema_version": "job-runtime-cases.v1",
+  "cases": [
+    {
+      "case_id": "expired-retry-safe-generation",
+      "job_type": "generate",
+      "status": "running",
+      "stage": "transcribing",
+      "attempt": 1,
+      "max_attempts": 3,
+      "expected_route": "retry_wait",
+      "expected_backoff_seconds": 5
+    },
+    {
+      "case_id": "expired-exhausted-render",
+      "job_type": "render",
+      "status": "running",
+      "stage": "rendering",
+      "attempt": 3,
+      "max_attempts": 3,
+      "expected_route": "dead_lettered"
+    },
+    {
+      "case_id": "queued-cancellation",
+      "job_type": "guideline_extract",
+      "status": "queued",
+      "stage": "queued",
+      "attempt": 0,
+      "max_attempts": 3,
+      "expected_route": "cancelled"
+    }
+  ]
+}

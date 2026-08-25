@@ -1,0 +1,16 @@
+PASS project.created
+PASS reconnect.exact.authorized.context
+PASS outside.workspace.cannot.discover.job
+PASS queued.cancel.is.immediate.idempotent.and.blocks.document
+PASS terminal.cancel.cannot.render.or.publish
+PASS running.cancel.is.cooperative.and.lease.guarded
+PASS interruption.reclaims.and.resumes.with.audit
+PASS transient.failure.schedules.deterministic.backoff
+PASS automatic.retry.resumes.to.success
+PASS attempt.exhaustion.routes.dead.letter
+PASS concurrent.claim.is.single.owner
+PASS concurrent.claimed.job.remains.recoverable
+PASS viewer.can.reconnect.but.cannot.mutate
+PASS policy.resource.terminal.invariants
+RESULT passed=16 failed=0 evidence=E:\Clip SAAS\qa\runs\20260824-f36-f38-specialist-plan-foundation\regressions\reliable-jobs-rerun.json
+

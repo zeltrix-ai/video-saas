@@ -1,0 +1,13 @@
+{
+  "schema_version": "takeclipps-environment.v1",
+  "os": "Microsoft Windows 10.0.26200",
+  "powershell": "7.6.4",
+  "php": "8.2.12",
+  "mariadb": "10.4.32",
+  "python": "3.11.4",
+  "node": "24.13.0",
+  "pyav": "18.1.0",
+  "pymysql_distribution": "1.1.2",
+  "ffmpeg": "9.0-full_build-www.gyan.dev",
+  "npm_status": "unavailable: configured global npm-cli.js was missing; npm was not required by the executed gates"
+}

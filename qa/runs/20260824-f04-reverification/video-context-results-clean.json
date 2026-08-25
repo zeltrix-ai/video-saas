@@ -1,0 +1,156 @@
+{
+  "run_id": "20260823-f02-f12-f37-f58-slice",
+  "generated_at": "2026-08-23T20:04:07.4573473Z",
+  "project_id": 69,
+  "video_ids": [
+    76,
+    77,
+    78
+  ],
+  "asset_ids": [
+    189,
+    190,
+    191
+  ],
+  "job_id": 126,
+  "candidate_id": 38,
+  "passed": 27,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "auth.owner",
+      "pass": true,
+      "detail": "status=201;user_id=85;workspace_id=76"
+    },
+    {
+      "name": "auth.outsider",
+      "pass": true,
+      "detail": "status=201;user_id=86;workspace_id=77"
+    },
+    {
+      "name": "upload.first",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"video_id\":76,\"media_asset_id\":189,\"duration_ms\":4000,\"requested_clip_count\":3,\"clip_count_mode\":\"fixed\",\"status\":\"uploaded\",\"request_id\":\"d9b0249be090e2c23c206cddea004275\",\"idempotent_replay\":false}"
+    },
+    {
+      "name": "upload.second.same_project",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"video_id\":77,\"media_asset_id\":190,\"duration_ms\":2000,\"requested_clip_count\":3,\"clip_count_mode\":\"fixed\",\"status\":\"uploaded\",\"request_id\":\"f607349976cd4b33fdbf28742a6593a7\",\"idempotent_replay\":false}"
+    },
+    {
+      "name": "upload.third.same_project",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"video_id\":78,\"media_asset_id\":191,\"duration_ms\":15000,\"requested_clip_count\":3,\"clip_count_mode\":\"fixed\",\"status\":\"uploaded\",\"request_id\":\"85daf3f054b1dca3a16f91efe9307e73\",\"idempotent_replay\":false}"
+    },
+    {
+      "name": "three.unique.video_ids",
+      "pass": true,
+      "detail": "76,77,78"
+    },
+    {
+      "name": "project.contains.three.videos",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"project_revision\":3,\"videos\":[{\"video_id\":76,\"project_id\":69,\"media_asset_id\":189,\"name\":\"Source A \\u2014 scene silence\",\"sort_order\":0,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"scene-silence.mp4\",\"duration_ms\":4000,\"width_px\":320,\"height_px\":180,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":77,\"project_id\":69,\"media_asset_id\":190,\"name\":\"Source B \\u2014 exact worker target\",\"sort_order\":1,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"upload-test.mp4\",\"duration_ms\":2000,\"width_px\":360,\"height_px\":640,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":78,\"project_id\":69,\"media_asset_id\":191,\"name\":\"Source C \\u2014 Shopify excerpt\",\"sort_order\":2,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"shopify-first-15s.mp4\",\"duration_ms\":15000,\"width_px\":1920,\"height_px\":1080,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null}]}"
+    },
+    {
+      "name": "new.videos.default.three",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"project_revision\":3,\"videos\":[{\"video_id\":76,\"project_id\":69,\"media_asset_id\":189,\"name\":\"Source A \\u2014 scene silence\",\"sort_order\":0,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"scene-silence.mp4\",\"duration_ms\":4000,\"width_px\":320,\"height_px\":180,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":77,\"project_id\":69,\"media_asset_id\":190,\"name\":\"Source B \\u2014 exact worker target\",\"sort_order\":1,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"upload-test.mp4\",\"duration_ms\":2000,\"width_px\":360,\"height_px\":640,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":78,\"project_id\":69,\"media_asset_id\":191,\"name\":\"Source C \\u2014 Shopify excerpt\",\"sort_order\":2,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"shopify-first-15s.mp4\",\"duration_ms\":15000,\"width_px\":1920,\"height_px\":1080,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null}]}"
+    },
+    {
+      "name": "settings.video.76.1",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"project_revision\":3,\"videos\":[{\"video_id\":76,\"project_id\":69,\"media_asset_id\":189,\"name\":\"Source A \\u2014 scene silence\",\"sort_order\":0,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":1,\"status\":\"uploaded\",\"original_filename\":\"scene-silence.mp4\",\"duration_ms\":4000,\"width_px\":320,\"height_px\":180,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":77,\"project_id\":69,\"media_asset_id\":190,\"name\":\"Source B \\u2014 exact worker target\",\"sort_order\":1,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"upload-test.mp4\",\"duration_ms\":2000,\"width_px\":360,\"height_px\":640,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":78,\"project_id\":69,\"media_asset_id\":191,\"name\":\"Source C \\u2014 Shopify excerpt\",\"sort_order\":2,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"shopify-first-15s.mp4\",\"duration_ms\":15000,\"width_px\":1920,\"height_px\":1080,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null}]}"
+    },
+    {
+      "name": "settings.video.77.3",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"project_revision\":3,\"videos\":[{\"video_id\":76,\"project_id\":69,\"media_asset_id\":189,\"name\":\"Source A \\u2014 scene silence\",\"sort_order\":0,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":1,\"status\":\"uploaded\",\"original_filename\":\"scene-silence.mp4\",\"duration_ms\":4000,\"width_px\":320,\"height_px\":180,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":77,\"project_id\":69,\"media_asset_id\":190,\"name\":\"Source B \\u2014 exact worker target\",\"sort_order\":1,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"upload-test.mp4\",\"duration_ms\":2000,\"width_px\":360,\"height_px\":640,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":78,\"project_id\":69,\"media_asset_id\":191,\"name\":\"Source C \\u2014 Shopify excerpt\",\"sort_order\":2,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"shopify-first-15s.mp4\",\"duration_ms\":15000,\"width_px\":1920,\"height_px\":1080,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null}]}"
+    },
+    {
+      "name": "settings.video.78.5",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"project_revision\":3,\"videos\":[{\"video_id\":76,\"project_id\":69,\"media_asset_id\":189,\"name\":\"Source A \\u2014 scene silence\",\"sort_order\":0,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":1,\"status\":\"uploaded\",\"original_filename\":\"scene-silence.mp4\",\"duration_ms\":4000,\"width_px\":320,\"height_px\":180,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":77,\"project_id\":69,\"media_asset_id\":190,\"name\":\"Source B \\u2014 exact worker target\",\"sort_order\":1,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"upload-test.mp4\",\"duration_ms\":2000,\"width_px\":360,\"height_px\":640,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":78,\"project_id\":69,\"media_asset_id\":191,\"name\":\"Source C \\u2014 Shopify excerpt\",\"sort_order\":2,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":5,\"status\":\"uploaded\",\"original_filename\":\"shopify-first-15s.mp4\",\"duration_ms\":15000,\"width_px\":1920,\"height_px\":1080,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null}]}"
+    },
+    {
+      "name": "generation.maximum.five",
+      "pass": true,
+      "detail": "{\"error\":\"validation_error\",\"field\":\"candidate_count\",\"message\":\"The MVP maximum is 5 clips.\"}"
+    },
+    {
+      "name": "rename.stable.identity",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"project_revision\":3,\"videos\":[{\"video_id\":76,\"project_id\":69,\"media_asset_id\":189,\"name\":\"Source A \\u2014 scene silence\",\"sort_order\":0,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":1,\"status\":\"uploaded\",\"original_filename\":\"scene-silence.mp4\",\"duration_ms\":4000,\"width_px\":320,\"height_px\":180,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":77,\"project_id\":69,\"media_asset_id\":190,\"name\":\"Source B \\u2014 renamed but same identity\",\"sort_order\":1,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":3,\"status\":\"uploaded\",\"original_filename\":\"upload-test.mp4\",\"duration_ms\":2000,\"width_px\":360,\"height_px\":640,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null},{\"video_id\":78,\"project_id\":69,\"media_asset_id\":191,\"name\":\"Source C \\u2014 Shopify excerpt\",\"sort_order\":2,\"clip_count_mode\":\"fixed\",\"requested_clip_count\":5,\"status\":\"uploaded\",\"original_filename\":\"shopify-first-15s.mp4\",\"duration_ms\":15000,\"width_px\":1920,\"height_px\":1080,\"latest_job_id\":null,\"latest_job_status\":null,\"latest_progress\":null}]}"
+    },
+    {
+      "name": "reorder.stable.identities",
+      "pass": true,
+      "detail": "78,77,76"
+    },
+    {
+      "name": "authorization.outside.workspace",
+      "pass": true,
+      "detail": "{\"error\":\"not_found\"}"
+    },
+    {
+      "name": "multi.project.requires.selection",
+      "pass": true,
+      "detail": "{\"error\":\"video_selection_required\",\"field\":\"video_id\",\"message\":\"Select the exact video before continuing.\"}"
+    },
+    {
+      "name": "generation.selected.video",
+      "pass": true,
+      "detail": "{\"processing_job_id\":126,\"generation_run_id\":38,\"project_id\":69,\"video_id\":77,\"request_id\":\"slice-generate-1787515435600\",\"requested_clip_count\":5,\"clip_count_mode\":\"fixed\",\"status\":\"queued\",\"idempotent_replay\":false,\"resolved_settings\":{\"schema_version\":\"project-settings.v1\",\"project_defaults_revision\":1,\"target_platform\":\"YouTube Shorts\",\"target_platform_source\":\"request\",\"objective\":\"Identity QA\",\"objective_source\":\"request\",\"min_duration_ms\":1000,\"min_duration_ms_source\":\"request\",\"max_duration_ms\":5000,\"max_duration_ms_source\":\"request\",\"edit_intensity\":\"balanced\",\"edit_intensity_source\":\"project\"},\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":\"slice-generate-1787515435600\",\"user_id\":85,\"workspace_id\":76,\"project_id\":69,\"video_id\":77,\"media_asset_id\":190,\"clip_candidate_id\":null,\"edit_version_id\":null}}"
+    },
+    {
+      "name": "generation.idempotent.replay",
+      "pass": true,
+      "detail": "{\"processing_job_id\":126,\"generation_run_id\":38,\"project_id\":69,\"video_id\":77,\"request_id\":\"slice-generate-1787515435600\",\"status\":\"queued\",\"idempotent_replay\":true,\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":\"slice-generate-1787515435600\",\"user_id\":85,\"workspace_id\":76,\"project_id\":69,\"video_id\":77,\"media_asset_id\":190,\"clip_candidate_id\":null,\"edit_version_id\":null}}"
+    },
+    {
+      "name": "worker.dispatch.claimed",
+      "pass": true,
+      "detail": "{\"job_id\": 126, \"status\": \"succeeded\"} status=succeeded"
+    },
+    {
+      "name": "job.video.progress.attempts",
+      "pass": true,
+      "detail": "{\"job\":{\"processing_job_id\":126,\"project_id\":69,\"video_id\":77,\"guideline_version_id\":null,\"request_id\":\"slice-generate-1787515435600\",\"context_schema_version\":\"context-envelope.v1\",\"attempts\":1,\"max_attempts\":3,\"lease_expires_at\":null,\"heartbeat_at\":null,\"type_key\":\"generate\",\"status_key\":\"succeeded\",\"stage_key\":\"complete\",\"progress_percent\":100,\"error_code\":null,\"error_message\":null,\"queued_at\":\"2026-08-23 20:03:57.542\",\"started_at\":\"2026-08-23 20:03:59.112\",\"completed_at\":\"2026-08-23 20:04:06.417\"}}"
+    },
+    {
+      "name": "candidates.only.video.b",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"video_id\":77,\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":null,\"user_id\":85,\"workspace_id\":76,\"project_id\":69,\"video_id\":77,\"media_asset_id\":190,\"clip_candidate_id\":null,\"edit_version_id\":null},\"personalization_applied\":false,\"candidates\":[{\"clip_candidate_id\":38,\"project_id\":69,\"video_id\":77,\"rank_no\":1,\"title\":\"Source video preview\",\"summary\":\"A complete preview of this short source video.\",\"duration_ms\":2000,\"overall_score\":82.229,\"status\":\"proposed\",\"hook_text\":\"A quick look at this video.\",\"source_start_ms\":0,\"source_end_ms\":2000,\"preview_url\":\"api/media.php?id=192\",\"scores\":{\"hook_strength\":76.8,\"payoff\":76.2,\"platform_fit\":92,\"retention\":81,\"standalone_clarity\":75.6,\"truthfulness\":96,\"visual_dynamics\":78},\"personalized_score\":82.229}]}"
+    },
+    {
+      "name": "requested.count.is.ceiling",
+      "pass": true,
+      "detail": "returned=1,requested=5"
+    },
+    {
+      "name": "video.a.has.no.video.b.candidates",
+      "pass": true,
+      "detail": "{\"project_id\":69,\"video_id\":76,\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":null,\"user_id\":85,\"workspace_id\":76,\"project_id\":69,\"video_id\":76,\"media_asset_id\":189,\"clip_candidate_id\":null,\"edit_version_id\":null},\"personalization_applied\":false,\"candidates\":[]}"
+    },
+    {
+      "name": "chat.ready.context.exact",
+      "pass": true,
+      "detail": "{\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":null,\"user_id\":85,\"workspace_id\":76,\"project_id\":69,\"video_id\":77,\"media_asset_id\":190,\"clip_candidate_id\":38,\"edit_version_id\":null}}"
+    },
+    {
+      "name": "stale.cross.video.context.rejected",
+      "pass": true,
+      "detail": "{\"error\":\"context_mismatch\",\"message\":\"The clip is not part of the selected video.\"}"
+    },
+    {
+      "name": "archive.one.preserves.siblings",
+      "pass": true,
+      "detail": "78,77"
+    },
+    {
+      "name": "single.video.project.compatibility",
+      "pass": true,
+      "detail": "{\"project_id\":70,\"video_id\":79,\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":null,\"user_id\":85,\"workspace_id\":76,\"project_id\":70,\"video_id\":79,\"media_asset_id\":193,\"clip_candidate_id\":null,\"edit_version_id\":null},\"personalization_applied\":false,\"candidates\":[]}"
+    }
+  ]
+}

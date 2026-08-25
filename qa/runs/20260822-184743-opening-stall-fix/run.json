@@ -1,0 +1,34 @@
+{
+  "run_id": "20260822-184743-opening-stall-fix",
+  "failure": "Opening appeared to hang for roughly two to five seconds",
+  "hypothesis": "Low-motion source pauses plus the previous playback-oriented encoding made the opening appear frozen",
+  "source": {
+    "path": "E:/Clip SAAS/data/inputs/video1.mp4",
+    "sha256": "A39C4838F40F2A4103E5D0F14666670E6B93F85B2AAB2079768427BACAB6F9F8"
+  },
+  "baseline": {
+    "path": "baseline/video1-new-reasoning-hook.mp4",
+    "sha256": "A55375384EF0F8E04C555EB882CD0ADFA28F363FC88620C6ACE67810FE2890C5"
+  },
+  "challengers": [
+    {
+      "path": "challenger/video1-new-reasoning-hook-fixed.mp4",
+      "sha256": "EAFA7FF478F9500DAE9EB69BE992CB6B66ED19777776F5D2168E1BC30AA2CFAD",
+      "resolution": "1080x1920"
+    },
+    {
+      "path": "challenger/video1-new-reasoning-hook-fixed-mobile.mp4",
+      "sha256": "C5F7C36E8D7E4EE1CA77A155A54DCDC03D484C25A291FDA435BC8EFCFA38318E",
+      "resolution": "720x1280"
+    }
+  ],
+  "acceptance": {
+    "full_decode": true,
+    "starts_at_zero": true,
+    "constant_25_fps": true,
+    "unique_frames_first_7_seconds": "175/175",
+    "longest_identical_run_seconds": 0.04,
+    "one_second_keyframe_interval": true,
+    "visual_check": true
+  }
+}

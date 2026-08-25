@@ -1,0 +1,18 @@
+PASS two.video.context.created
+PASS regeneration.produced.two.exact.clips
+PASS regeneration.root.complete.lineage
+PASS autosave.draft.not.committed
+PASS manual.commit.parent.actor.and.idempotency
+PASS concurrent.same.parent.single.winner
+PASS stale.parent.zero.side.effects
+PASS undo.append.only.restores.expected.state
+PASS undo.is.undoable
+PASS repair.version.distinct.and.audited
+PASS chat.version.trusted.distinct.and.locked
+PASS restore.is.append.only.checkpoint
+PASS public.model.source.cannot.forge.repair
+PASS outside.workspace.version.hidden
+PASS cross.video.version.rejected
+PASS graph.context.and.draft.invariants
+PASS database.blocks.history.rewrite
+RESULT passed=19 failed=0 evidence=qa/runs/20260824-f05-ai-campaign-rule-extraction/regressions/f45-history.json

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://takeclipps.local/schemas/edit-plan-proposal.v1.schema.json",
+  "title": "Untrusted EditPlan proposal v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "actions", "preserved_properties", "assumptions", "reason", "confirmation_required"],
+  "properties": {
+    "schema_version": {"const": "edit-plan-proposal.v1"},
+    "actions": {"type": "array", "minItems": 1, "maxItems": 12, "items": {"$ref": "#/$defs/action"}},
+    "preserved_properties": {"type": "array", "uniqueItems": true, "items": {"enum": ["boundaries", "hook", "captions", "reframe", "music"]}},
+    "assumptions": {"type": "array", "maxItems": 12, "items": {"type": "string", "minLength": 1, "maxLength": 500}},
+    "reason": {"type": "string", "minLength": 1, "maxLength": 2000},
+    "confirmation_required": {"type": "boolean"}
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "start_ms", "end_ms", "reference"],
+      "properties": {
+        "kind": {"enum": ["transcript", "audio", "visual", "candidate", "user_instruction"]},
+        "start_ms": {"type": "integer", "minimum": 0},
+        "end_ms": {"type": "integer", "minimum": 1},
+        "reference": {"type": "string", "minLength": 1, "maxLength": 160}
+      }
+    },
+    "action": {
+      "type": "object", "additionalProperties": false,
+      "required": ["action_type", "scope", "parameters", "reason", "evidence"],
+      "properties": {
+        "action_type": {"enum": ["set_boundaries", "set_hook_text", "set_caption_placement", "set_reframe_mode", "set_music_mix"]},
+        "scope": {"enum": ["clip", "interval"]},
+        "parameters": {"type": "object"},
+        "reason": {"type": "string", "minLength": 1, "maxLength": 1000},
+        "evidence": {"type": "array", "minItems": 1, "maxItems": 12, "items": {"$ref": "#/$defs/evidence"}}
+      }
+    }
+  }
+}

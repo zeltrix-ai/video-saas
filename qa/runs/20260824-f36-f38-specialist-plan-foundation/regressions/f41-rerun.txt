@@ -1,0 +1,18 @@
+{"case_count": 6, "failed_cases": [], "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E"}
+{"failed": 0, "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E", "passed": 6, "run_id": "f41-gate-champion.v1-1787572874733"}
+{"failed": 0, "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E", "passed": 6, "run_id": "f41-gate-challenger.v1-1787572875441"}
+{"critical_regressions": [], "human_review": {"required": false, "review_count": 0, "status": "not_required"}, "status": "pass"}
+{"evidence_id": "f41-f41-gate-challenger.v1-1787572875441", "status": "built"}
+{"decision_id": "bb0b29cb7d13b61f5dba2d5f", "failed_gates": [], "status": "approved"}
+{"status": "pass", "violations": 0}
+{"decision_id": "f8e265209c2fd650f5d6cc75", "failed_gates": [], "status": "blocked"}
+PASS real.f40.evidence.approved
+PASS all.registry.gates.pass
+PASS quality.slice.latency.memory.cost.reported
+PASS catalog.audit.pass
+PASS subjective.without.review.blocked
+PASS exact.registry.hash.recorded
+PASS frozen.manifest.identity.recorded
+PASS rollback.target.recorded
+RESULT passed=8 failed=0
+

@@ -1,0 +1,37 @@
+test_evidence_filter_rejects_unsupported_result_first (test_hook_knowledge.HookKnowledgeTests.test_evidence_filter_rejects_unsupported_result_first) ... ok
+test_keyword_matching_does_not_match_inside_another_word (test_hook_knowledge.HookKnowledgeTests.test_keyword_matching_does_not_match_inside_another_word) ... ok
+test_normalize_hook_handles_unicode_quotes_and_spaces (test_hook_knowledge.HookKnowledgeTests.test_normalize_hook_handles_unicode_quotes_and_spaces) ... ok
+test_shopify_profile_prefers_result_and_challenge_reasoning (test_hook_knowledge.HookKnowledgeTests.test_shopify_profile_prefers_result_and_challenge_reasoning) ... ok
+test_surface_template_abstracts_numbers (test_hook_knowledge.HookKnowledgeTests.test_surface_template_abstracts_numbers) ... ok
+test_surface_template_replaces_conditioned_moment (test_hook_knowledge.HookKnowledgeTests.test_surface_template_replaces_conditioned_moment) ... ok
+test_video1_shopify_case_selects_reasoning_not_surface_copy (test_hook_knowledge.HookKnowledgeTests.test_video1_shopify_case_selects_reasoning_not_surface_copy) ... ok
+test_accent_plan_respects_density_and_minimum_spacing (test_worker_pipeline.BeatDetectionTests.test_accent_plan_respects_density_and_minimum_spacing) ... ok
+test_detects_synthetic_120_bpm_click_track (test_worker_pipeline.BeatDetectionTests.test_detects_synthetic_120_bpm_click_track) ... ok
+test_snaps_only_nearby_boundaries_and_keeps_positive_interval (test_worker_pipeline.BoundaryRefinementTests.test_snaps_only_nearby_boundaries_and_keeps_positive_interval) ... ok
+test_candidate_ceiling_is_five_and_default_is_three (test_worker_pipeline.CandidateValidationTests.test_candidate_ceiling_is_five_and_default_is_three) ... FAIL
+test_clamps_candidate_timestamps_to_media_bounds (test_worker_pipeline.CandidateValidationTests.test_clamps_candidate_timestamps_to_media_bounds) ... ok
+test_expands_short_model_window_to_requested_minimum (test_worker_pipeline.CandidateValidationTests.test_expands_short_model_window_to_requested_minimum) ... ok
+test_rejects_candidate_with_unsupported_transcript_evidence (test_worker_pipeline.CandidateValidationTests.test_rejects_candidate_with_unsupported_transcript_evidence) ... ok
+test_requested_count_is_a_ceiling_and_does_not_pad_results (test_worker_pipeline.CandidateValidationTests.test_requested_count_is_a_ceiling_and_does_not_pad_results) ... ok
+test_silent_video_fallback_makes_no_speech_claim (test_worker_pipeline.CandidateValidationTests.test_silent_video_fallback_makes_no_speech_claim) ... ok
+test_transcript_context_keeps_opening_and_high_signal_window (test_worker_pipeline.CandidateValidationTests.test_transcript_context_keeps_opening_and_high_signal_window) ... ok
+test_ass_document_escapes_override_syntax_and_has_mobile_safe_style (test_worker_pipeline.CaptionCueTests.test_ass_document_escapes_override_syntax_and_has_mobile_safe_style) ... ok
+test_ass_document_supports_top_caption_placement (test_worker_pipeline.CaptionCueTests.test_ass_document_supports_top_caption_placement) ... ok
+test_caption_cues_preserve_average_word_confidence (test_worker_pipeline.CaptionCueTests.test_caption_cues_preserve_average_word_confidence) ... ok
+test_fallback_timing_clips_cues_to_selected_interval (test_worker_pipeline.CaptionCueTests.test_fallback_timing_clips_cues_to_selected_interval) ... ok
+test_phrase_grouping_preserves_every_word_in_order (test_worker_pipeline.CaptionCueTests.test_phrase_grouping_preserves_every_word_in_order) ... ok
+test_source_text_detector_flags_repeated_lower_text_bands (test_worker_pipeline.CaptionCueTests.test_source_text_detector_flags_repeated_lower_text_bands) ... ok
+test_wide_video_crop_tracks_face_center_and_stays_in_bounds (test_worker_pipeline.ReframeTests.test_wide_video_crop_tracks_face_center_and_stays_in_bounds) ... ok
+
+======================================================================
+FAIL: test_candidate_ceiling_is_five_and_default_is_three (test_worker_pipeline.CandidateValidationTests.test_candidate_ceiling_is_five_and_default_is_three)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Clip SAAS\tests\unit\test_worker_pipeline.py", line 32, in test_candidate_ceiling_is_five_and_default_is_three
+    self.assertEqual(len(worker.validate_candidates(raw, segments, 8000, {"candidate_count": 999})), 5)
+AssertionError: 3 != 5
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.229s
+
+FAILED (failures=1)

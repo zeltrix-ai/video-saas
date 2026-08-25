@@ -1,0 +1,12 @@
+Frozen manifest SHA-256: 7277C0C780015E9443F4CD710770A9B0F6CC55AD4F7A90E53A6855937F3FCC32
+
+Pre-implementation acceptance tests were added before production code and run.
+
+- T0 static: failed because the phase-14 migration and F06 implementation did not exist.
+- T1 unit: failed because CampaignRuleConfirmationService did not exist.
+- T2 database: failed because all five F06 tables, three generation/job snapshot columns, immutable triggers, and context foreign keys did not exist.
+
+This is the expected red baseline. The prior F05 dependency was independently
+reverified immediately before this run: checksums 17/17, T0 14/14, T1 11/11,
+T2 8/8, fresh schema PASS, and real-Qwen T3 20/20. The installed Qwen digest
+matched the saved revision. F05 independent human T4 review remains pending.

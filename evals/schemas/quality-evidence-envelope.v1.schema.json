@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "quality-evidence-envelope.v1.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "evidence_id", "feature_id", "change_type", "target_status", "started_at", "completed_at", "frozen_inputs", "tiers", "metrics", "human_review", "rollback_target", "artifacts"],
+  "properties": {
+    "schema_version": {"const": "f41-quality-evidence-envelope.v1"},
+    "evidence_id": {"type": "string", "minLength": 1},
+    "feature_id": {"pattern": "^F[0-9]{2}$"},
+    "change_type": {"enum": ["documentation", "backend_media", "prompt_model_retrieval_ranking", "training_data_or_code", "deployment"]},
+    "target_status": {"enum": ["implemented", "evaluated", "production-ready"]},
+    "started_at": {"type": "string", "format": "date-time"},
+    "completed_at": {"type": "string", "format": "date-time"},
+    "frozen_inputs": {"type": "object"},
+    "tiers": {"type": "object"},
+    "metrics": {"type": "object"},
+    "human_review": {"type": "object"},
+    "rollback_target": {"type": "object"},
+    "artifacts": {"type": "array", "minItems": 1, "items": {"type": "object"}}
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "run_id": "20260822-174736-hook-outcome-mechanism",
+  "status": "paired_human_review_pending",
+  "test_tiers": ["T0", "T3-render-validation", "paired-human-review-pending"],
+  "champion": {
+    "title": "AI-BUILT SHOPIFY STORES?",
+    "subtitle_sha256": "1EDE1F0BD0A36047F0AD6FCC17E112E9544F8E813D9DE0C8294AEE39A89F997B",
+    "render_sha256": "C9776B3917DE1F601332080936F891A3DBEB385C6B138448FCB307EFD77ED932"
+  },
+  "challenger": {
+    "title": "THOUSANDS EVERY MONTH WITH AN AI SHOPIFY STORE?",
+    "only_intended_change": "title hook text",
+    "subtitle_sha256": "FB1FD07570E978B595161D3708AE2B3DAB8B3F20FCE5B2B5FB3913F9CFF9ABBA",
+    "render_sha256": "F1D696C70D37E6B67E8161F927A3E6B88D38CE8A9A7F7B878F2EF12397E17E7B"
+  }
+}

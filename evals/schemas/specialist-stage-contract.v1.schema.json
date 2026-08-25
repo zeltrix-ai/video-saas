@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://takeclipps.local/schemas/specialist-stage-contract.v1.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["stage_key", "sequence_no", "input_schema_version", "output_schema_version", "component_key", "component_version", "timeout_seconds", "retry_safe", "retry_policy", "attempt_limit", "cancellation_behavior", "checkpoint_schema_version", "resource_profile", "cache_version", "required", "failure_policy"],
+  "properties": {
+    "stage_key": {"type": "string", "pattern": "^[a-z][a-z0-9_]{2,47}$"},
+    "sequence_no": {"type": "integer", "minimum": 1},
+    "input_schema_version": {"type": "string"}, "output_schema_version": {"type": "string"},
+    "component_key": {"type": "string"}, "component_version": {"type": "string"},
+    "model_revision": {"type": ["string", "null"]}, "prompt_version": {"type": ["string", "null"]},
+    "timeout_seconds": {"type": "integer", "minimum": 1}, "retry_safe": {"type": "boolean"},
+    "retry_policy": {"enum": ["none", "bounded_backoff"]}, "attempt_limit": {"type": "integer", "minimum": 1, "maximum": 5},
+    "cancellation_behavior": {"enum": ["cooperative", "disabled"]}, "checkpoint_schema_version": {"type": "string"},
+    "resource_profile": {"type": "object", "additionalProperties": false, "required": ["profile_key", "max_memory_mb", "max_output_bytes"], "properties": {"profile_key": {"type": "string"}, "max_memory_mb": {"type": "integer", "minimum": 64}, "max_output_bytes": {"type": "integer", "minimum": 1024}}},
+    "cache_version": {"type": "string"}, "required": {"type": "boolean"},
+    "failure_policy": {"enum": ["block", "continue_partial", "continue_unavailable"]}
+  }
+}

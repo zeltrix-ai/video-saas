@@ -1,0 +1,80 @@
+{
+  "run_id": "20260824-f48-monitoring-versioning-rollback",
+  "generated_at": "2026-08-24T11:05:05.5947095Z",
+  "workspace_id": 162,
+  "project_id": 140,
+  "video_id": 170,
+  "baseline_bundle_id": 27,
+  "challenger_bundle_id": 28,
+  "before_snapshot_id": 38,
+  "challenger_snapshot_id": 39,
+  "passed": 13,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "auth.owner",
+      "pass": true,
+      "detail": "{\"status\":\"registered\",\"user_id\":176,\"workspace_id\":162,\"csrf_token\":\"d6e1f67ffadc86ae5ff3a1099cbf28e4603fef91b9aeadaaad55c8db432c5619\",\"expires_in\":2592000}"
+    },
+    {
+      "name": "auth.outsider",
+      "pass": true,
+      "detail": "{\"status\":\"registered\",\"user_id\":177,\"workspace_id\":163,\"csrf_token\":\"f91a43144ad746c2ef262c9acdbb1f6cad5f6e33f3cb12b0473720cbc601be89\",\"expires_in\":2592000}"
+    },
+    {
+      "name": "authorized.dashboard.bootstraps.version.complete.pointer",
+      "pass": true,
+      "detail": "{\"pointer\":{\"workspace_id\":162,\"current_release_bundle_id\":27,\"previous_release_bundle_id\":null,\"state\":\"active\",\"lock_version\":1,\"version_label\":\"repository-baseline-720cde3737be\",\"manifest_schema_version\":\"release-manifest.v1\",\"manifest\":{\"creative_library\":{\"availability\":\"not_applicable\",\"reason\":\"No creative-library asset is used by the current generation path\"},\"dataset\":{\"availability\":\"not_applicable\",\"reason\":\"No evaluation or training dataset is used for this request\"},\"dependency\":{\"availability\":\"recorded\",\"components\":[{\"checksum\":\"0018c26ed89701bc050bf0dd0ff48bed2b653ffec800c58335befdebc4f6b22d\",\"key\":\"python-requirements\",\"metadata\":[],\"version\":\"sha256:0018c26ed89701bc\"}]},\"guideline\":{\"availability\":\"unavailable\",\"reason\":\"Guideline identity is resolved per operation\"},\"hardware\":{\"availability\":\"unavailable\",\"reason\":\"No immutable hardware profile is available to the PHP request path\"},\"model\":{\"availability\":\"recorded\",\"components\":[{\"checksum\":null,\"key\":\"cliprank-rules\",\"metadata\":{\"ai_model_version_id\":3},\"version\":\"rules-v1\"},{\"checksum\":null,\"key\":\"faster-whisper\",\"metadata\":{\"ai_model_version_id\":4},\"version\":\"small.en-local-v1\"},{\"checksum\":null,\"key\":\"qwen3-vl-local\",\"metadata\":{\"ai_model_version_id\":2},\"version\":\"qwen3-vl:2b-instruct-local-v1\"}]},\"policy\":{\"availability\":\"recorded\",\"components\":[{\"checksum\":null,\"key\":\"grounded-clip-generation\",\"metadata\":{\"policy_version_id\":1,\"schema_version\":\"candidate-v1\"},\"version\":\"local-v1\"}]},\"prompt\":{\"availability\":\"unavailable\",\"reason\":\"No immutable prompt registry exists for the current non-model workflow\"},\"renderer\":{\"availability\":\"unavailable\",\"reason\":\"Renderer binary revision is not yet registered\"},\"schema\":{\"availability\":\"recorded\",\"components\":[{\"checksum\":\"108130c34d20ffda6075b5475dbf5db7111890490bcd76ef4841d699ec28d540\",\"key\":\"application-schema\",\"metadata\":{\"candidate\":\"candidate-v1\",\"context\":\"context-envelope.v1\",\"edit\":\"edit-state.v1\"},\"version\":\"phase11\"}]}},\"manifest_checksum\":\"720cde3737be9ede84405c1db22f68e6daa2510583376e8354221678043d3ffb\",\"rollback_release_bundle_id\":null},\"bundles\":[{\"release_bundle_id\":27,\"version_label\":\"repository-baseline-720cde3737be\",\"manifest_checksum\":\"720cde3737be9ede84405c1db22f68e6daa2510583376e8354221678043d3ffb\",\"status\":\"approved\",\"rollback_release_bundle_id\":null,\"created_at\":\"2026-08-24 11:04:53.252\"}],\"alerts\":[],\"audit\":[{\"release_audit_event_id\":60,\"action_key\":\"bootstrap\",\"before_release_bundle_id\":null,\"after_release_bundle_id\":27,\"before_state\":null,\"after_state\":\"active\",\"pointer_lock_version\":1,\"reason\":\"Initial repository release pointer\",\"created_at\":\"2026-08-24 11:04:53.332\",\"display_name\":\"Monitor owner\"}],\"can_manage\":true,\"reproducibility\":{\"constraint\":\"Exact registered lineage is retained; GPU/runtime changes may prevent bitwise equivalence.\"}}"
+    },
+    {
+      "name": "outside.workspace.telemetry.hidden",
+      "pass": true,
+      "detail": "{\"error\":\"forbidden\"}"
+    },
+    {
+      "name": "viewer.cannot.view.or.control.release",
+      "pass": true,
+      "detail": "read=403;pause=403"
+    },
+    {
+      "name": "new.generation.freezes.release.snapshot",
+      "pass": true,
+      "detail": "{\"processing_job_id\":364,\"generation_run_id\":91,\"release_snapshot_id\":38,\"release_manifest_checksum\":\"a1013e7a20970269a4e34ce4074c5a80aa21db4a4896aa17f592ab3c639cb8e9\",\"project_id\":140,\"video_id\":170,\"request_id\":\"f48-before-1787569492765\",\"requested_clip_count\":1,\"clip_count_mode\":\"fixed\",\"status\":\"queued\",\"idempotent_replay\":false,\"resolved_settings\":{\"schema_version\":\"project-settings.v1\",\"project_defaults_revision\":1,\"target_platform\":\"YouTube Shorts\",\"target_platform_source\":\"request\",\"objective\":\"Rollback QA\",\"objective_source\":\"request\",\"min_duration_ms\":1000,\"min_duration_ms_source\":\"request\",\"max_duration_ms\":5000,\"max_duration_ms_source\":\"request\",\"edit_intensity\":\"balanced\",\"edit_intensity_source\":\"project\"},\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":\"f48-before-1787569492765\",\"user_id\":176,\"workspace_id\":162,\"project_id\":140,\"video_id\":170,\"media_asset_id\":426,\"clip_candidate_id\":null,\"edit_version_id\":null}}"
+    },
+    {
+      "name": "promotion.authorized.idempotent.and.rollback.targeted",
+      "pass": true,
+      "detail": "{\"current_release_bundle_id\":28,\"state\":\"active\",\"lock_version\":2,\"idempotent_replay\":true}"
+    },
+    {
+      "name": "generation.job.edit.render.share.exact.challenger.lineage",
+      "pass": true,
+      "detail": "39|39|39|39|28"
+    },
+    {
+      "name": "pause.blocks.new.work.with.zero.job.side.effects",
+      "pass": true,
+      "detail": "{\"error\":\"release_paused\"}"
+    },
+    {
+      "name": "rollback.restores.baseline.for.only.new.work",
+      "pass": true,
+      "detail": "{\"current_release_bundle_id\":27,\"previous_release_bundle_id\":28,\"state\":\"active\",\"lock_version\":5,\"idempotent_replay\":false}"
+    },
+    {
+      "name": "historical.artifacts.retain.challenger.after.rollback",
+      "pass": true,
+      "detail": "28|1|1"
+    },
+    {
+      "name": "structured.telemetry.and.audit.are.safe.and.complete",
+      "pass": true,
+      "detail": "telemetry=2;audit=5"
+    },
+    {
+      "name": "dashboard.shows.restored.pointer.and.immutable.audit",
+      "pass": true,
+      "detail": "{\"pointer\":{\"workspace_id\":162,\"current_release_bundle_id\":27,\"previous_release_bundle_id\":28,\"state\":\"active\",\"lock_version\":5,\"version_label\":\"repository-baseline-720cde3737be\",\"manifest_schema_version\":\"release-manifest.v1\",\"manifest\":{\"creative_library\":{\"availability\":\"not_applicable\",\"reason\":\"No creative-library asset is used by the current generation path\"},\"dataset\":{\"availability\":\"not_applicable\",\"reason\":\"No evaluation or training dataset is used for this request\"},\"dependency\":{\"availability\":\"recorded\",\"components\":[{\"checksum\":\"0018c26ed89701bc050bf0dd0ff48bed2b653ffec800c58335befdebc4f6b22d\",\"key\":\"python-requirements\",\"metadata\":[],\"version\":\"sha256:0018c26ed89701bc\"}]},\"guideline\":{\"availability\":\"unavailable\",\"reason\":\"Guideline identity is resolved per operation\"},\"hardware\":{\"availability\":\"unavailable\",\"reason\":\"No immutable hardware profile is available to the PHP request path\"},\"model\":{\"availability\":\"recorded\",\"components\":[{\"checksum\":null,\"key\":\"cliprank-rules\",\"metadata\":{\"ai_model_version_id\":3},\"version\":\"rules-v1\"},{\"checksum\":null,\"key\":\"faster-whisper\",\"metadata\":{\"ai_model_version_id\":4},\"version\":\"small.en-local-v1\"},{\"checksum\":null,\"key\":\"qwen3-vl-local\",\"metadata\":{\"ai_model_version_id\":2},\"version\":\"qwen3-vl:2b-instruct-local-v1\"}]},\"policy\":{\"availability\":\"recorded\",\"components\":[{\"checksum\":null,\"key\":\"grounded-clip-generation\",\"metadata\":{\"policy_version_id\":1,\"schema_version\":\"candidate-v1\"},\"version\":\"local-v1\"}]},\"prompt\":{\"availability\":\"unavailable\",\"reason\":\"No immutable prompt registry exists for the current non-model workflow\"},\"renderer\":{\"availability\":\"unavailable\",\"reason\":\"Renderer binary revision is not yet registered\"},\"schema\":{\"availability\":\"recorded\",\"components\":[{\"checksum\":\"108130c34d20ffda6075b5475dbf5db7111890490bcd76ef4841d699ec28d540\",\"key\":\"application-schema\",\"metadata\":{\"candidate\":\"candidate-v1\",\"context\":\"context-envelope.v1\",\"edit\":\"edit-state.v1\"},\"version\":\"phase11\"}]}},\"manifest_checksum\":\"720cde3737be9ede84405c1db22f68e6daa2510583376e8354221678043d3ffb\",\"rollback_release_bundle_id\":null},\"bundles\":[{\"release_bundle_id\":28,\"version_label\":\"challenger-1787569492765\",\"manifest_checksum\":\"720cde3737be9ede84405c1db22f68e6daa2510583376e8354221678043d3ffb\",\"status\":\"approved\",\"rollback_release_bundle_id\":27,\"created_at\":\"2026-08-24 11:04:54.086\"},{\"release_bundle_id\":27,\"version_label\":\"repository-baseline-720cde3737be\",\"manifest_checksum\":\"720cde3737be9ede84405c1db22f68e6daa2510583376e8354221678043d3ffb\",\"status\":\"approved\",\"rollback_release_bundle_id\":null,\"created_at\":\"2026-08-24 11:04:53.252\"}],\"alerts\":[],\"audit\":[{\"release_audit_event_id\":64,\"action_key\":\"rollback\",\"before_release_bundle_id\":28,\"after_release_bundle_id\":27,\"before_state\":\"active\",\"after_state\":\"active\",\"pointer_lock_version\":5,\"reason\":\"F48 rollback integration fixture\",\"created_at\":\"2026-08-24 11:05:05.216\",\"display_name\":\"Monitor owner\"},{\"release_audit_event_id\":63,\"action_key\":\"recover\",\"before_release_bundle_id\":28,\"after_release_bundle_id\":28,\"before_state\":\"paused\",\"after_state\":\"active\",\"pointer_lock_version\":4,\"reason\":\"F48 recover integration fixture\",\"created_at\":\"2026-08-24 11:05:05.187\",\"display_name\":\"Monitor owner\"},{\"release_audit_event_id\":62,\"action_key\":\"pause\",\"before_release_bundle_id\":28,\"after_release_bundle_id\":28,\"before_state\":\"active\",\"after_state\":\"paused\",\"pointer_lock_version\":3,\"reason\":\"F48 pause integration fixture\",\"created_at\":\"2026-08-24 11:05:04.939\",\"display_name\":\"Monitor owner\"},{\"release_audit_event_id\":61,\"action_key\":\"promote\",\"before_release_bundle_id\":27,\"after_release_bundle_id\":28,\"before_state\":\"active\",\"after_state\":\"active\",\"pointer_lock_version\":2,\"reason\":\"F48 promote integration fixture\",\"created_at\":\"2026-08-24 11:04:54.189\",\"display_name\":\"Monitor owner\"},{\"release_audit_event_id\":60,\"action_key\":\"bootstrap\",\"before_release_bundle_id\":null,\"after_release_bundle_id\":27,\"before_state\":null,\"after_state\":\"active\",\"pointer_lock_version\":1,\"reason\":\"Initial repository release pointer\",\"created_at\":\"2026-08-24 11:04:53.332\",\"display_name\":\"Monitor owner\"}],\"can_manage\":true,\"reproducibility\":{\"constraint\":\"Exact registered lineage is retained; GPU/runtime changes may prevent bitwise equivalence.\"}}"
+    }
+  ]
+}

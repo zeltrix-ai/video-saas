@@ -1,0 +1,158 @@
+{
+  "run_id": "20260824-f04-guideline-center",
+  "generated_at": "2026-08-24T05:22:26.1600721Z",
+  "project_id": 96,
+  "other_project_id": 97,
+  "guideline_version_ids": [
+    138,
+    139,
+    140,
+    141,
+    142,
+    143
+  ],
+  "passed": 28,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "auth.owner",
+      "pass": true,
+      "detail": "status=201"
+    },
+    {
+      "name": "auth.outsider",
+      "pass": true,
+      "detail": "status=201"
+    },
+    {
+      "name": "project.created",
+      "pass": true,
+      "detail": "primary=96;other=97"
+    },
+    {
+      "name": "center.empty.and.authorized",
+      "pass": true,
+      "detail": "status=200;versions=0"
+    },
+    {
+      "name": "upload.idempotent.same.version.job",
+      "pass": true,
+      "detail": "first=202;replay=200"
+    },
+    {
+      "name": "pdf.worker.success",
+      "pass": true,
+      "detail": "exit=0"
+    },
+    {
+      "name": "job.exact.context.visible",
+      "pass": true,
+      "detail": "{\"job\":{\"processing_job_id\":203,\"project_id\":96,\"video_id\":null,\"guideline_version_id\":138,\"requested_by_user_id\":112,\"request_id\":\"valid-pdf-1787548933878\",\"context_schema_version\":\"guideline-context.v1\",\"policy_version\":\"job-policy.v1\",\"attempts\":1,\"max_attempts\":3,\"next_attempt_at\":null,\"checkpoint_schema_version\":\"job-checkpoint.v1\",\"checkpoint_data\":{\"completed_stage\":\"complete\",\"data\":{\"terminal\":true},\"schema_version\":\"job-checkpoint.v1\"},\"timeout_seconds\":60,\"worker_id\":null,\"lease_expires_at\":null,\"heartbeat_at\":\"2026-08-24 05:22:15.004\",\"cancel_requested_at\":null,\"cancel_requested_by_user_id\":null,\"cancel_reason\":null,\"cancelled_at\":null,\"dead_lettered_at\":null,\"lock_version\":4,\"stage_key\":\"complete\",\"progress_percent\":100,\"error_code\":null,\"error_message\":null,\"queued_at\":\"2026-08-24 05:22:14.389\",\"started_at\":\"2026-08-24 05:22:14.987\",\"completed_at\":\"2026-08-24 05:22:15.004\",\"updated_at\":\"2026-08-24 05:22:15.004\",\"type_key\":\"guideline_extract\",\"status_key\":\"succeeded\",\"role_key\":\"owner\",\"attempt_audit_count\":1,\"event_count\":5,\"lease_health\":null,\"available_actions\":{\"cancel\":false,\"retry\":false}}}"
+    },
+    {
+      "name": "concurrent.duplicate.one.version.and.job",
+      "pass": true,
+      "detail": "statuses=200,202;versions=139;jobs=204;requests=1"
+    },
+    {
+      "name": "concurrent.document.job.processes.once",
+      "pass": true,
+      "detail": "job=204"
+    },
+    {
+      "name": "extract.valid-guideline.docx",
+      "pass": true,
+      "detail": "status=202;worker=True;version=draft"
+    },
+    {
+      "name": "extract.valid-guideline.txt",
+      "pass": true,
+      "detail": "status=202;worker=True;version=draft"
+    },
+    {
+      "name": "extract.valid-guideline.md",
+      "pass": true,
+      "detail": "status=202;worker=True;version=draft"
+    },
+    {
+      "name": "paste.extract.store.version.display",
+      "pass": true,
+      "detail": "status=202;text=Campaign paste\n\nKeep every claim grounded."
+    },
+    {
+      "name": "immutable.sequential.version.numbers",
+      "pass": true,
+      "detail": "6,5,4,3,2,1"
+    },
+    {
+      "name": "select.current.source.explicit",
+      "pass": true,
+      "detail": "status=200;current=138"
+    },
+    {
+      "name": "new.selection.preserves.immutable.prior.version",
+      "pass": true,
+      "detail": "f58b690c8250d8ed2c923fe9828abb5ab6eac09fa74c86a24d9b9fb514305c83|5270c8a6247c629d15ba1a1befd4424ae3cd2a7fe9d0e8feb207691937cb4659|72 == f58b690c8250d8ed2c923fe9828abb5ab6eac09fa74c86a24d9b9fb514305c83|5270c8a6247c629d15ba1a1befd4424ae3cd2a7fe9d0e8feb207691937cb4659|72"
+    },
+    {
+      "name": "outsider.denied.project.and.job",
+      "pass": true,
+      "detail": "center=404;job=404"
+    },
+    {
+      "name": "viewer.can.view.and.download",
+      "pass": true,
+      "detail": "get=200;download=200"
+    },
+    {
+      "name": "viewer.cannot.upload.or.select",
+      "pass": true,
+      "detail": "upload=403;select=403"
+    },
+    {
+      "name": "project.context.isolation",
+      "pass": true,
+      "detail": "cross=404;otherVersions=0"
+    },
+    {
+      "name": "concurrent.first.selection.exactly.one.current",
+      "pass": true,
+      "detail": "statuses=200,200;currentCount=1;pointer=145"
+    },
+    {
+      "name": "unsupported.empty.oversized.fail.before.job",
+      "pass": true,
+      "detail": "unsupported=415;empty=422;oversized=413"
+    },
+    {
+      "name": "failure.corrupt_pdf",
+      "pass": true,
+      "detail": "status=failed;code=corrupt_pdf;current=143"
+    },
+    {
+      "name": "failure.encrypted_pdf",
+      "pass": true,
+      "detail": "status=failed;code=encrypted_pdf;current=143"
+    },
+    {
+      "name": "corrupt.docx.fails.safely",
+      "pass": true,
+      "detail": "status=failed;code=corrupt_docx"
+    },
+    {
+      "name": "embedded.instructions.remain.untrusted.data",
+      "pass": true,
+      "detail": "trust=untrusted;status=draft"
+    },
+    {
+      "name": "expired.lease.recovered.safely",
+      "pass": true,
+      "detail": "worker=True;status=succeeded;attempts=2"
+    },
+    {
+      "name": "database.context.and.current.invariants",
+      "pass": true,
+      "detail": "contextMismatch=0;invalidCurrent=0"
+    }
+  ]
+}

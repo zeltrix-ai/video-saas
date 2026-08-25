@@ -1,0 +1,11 @@
+PASS accepted proposal remains source-authored
+PASS edited proposal becomes user authored
+PASS rejected proposal is never enforceable
+PASS unresolved material uncertainty fails closed
+PASS explicit uncertainty acceptance is attributable
+PASS unknown category rejected
+PASS empty edited wording rejected
+PASS model confirmation state rejected
+PASS confirmation hash is deterministic
+PASS inferred proposal is material uncertainty
+RESULT passed=10 failed=0

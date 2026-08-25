@@ -1,0 +1,34 @@
+{
+  "t0": {
+    "product_specs": [7, 7],
+    "f41_static": [15, 15],
+    "f40_static": [15, 15],
+    "guideline": [20, 20],
+    "project": [22, 22],
+    "video_context": [26, 26],
+    "confirmed_fixes": [11, 11],
+    "foundation": [17, 17],
+    "javascript": [1, 1],
+    "php_lint": [37, 37],
+    "python_compile": [6, 6],
+    "json_parse": [12, 12],
+    "powershell_parse": [3, 3]
+  },
+  "t1": {"python": [51, 51], "f41_python": [11, 11], "php": [6, 6]},
+  "t2": {"python": [12, 12], "f41_reports": [2, 2], "mysql_tables": [99, 99]},
+  "t3": {"f41": [8, 8], "video_context": [27, 27], "guideline": [28, 28], "project_management": [25, 25], "project_concurrency": [5, 5]},
+  "real_gate_run": {
+    "cases": 6,
+    "passed": 6,
+    "failed": 0,
+    "pass_rate": 1.0,
+    "slice_count": 41,
+    "critical_regressions": 0,
+    "latency_ms": {"p50": 53.243, "p95": 59.338, "p99": 60.716, "total": 355.465},
+    "peak_memory_bytes": 2142485,
+    "cost_usd": 0.0,
+    "promotion_gate": "approved"
+  },
+  "final_failures": 0,
+  "skips": 0
+}

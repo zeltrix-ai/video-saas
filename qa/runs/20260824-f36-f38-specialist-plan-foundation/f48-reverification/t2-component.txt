@@ -1,0 +1,17 @@
+PASS all F48 stores exist · tables=10
+PASS jobs runs edits and renders accept immutable lineage · columns=4
+PASS baseline pointer is authorized active and version-complete
+PASS snapshot creation is idempotent
+PASS promotion is pointer-locked idempotent and audited
+PASS new work uses challenger while old snapshot is unchanged
+PASS pause blocks only new work and recovery is explicit
+PASS rollback restores prior approved path for new work
+PASS pre-rollback snapshots retain original lineage
+PASS database blocks release snapshot rewrites
+PASS stale release pointer cannot overwrite
+PASS unauthorized member cannot view or mutate release controls
+PASS multi-input threshold becomes systemic
+PASS sensitive source content cannot enter telemetry
+PASS every control operation has immutable audit evidence · audit=4
+PASS phase11 migration recorded once
+16/16 release-monitoring database component checks passed

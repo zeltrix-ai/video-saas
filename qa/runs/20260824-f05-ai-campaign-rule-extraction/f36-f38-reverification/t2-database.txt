@@ -1,0 +1,12 @@
+PASS all F36 and F38 stores are migrated · tables=8
+PASS specialist pipeline uses the authoritative F58 job type
+PASS specialist pipeline has complete F58 stage policies
+PASS every stage policy defines timeout attempts cancellation and resources
+PASS canonical schema declares immutable plan action execution and audit facts · triggers=3
+PASS phase-12 migrations are recorded exactly once
+PASS pipeline run context has no project video workspace leaks
+PASS persisted stage output has no video-context leaks
+PASS cache identities remain exact and scoped
+PASS edit-plan trusted context has no relationship leaks
+PASS plan side effects preserve F45 and F37 relationships
+11/11 F36/F38 database component checks passed

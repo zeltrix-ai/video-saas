@@ -1,0 +1,6 @@
+{
+  "schema_version": "f41-tier-report.v1",
+  "tier": "T3",
+  "status": "pass",
+  "workflow": "real F40 run to F41 decision"
+}

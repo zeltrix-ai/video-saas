@@ -1,0 +1,9 @@
+{
+  "final_product_failures": [],
+  "preliminary_harness_failures": [
+    {"passed": 3, "failed": 22, "cause": "Harness generated invalid request IDs containing spaces.", "resolution": "Changed only frozen harness request-ID construction."},
+    {"passed": 22, "failed": 3, "cause": "Harness incorrectly expected corrupt DOCX to fail before deterministic parsing, shifting queued cases.", "resolution": "Changed only the acceptance sequencing and expectation."},
+    {"passed_before_abort": 5, "cause": "PowerShell child job lacked the WebRequestSession type.", "resolution": "Used the same local session cookie directly in concurrent child requests."},
+    {"passed_before_abort": 0, "cause": "The newly added current-selection race expression had a PowerShell array/pipeline parse error.", "resolution": "Split the two JSON request bodies into explicit harness variables."}
+  ]
+}

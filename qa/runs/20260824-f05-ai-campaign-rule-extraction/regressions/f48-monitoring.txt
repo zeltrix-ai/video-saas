@@ -1,0 +1,12 @@
+PASS authorized.dashboard.bootstraps.version.complete.pointer
+PASS outside.workspace.telemetry.hidden
+PASS viewer.cannot.view.or.control.release
+PASS new.generation.freezes.release.snapshot
+PASS promotion.authorized.idempotent.and.rollback.targeted
+PASS generation.job.edit.render.share.exact.challenger.lineage
+PASS pause.blocks.new.work.with.zero.job.side.effects
+PASS rollback.restores.baseline.for.only.new.work
+PASS historical.artifacts.retain.challenger.after.rollback
+PASS structured.telemetry.and.audit.are.safe.and.complete
+PASS dashboard.shows.restored.pointer.and.immutable.audit
+RESULT passed=13 failed=0 evidence=qa/runs/20260824-f05-ai-campaign-rule-extraction/regressions/f48-monitoring.json

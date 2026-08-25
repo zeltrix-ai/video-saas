@@ -1,0 +1,134 @@
+{
+  "actor": {
+    "actor_id": "local-qa-lead",
+    "actor_type": "human",
+    "role": "qa_lead"
+  },
+  "decision_id": "5109896928c544280aca2c7b",
+  "evaluated_at": "2026-08-24T05:33:18.048636Z",
+  "evidence": {
+    "evidence_id": "f41-f41-gate-challenger.v1-1787549597382",
+    "metrics_summary": {
+      "cost_usd": 0.0,
+      "failure_slices": [],
+      "latency_ms": {
+        "p50": 54.099,
+        "p95": 60.332,
+        "p99": 60.906,
+        "total": 358.288
+      },
+      "peak_memory_bytes": 2142485,
+      "quality": {
+        "pass_rate": 1.0,
+        "technical_correctness_mean": 1.0
+      }
+    },
+    "required_tiers": [
+      "T0",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "sha256": "2E61824DBF850B4AF6EF1B91D2464900B3D8633D14EB2F3D8906D67D42C328DA"
+  },
+  "feature_id": "F41",
+  "gate_results": [
+    {
+      "actual": 1.0,
+      "comparator": "eq",
+      "critical": true,
+      "evidence_artifact": "validation-report",
+      "gate_id": "schema-validity",
+      "metric": "metrics.schema_valid_rate",
+      "owner": "quality-engineering",
+      "passed": true,
+      "slice": "all",
+      "threshold": 1.0
+    },
+    {
+      "actual": 0,
+      "comparator": "eq",
+      "critical": true,
+      "evidence_artifact": "comparison-report",
+      "gate_id": "critical-regressions",
+      "metric": "metrics.critical_regression_count",
+      "owner": "quality-engineering",
+      "passed": true,
+      "slice": "all-critical-invariants",
+      "threshold": 0
+    },
+    {
+      "actual": 1.0,
+      "comparator": "eq",
+      "critical": true,
+      "evidence_artifact": "artifact-audit",
+      "gate_id": "artifact-links",
+      "metric": "metrics.artifact_link_valid_rate",
+      "owner": "release-engineering",
+      "passed": true,
+      "slice": "all-evidence",
+      "threshold": 1.0
+    },
+    {
+      "actual": 1.0,
+      "comparator": "gte",
+      "critical": true,
+      "evidence_artifact": "evaluation-result",
+      "gate_id": "technical-pass-rate",
+      "metric": "metrics.quality.pass_rate",
+      "owner": "quality-engineering",
+      "passed": true,
+      "slice": "f40-technical-probe-v1",
+      "threshold": 1.0
+    },
+    {
+      "actual": 60.332,
+      "comparator": "lte",
+      "critical": false,
+      "evidence_artifact": "evaluation-result",
+      "gate_id": "technical-p95-latency",
+      "metric": "metrics.latency_ms.p95",
+      "owner": "platform-engineering",
+      "passed": true,
+      "slice": "f40-technical-probe-v1",
+      "threshold": 100.0
+    },
+    {
+      "actual": 2142485,
+      "comparator": "lte",
+      "critical": false,
+      "evidence_artifact": "evaluation-result",
+      "gate_id": "technical-peak-memory",
+      "metric": "metrics.peak_memory_bytes",
+      "owner": "platform-engineering",
+      "passed": true,
+      "slice": "f40-technical-probe-v1",
+      "threshold": 4194304
+    },
+    {
+      "actual": 0.0,
+      "comparator": "eq",
+      "critical": false,
+      "evidence_artifact": "evaluation-result",
+      "gate_id": "local-cost",
+      "metric": "metrics.cost_usd",
+      "owner": "product-engineering",
+      "passed": true,
+      "slice": "f40-technical-probe-v1",
+      "threshold": 0.0
+    }
+  ],
+  "reasons": [],
+  "registry": {
+    "registry_id": "takeclipps-quality-gates",
+    "sha256": "16E7717DC179AE8895BCA355F1519F7920147EE8C5B47AF4D7A6C4C3D7C2AA09",
+    "version": "1.0.0"
+  },
+  "requested_status": "implemented",
+  "rollback_target": {
+    "path": "qa/runs/20260824-f58-reliable-job-management/regressions/f41/database-pre-slice.sql",
+    "sha256": "1CE641F5A6B22BEBBA0C92B414F31F883AFB08972F28BEA3808C27BC4FE1866F"
+  },
+  "schema_version": "f41-quality-promotion-decision.v1",
+  "status": "approved"
+}

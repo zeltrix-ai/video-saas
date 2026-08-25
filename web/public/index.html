@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0b0d">
+  <meta name="description" content="Turn long videos into ranked, editable short-form clips with explainable AI.">
+  <title>takeclipps — AI clip studio</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="app-shell">
+    <aside class="side-nav" aria-label="Primary navigation">
+      <a class="brand" href="#home" data-route="home" aria-label="takeclipps home">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>takeclipps</span>
+      </a>
+
+      <nav class="nav-list">
+        <a class="nav-item is-active" href="#home" data-route="home" aria-current="page">
+          <svg aria-hidden="true"><use href="assets/icons.svg#home"></use></svg><span>Home</span>
+        </a>
+        <a class="nav-item" href="#create" data-route="create">
+          <svg aria-hidden="true"><use href="assets/icons.svg#spark"></use></svg><span>Create</span>
+        </a>
+        <a class="nav-item" href="#projects" data-route="projects">
+          <svg aria-hidden="true"><use href="assets/icons.svg#folder"></use></svg><span>Projects</span>
+        </a>
+        <a class="nav-item" href="#learn" data-route="learn">
+          <svg aria-hidden="true"><use href="assets/icons.svg#learn"></use></svg><span>Learning</span>
+        </a>
+      </nav>
+
+      <div class="nav-spacer"></div>
+      <div class="usage-card">
+        <div class="usage-title"><span>Free workspace</span><span>32%</span></div>
+        <div class="progress" aria-label="32 percent of monthly processing used"><span style="width:32%"></span></div>
+        <p>96 of 300 minutes left</p>
+      </div>
+      <a class="nav-item" href="#settings" data-route="settings">
+        <svg aria-hidden="true"><use href="assets/icons.svg#settings"></use></svg><span>Settings</span>
+      </a>
+      <a class="nav-item" href="#monitoring" data-route="monitoring">
+        <svg aria-hidden="true"><use href="assets/icons.svg#learn"></use></svg><span>Monitoring</span>
+      </a>
+      <button class="profile-chip" type="button" data-route="settings">
+        <span class="avatar">CM</span><span><strong>Creator Mode</strong><small>Personal workspace</small></span>
+      </button>
+    </aside>
+
+    <header class="mobile-header">
+      <a class="brand" href="#home" data-route="home" aria-label="takeclipps home">
+        <span class="brand-mark" aria-hidden="true"><span></span></span><span>takeclipps</span>
+      </a>
+      <button class="icon-button" id="notifications-button" type="button" aria-label="Notifications">
+        <svg aria-hidden="true"><use href="assets/icons.svg#bell"></use></svg><span class="notification-dot"></span>
+      </button>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="view auth-view" data-view="auth" aria-labelledby="auth-title">
+        <form class="auth-card" id="auth-form"><a class="brand" href="#auth" aria-label="takeclipps"><span class="brand-mark" aria-hidden="true"><span></span></span><span>takeclipps</span></a><p class="eyebrow">Your local creative workspace</p><h1 id="auth-title">Sign in to <em>create.</em></h1><p id="auth-copy">Your projects and feedback stay separated by account and workspace.</p><label id="auth-name-row" hidden><span>Display name</span><input id="auth-display-name" autocomplete="name" maxlength="120"></label><label><span>Email</span><input id="auth-email" type="email" autocomplete="email" required maxlength="254"></label><label><span>Password</span><input id="auth-password" type="password" autocomplete="current-password" required minlength="10"></label><button class="button button-primary button-wide" id="auth-submit" type="submit">Sign in</button><button class="text-button" id="auth-switch" type="button">Create a free local account</button></form>
+      </section>
+
+      <section class="view is-active" data-view="home" aria-labelledby="home-title">
+        <div class="page-head">
+          <div><p class="eyebrow">Saturday, August 23</p><h1 id="home-title">Make the next clip <em>count.</em></h1></div>
+          <a class="button button-primary desktop-action" href="#create" data-route="create"><svg aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg>New project</a>
+        </div>
+
+        <button class="hero-create" type="button" data-route="create">
+          <span class="hero-orb" aria-hidden="true"><svg><use href="assets/icons.svg#spark"></use></svg></span>
+          <span class="hero-copy"><small>Start with a video</small><strong>Find your strongest moments</strong><span>Upload, paste a link, or record</span></span>
+          <span class="hero-arrow" aria-hidden="true"><svg><use href="assets/icons.svg#arrow"></use></svg></span>
+        </button>
+
+        <div class="section-heading"><div><p class="eyebrow">In progress</p><h2>Keep creating</h2></div><a href="#projects" data-route="projects">View all</a></div>
+        <div class="continue-grid" id="continue-grid"></div>
+
+        <div class="insight-strip">
+          <div class="insight-icon"><svg aria-hidden="true"><use href="assets/icons.svg#chart"></use></svg></div>
+          <div><p class="eyebrow">This week</p><strong>Result-first hooks win 1.8× more of your exports</strong><span>Based on 14 choices. We’ll favor them—not force them.</span></div>
+          <a href="#learn" data-route="learn" aria-label="See learning insight"><svg aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a>
+        </div>
+      </section>
+
+      <section class="view" data-view="create" aria-labelledby="create-title">
+        <div class="page-head compact"><div><p class="eyebrow" id="create-context-label">New project</p><h1 id="create-title">Turn one video into <em>many ideas.</em></h1></div></div>
+        <form id="create-form" class="create-layout">
+          <div class="create-primary">
+            <div class="step-row"><span>01</span><div><h2>Add your video</h2><p>We’ll analyze the full story before choosing clips.</p></div></div>
+            <div class="upload-zone" id="upload-zone" aria-describedby="upload-help">
+              <input id="video-file" type="file" accept="video/*" hidden>
+              <span class="upload-icon"><svg aria-hidden="true"><use href="assets/icons.svg#upload"></use></svg></span>
+              <strong id="upload-title">Choose a video</strong>
+              <span id="upload-help">MP4, MOV, WEBM · up to 4 hours</span>
+              <button class="button button-secondary" id="choose-video-button" type="button">Browse files</button>
+            </div>
+            <div class="or-divider"><span>or paste a link</span></div>
+            <div class="input-action"><label class="sr-only" for="video-url">YouTube or cloud video link</label><input id="video-url" type="url" placeholder="Secure link import is not enabled yet" disabled><button id="add-video-link" type="button" aria-label="Link import unavailable" disabled><svg aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></button></div>
+
+            <div class="step-row second"><span>02</span><div><h2>Tell AI what success means</h2><p>Keep it simple, or open every control.</p></div></div>
+            <div class="mode-switch" role="group" aria-label="Generation mode">
+              <button class="is-active" type="button" data-mode="simple" aria-pressed="true">Simple</button>
+              <button type="button" data-mode="advanced" aria-pressed="false">Advanced</button>
+            </div>
+            <div class="field-grid">
+              <label><span>Goal</span><select id="goal"><option>Grow reach</option><option>Promote the full video</option><option>Teach one idea</option><option>Drive clicks</option><option>Start a conversation</option></select></label>
+              <label><span>Platform</span><select id="platform"><option>Instagram Reels</option><option>TikTok</option><option>YouTube Shorts</option><option>All platforms</option></select></label>
+              <label><span>Clip length</span><select id="duration"><option>Auto — 15 to 45 sec</option><option>Under 15 sec</option><option>15 to 30 sec</option><option>30 to 60 sec</option><option>60 to 90 sec</option></select></label>
+              <label><span>Clips for this video</span><select id="clip-count"><option value="1">1 clip</option><option value="3" selected>Up to 3 — recommended</option><option value="5">Up to 5</option><option value="ai">AI decides</option></select><small id="clip-count-warning" class="quality-warning" hidden>We may return fewer clips when weaker distinct moments do not pass the quality gates.</small></label>
+              <label><span>Niche</span><select id="niche"><option>Detect automatically</option><option>Business</option><option>Education</option><option>Entertainment</option><option>Technology</option><option>Lifestyle</option></select></label>
+            </div>
+            <div class="advanced-panel" id="advanced-panel" hidden>
+              <label><span>Editing energy</span><input id="energy" type="range" min="1" max="3" value="2"><small><span>Calm</span><span>Balanced</span><span>Energetic</span></small></label>
+              <label><span>Extra direction</span><textarea id="instructions" rows="3" placeholder="Example: favor proof, keep claims grounded, avoid jumpy cuts..."></textarea></label>
+              <label class="check-row"><input type="checkbox" checked><span><strong>Generate truthful hook options</strong><small>AI can reframe the opening without inventing a result.</small></span></label>
+              <label class="check-row"><input type="checkbox" checked><span><strong>Use relevant B-roll</strong><small>Only when it improves clarity or pacing.</small></span></label>
+            </div>
+          </div>
+
+          <aside class="create-side">
+            <div class="side-summary"><p class="eyebrow">Your recipe</p><h3>Ready for smart defaults</h3><ul><li><span>Format</span><strong>9:16 vertical</strong></li><li><span>Captions</span><strong>Dynamic</strong></li><li><span>Hook logic</span><strong>Niche-aware</strong></li><li><span>Ranking</span><strong>7 signals</strong></li></ul><p>Nothing is posted automatically. You review every clip.</p></div>
+            <button class="button button-primary button-wide" type="submit"><svg aria-hidden="true"><use href="assets/icons.svg#spark"></use></svg>Find my best clips</button>
+          </aside>
+        </form>
+      </section>
+
+      <section class="view" data-view="projects" aria-labelledby="projects-title">
+        <div class="page-head"><div><p class="eyebrow">Library</p><h1 id="projects-title">Your <em>projects.</em></h1></div><a class="button button-primary desktop-action" href="#create" data-route="create"><svg aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg>New project</a></div>
+        <form id="empty-project-form" class="empty-project-form"><div><p class="eyebrow">Start without uploading</p><h2>Create an empty project</h2><p>Add one or several source videos whenever you are ready.</p></div><label><span>Project name</span><input id="empty-project-name" maxlength="160" required placeholder="Campaign or content series"></label><label><span>Default goal</span><input id="empty-project-objective" maxlength="120" value="Grow reach" required></label><label><span>Default platform</span><select id="empty-project-platform"><option>All platforms</option><option>Instagram Reels</option><option>TikTok</option><option>YouTube Shorts</option></select></label><button class="button button-primary" type="submit">Create empty project</button></form>
+        <div class="toolbar"><label class="search-field"><svg aria-hidden="true"><use href="assets/icons.svg#search"></use></svg><input id="project-search" type="search" placeholder="Search projects"></label><select id="project-filter" aria-label="Filter projects"><option>All projects</option><option>In progress</option><option>Ready</option><option>Exported</option></select></div>
+        <div class="project-list" id="project-list"></div>
+        <section class="video-manager" id="project-video-manager" aria-labelledby="project-video-title" hidden>
+          <div class="video-manager-head"><div><p class="eyebrow">Selected project</p><h2 id="project-video-title">Project videos</h2><p>Choose the exact source before generating, editing, or reviewing clips.</p></div><button class="button button-primary" id="add-project-video" type="button"><svg aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg>Add video</button></div>
+          <form id="project-defaults-form" class="project-defaults-form"><div class="settings-section-head"><div><p class="eyebrow">Inherited by project videos</p><h3>Project defaults</h3></div><span id="project-defaults-revision" class="source-badge">Revision 1</span></div><div class="project-settings-grid"><label><span>Platform</span><select id="default-target-platform"><option>All platforms</option><option>Instagram Reels</option><option>TikTok</option><option>YouTube Shorts</option></select></label><label><span>Goal</span><input id="default-objective" maxlength="120"></label><label><span>Minimum seconds</span><input id="default-min-duration" type="number" min="1" max="90"></label><label><span>Maximum seconds</span><input id="default-max-duration" type="number" min="1" max="90"></label><label><span>Editing energy</span><select id="default-edit-intensity"><option value="calm">Calm</option><option value="balanced">Balanced</option><option value="energetic">Energetic</option></select></label><button class="button button-secondary" type="submit">Save project defaults</button></div></form>
+          <div class="batch-toolbar"><div><strong>Batch generation</strong><p>Select exact active videos. Each receives its own traceable job and resolved snapshot.</p></div><button class="button button-secondary" id="batch-generate-videos" type="button" disabled>Generate selected videos</button></div>
+          <div class="project-video-list" id="project-video-list"></div>
+          <section id="selected-video-settings" class="selected-video-settings" aria-live="polite"></section>
+          <section id="guideline-center" class="guideline-center" aria-labelledby="guideline-center-title">
+            <div class="settings-section-head"><div><p class="eyebrow">Campaign source library</p><h3 id="guideline-center-title">Campaign Guideline Center</h3><p>Store versioned source documents for this project. Document text is untrusted source data.</p></div><span id="guideline-current-badge" class="source-badge">No current source</span></div>
+            <p class="guideline-boundary"><strong>Source selection is not rule confirmation.</strong> AI may propose evidence-linked rules, but proposed rules do not control generated clips until you confirm them.</p>
+            <div class="guideline-input-grid">
+              <form id="guideline-upload-form" class="guideline-input-card"><label><span>Upload guideline file</span><input id="guideline-file" name="guideline" type="file" accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,text/markdown" required><small>PDF, DOCX, TXT, or Markdown · maximum 10 MiB</small></label><button class="button button-secondary" type="submit">Upload new version</button></form>
+              <form id="guideline-paste-form" class="guideline-input-card"><label><span>Or paste guideline text</span><textarea id="guideline-paste-text" rows="5" maxlength="524288" placeholder="Paste the campaign brief or creator guidance…" required></textarea><small>Maximum 512 KiB · stored as an immutable source version</small></label><button class="button button-secondary" type="submit">Save pasted version</button></form>
+            </div>
+            <div id="guideline-version-list" class="guideline-version-list" aria-live="polite"><p class="video-card-meta">No guideline versions yet.</p></div>
+            <section class="campaign-rule-center" aria-labelledby="campaign-rule-title"><div class="settings-section-head"><div><p class="eyebrow">Human-controlled campaign policy</p><h3 id="campaign-rule-title">Confirmed campaign rules</h3><p>Review immutable AI proposals, resolve uncertainty, then explicitly confirm the exact final version that future generation may use.</p></div><span id="campaign-rule-active-badge" class="source-badge">No active rules</span></div><p class="guideline-boundary"><strong>You remain the authority.</strong> Proposed rules do not control generated clips until you confirm them. AI cannot accept, reject, confirm, or activate rules for you.</p><div class="rule-state-legend" aria-label="Campaign rule states"><span>Proposed</span><span>Needs clarification</span><span>Accepted</span><span>Edited</span><span>Rejected</span><span>Confirmed</span><span>Active</span></div><div id="campaign-rule-batches" class="campaign-rule-batches" aria-live="polite"><p class="video-card-meta">No proposal batches yet.</p></div><div id="campaign-rule-version-history" class="campaign-rule-version-history" aria-live="polite"><p class="video-card-meta">No confirmed versions yet.</p></div></section>
+            <section class="campaign-conflict-center" aria-labelledby="campaign-conflict-title"><div class="settings-section-head"><div><p class="eyebrow">D022 deterministic policy</p><h3 id="campaign-conflict-title">Guideline conflicts and versions</h3><p>Specificity is project → platform → video → clip. Equal-scope material contradictions remain blocked until you resolve them.</p></div><span id="campaign-conflict-badge" class="source-badge">No conflict scan</span></div><div class="rule-state-legend" aria-label="Conflict and revalidation states"><span>Conflict detected</span><span>Blocking conflict</span><span>Advisory conflict</span><span>Unresolved</span><span>User resolved</span><span>Superseded</span><span>Active version</span><span>Historical version</span><span>Revalidation pending</span><span>Revalidation completed</span></div><div class="conflict-toolbar"><label><span>Rule version</span><select id="conflict-version-select" aria-label="Rule version to scan"></select></label><button class="button button-secondary" id="scan-rule-conflicts" type="button">Run deterministic scan</button></div><div id="campaign-conflict-list" class="campaign-conflict-list" aria-live="polite"><p class="video-card-meta">No conflict scan yet.</p></div><form id="campaign-conflict-resolution" class="campaign-conflict-resolution" hidden><label><span>Resolution reason</span><textarea id="conflict-resolution-reason" rows="2" maxlength="500" required></textarea></label><button class="button button-primary" type="submit">Create resolved immutable version</button></form><form id="campaign-rule-revalidation" class="campaign-rule-revalidation"><p class="rule-boundary">Revalidation is explicit and appends a new result. It never overwrites the original governing result.</p><label><span>Generation run ID</span><input id="revalidate-generation-id" type="number" min="1" inputmode="numeric"></label><button class="button button-secondary" type="submit">Start explicit revalidation</button></form><div id="campaign-conflict-history" class="campaign-conflict-history" aria-live="polite"></div></section>
+          </section>
+        </section>
+      </section>
+
+      <section class="view" data-view="processing" aria-labelledby="processing-title">
+        <div class="processing-shell">
+          <span class="processing-orb" aria-hidden="true"><svg><use href="assets/icons.svg#spark"></use></svg></span>
+          <p class="eyebrow">Local AI pipeline</p>
+          <h1 id="processing-title">Finding moments worth <em>testing.</em></h1>
+          <p id="processing-message">Your upload is being prepared.</p>
+          <div class="processing-progress" role="progressbar" aria-label="Clip generation progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="processing-progress-bar"></span></div>
+          <div class="processing-meta"><strong id="processing-percent">0%</strong><span id="processing-stage">Queued</span></div>
+          <div class="processing-actions" aria-label="Job actions">
+            <button class="button button-secondary" id="job-cancel" type="button" hidden>Cancel job</button>
+            <button class="button button-primary" id="job-retry" type="button" hidden>Retry safely</button>
+          </div>
+          <p class="processing-note">You may refresh or leave this page. MariaDB keeps the authoritative stage, checkpoint, and retry state.</p>
+        </div>
+      </section>
+
+      <section class="view" data-view="results" aria-labelledby="results-title">
+        <div class="result-head"><button class="back-button" type="button" data-route="projects" aria-label="Back to projects"><svg aria-hidden="true"><use href="assets/icons.svg#back"></use></svg></button><div><p class="eyebrow" id="results-project-name">Your video</p><h1 id="results-title">Clips worth <em>testing.</em></h1></div></div>
+        <div class="result-summary"><span class="pulse-dot"></span><div><strong>Full video processed</strong><p id="results-summary-copy">Transcript, grounded hook reasoning, ClipRank signals, and vertical previews are ready.</p></div><button id="analysis-details-button" type="button" aria-expanded="false" aria-controls="analysis-details-panel">Details</button></div>
+        <div class="result-details" id="analysis-details-panel" hidden>
+          <div><span>Primary niche</span><strong>Business › E-commerce education</strong></div><div><span>Signals used</span><strong>Hook, clarity, payoff, retention, visuals, platform fit, truthfulness</strong></div><div><span>Safety rule</span><strong>Generated hooks must stay grounded in the source</strong></div>
+        </div>
+        <div class="candidate-grid" id="candidate-grid"></div>
+      </section>
+
+      <section class="view editor-view" data-view="editor" aria-labelledby="editor-title">
+        <div class="editor-topbar"><button class="back-button" type="button" data-route="results" aria-label="Back to candidates"><svg aria-hidden="true"><use href="assets/icons.svg#back"></use></svg></button><div class="editor-title"><p class="eyebrow" id="editor-version-label">Editing candidate</p><h1 id="editor-title">Select a candidate</h1><small id="editor-draft-status" aria-live="polite">Committed version</small></div><button class="button button-primary" id="render-edit" type="button"><svg aria-hidden="true"><use href="assets/icons.svg#export"></use></svg><span>Render changes</span></button></div>
+        <div class="editor-shell">
+          <div class="preview-column">
+            <div class="video-stage" aria-label="Video preview">
+              <video id="editor-video" playsinline preload="metadata"></video>
+              <div class="hook-overlay" id="editor-hook-preview"></div>
+              <button class="play-button" type="button" aria-label="Play preview" aria-pressed="false"><svg aria-hidden="true"><use href="assets/icons.svg#play"></use></svg></button>
+              <span class="video-time" id="editor-video-time">0:00</span>
+            </div>
+            <div class="timeline" aria-label="Video timeline">
+              <div class="timeline-ruler"><span>0:00</span><span>0:07</span><span>0:14</span><span>0:21</span><span>0:28</span></div>
+              <div class="timeline-track clips"><span style="width:28%"></span><span style="width:36%"></span><span style="width:36%"></span></div>
+              <div class="timeline-track waveform" aria-hidden="true"></div>
+              <div class="beat-marks" aria-label="Detected music beats"><i style="left:8%"></i><i style="left:20%"></i><i style="left:32%"></i><i style="left:44%"></i><i style="left:56%"></i><i style="left:68%"></i><i style="left:80%"></i><i style="left:92%"></i></div>
+              <div class="playhead" style="left:28%"></div>
+            </div>
+          </div>
+
+          <aside class="tool-panel">
+            <div class="tool-tabs" role="tablist" aria-label="Editing tools">
+              <button class="is-active" type="button" role="tab" aria-selected="true" data-tool="captions"><svg aria-hidden="true"><use href="assets/icons.svg#captions"></use></svg><span>Captions</span></button>
+              <button type="button" role="tab" aria-selected="false" data-tool="hook"><svg aria-hidden="true"><use href="assets/icons.svg#hook"></use></svg><span>Hook</span></button>
+              <button type="button" role="tab" aria-selected="false" data-tool="audio"><svg aria-hidden="true"><use href="assets/icons.svg#audio"></use></svg><span>Audio</span></button>
+              <button type="button" role="tab" aria-selected="false" data-tool="style"><svg aria-hidden="true"><use href="assets/icons.svg#style"></use></svg><span>Style</span></button>
+              <button type="button" role="tab" aria-selected="false" data-tool="review"><svg aria-hidden="true"><use href="assets/icons.svg#learn"></use></svg><span>Review</span></button>
+              <button type="button" role="tab" aria-selected="false" data-tool="history"><svg aria-hidden="true"><use href="assets/icons.svg#learn"></use></svg><span>History</span></button>
+              <button type="button" role="tab" aria-selected="false" data-tool="plan"><svg aria-hidden="true"><use href="assets/icons.svg#spark"></use></svg><span>Plan</span></button>
+            </div>
+            <div class="tool-content" id="tool-content"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" data-view="learn" aria-labelledby="learn-title">
+        <div class="page-head compact"><div><p class="eyebrow">Personal AI</p><h1 id="learn-title">It learns your taste—<em>with permission.</em></h1></div></div>
+        <div class="learn-hero">
+          <div class="learn-orbit" aria-hidden="true"><span></span><i></i><b></b></div>
+          <div><span class="status-pill"><i></i>Personalization active</span><h2>Your choices shape your next results.</h2><p>Selecting clips, correcting captions, changing hooks, trimming boundaries, and keeping or removing effects teach your personal ranker. Shared model improvement remains optional and gated.</p></div>
+        </div>
+        <div class="learn-grid">
+          <section class="preference-panel"><div class="section-heading"><div><p class="eyebrow">Learned from you</p><h2>Current preferences</h2></div><button class="text-button" type="button" id="reset-preferences">Reset</button></div><div id="preference-list"></div></section>
+          <section class="privacy-panel"><p class="eyebrow">You control the data</p><h2>Improve the shared model</h2><p>Allow validated feedback and derived text—not private source video—to join future training datasets.</p><label class="switch-row"><span><strong>Contribute feedback</strong><small>You can withdraw this at any time.</small></span><input id="training-consent" type="checkbox"><i aria-hidden="true"></i></label><div class="privacy-note"><svg aria-hidden="true"><use href="assets/icons.svg#shield"></use></svg><span>Consent, provenance, redaction, evaluation, canary release, and rollback are required before shared model changes.</span></div><a class="button button-secondary button-wide" data-export="learning" href="#">Download my learning data</a></section>
+        </div>
+      </section>
+
+      <section class="view" data-view="settings" aria-labelledby="settings-title">
+        <div class="page-head compact"><div><p class="eyebrow">Account</p><h1 id="settings-title">Settings & <em>control.</em></h1></div></div>
+        <div class="settings-layout">
+          <section><h2>Experience</h2><label class="switch-row"><span><strong>Reduce motion</strong><small>Minimize non-essential movement.</small></span><input id="reduce-motion" type="checkbox"><i aria-hidden="true"></i></label><label class="switch-row"><span><strong>Captions on by default</strong><small>Start every generated clip with captions.</small></span><input id="captions-default" type="checkbox"><i aria-hidden="true"></i></label><label class="select-row"><span><strong>Language</strong><small>Interface and caption suggestions</small></span><select id="language"><option>English</option><option>বাংলা</option><option>Hindi</option><option>Spanish</option></select></label></section>
+          <section><h2>Privacy</h2><button class="settings-action" type="button" data-route="learn"><span><strong>Learning & training consent</strong><small>Review what the system learns</small></span><svg aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></button><button class="settings-action" type="button" data-route="monitoring"><span><strong>Monitoring & rollback</strong><small>Authorized release lineage, alerts, and recovery controls</small></span><svg aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></button><a class="settings-action" data-export="account" href="#"><span><strong>Export account data</strong><small>Projects, feedback, and preferences</small></span><svg aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></a><button class="settings-action" id="sign-out" type="button"><span><strong>Sign out</strong><small>End this session on this device</small></span><svg aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></button><button class="settings-action danger" id="delete-account" type="button"><span><strong>Delete account</strong><small>Create a verified erasure and retention-audit request</small></span><svg aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg></button></section>
+        </div>
+      </section>
+
+      <section class="view" data-view="monitoring" aria-labelledby="monitoring-title">
+        <div class="page-head compact"><div><p class="eyebrow">Authorized operations</p><h1 id="monitoring-title">Monitoring, versions & <em>rollback.</em></h1></div></div>
+        <div id="monitoring-dashboard" class="monitoring-dashboard" aria-live="polite"><section class="monitoring-card"><p>Loading exact release lineage…</p></section></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Mobile navigation">
+      <a class="is-active" href="#home" data-route="home" aria-current="page"><svg aria-hidden="true"><use href="assets/icons.svg#home"></use></svg><span>Home</span></a>
+      <a href="#projects" data-route="projects"><svg aria-hidden="true"><use href="assets/icons.svg#folder"></use></svg><span>Projects</span></a>
+      <a class="create-tab" href="#create" data-route="create"><i><svg aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></i><span>Create</span></a>
+      <a href="#learn" data-route="learn"><svg aria-hidden="true"><use href="assets/icons.svg#learn"></use></svg><span>Learning</span></a>
+      <a href="#settings" data-route="settings"><svg aria-hidden="true"><use href="assets/icons.svg#settings"></use></svg><span>Settings</span></a>
+    </nav>
+  </div>
+
+  <dialog id="delete-account-dialog" aria-labelledby="delete-account-title">
+    <form method="dialog" class="deletion-dialog-card" id="delete-account-form">
+      <p class="eyebrow">Privacy request</p>
+      <h2 id="delete-account-title">Request account deletion?</h2>
+      <p>This creates a verified erasure request. Data is removed only after the retention audit completes.</p>
+      <label for="deletion-confirmation">Type <strong>DELETE</strong> to continue</label>
+      <input id="deletion-confirmation" name="confirmation" autocomplete="off" required>
+      <div class="deletion-dialog-actions"><button class="button button-secondary" id="delete-account-cancel" value="cancel" type="button">Cancel</button><button class="button button-danger" value="confirm" type="submit">Create deletion request</button></div>
+    </form>
+  </dialog>
+  <dialog id="archive-video-dialog" aria-labelledby="archive-video-title">
+    <form method="dialog" class="deletion-dialog-card" id="archive-video-form"><p class="eyebrow">Project video</p><h2 id="archive-video-title">Remove this video?</h2><p>The source is removed from this project view. Other project videos and their identities are unchanged.</p><div class="deletion-dialog-actions"><button class="button button-secondary" id="archive-video-cancel" type="button">Keep video</button><button class="button button-danger" type="submit">Remove video</button></div></form>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

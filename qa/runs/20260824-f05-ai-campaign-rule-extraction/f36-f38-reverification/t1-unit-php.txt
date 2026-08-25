@@ -1,0 +1,13 @@
+PASS valid proposal becomes a versioned trusted plan
+PASS trusted server context is preserved exactly
+PASS preview lists deterministic affected properties
+PASS preview lists preserved property groups
+PASS compiler applies only allowlisted state changes
+PASS compiler preserves undeclared properties
+PASS rejects unknown_action
+PASS rejects model_supplied_trusted_identity
+PASS rejects executable_parameter
+PASS rejects invalid_timestamp
+PASS rejects stale_edit_version
+PASS rejects lock_conflict
+12/12 edit-plan unit checks passed

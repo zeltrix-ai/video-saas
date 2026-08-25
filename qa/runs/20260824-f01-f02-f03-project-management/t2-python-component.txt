@@ -1,0 +1,9 @@
+test_audit_matches_frozen_pack_claims_without_parity_errors (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_audit_matches_frozen_pack_claims_without_parity_errors) ... ok
+test_every_niche_has_reasoning_profile_without_raw_hook_copy (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_every_niche_has_reasoning_profile_without_raw_hook_copy) ... ok
+test_family_definitions_have_required_reasoning_fields (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_family_definitions_have_required_reasoning_fields) ... ok
+test_frozen_source_hashes_match_manifest (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_frozen_source_hashes_match_manifest) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.327s
+
+OK

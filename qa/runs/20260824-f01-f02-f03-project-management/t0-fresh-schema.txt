@@ -1,0 +1,6 @@
+tables=96
+foreign_keys=182
+project_defaults=1
+overrides=1
+snapshots=1
+batch_items=1

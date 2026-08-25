@@ -1,0 +1,23 @@
+test_candidate_ceiling_is_five_and_default_is_three (tests.unit.test_worker_pipeline.CandidateValidationTests.test_candidate_ceiling_is_five_and_default_is_three) ... FAIL
+test_requested_count_is_a_ceiling_and_does_not_pad_results (tests.unit.test_worker_pipeline.CandidateValidationTests.test_requested_count_is_a_ceiling_and_does_not_pad_results) ... FAIL
+
+======================================================================
+FAIL: test_candidate_ceiling_is_five_and_default_is_three (tests.unit.test_worker_pipeline.CandidateValidationTests.test_candidate_ceiling_is_five_and_default_is_three)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Clip SAAS\tests\unit\test_worker_pipeline.py", line 31, in test_candidate_ceiling_is_five_and_default_is_three
+    self.assertEqual(len(worker.validate_candidates(raw, segments, 8000, {})), 3)
+AssertionError: 4 != 3
+
+======================================================================
+FAIL: test_requested_count_is_a_ceiling_and_does_not_pad_results (tests.unit.test_worker_pipeline.CandidateValidationTests.test_requested_count_is_a_ceiling_and_does_not_pad_results)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Clip SAAS\tests\unit\test_worker_pipeline.py", line 40, in test_requested_count_is_a_ceiling_and_does_not_pad_results
+    self.assertEqual(len(worker.validate_candidates(raw, segments, 3000, {"candidate_count": 5})), 2)
+AssertionError: 1 != 2
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+FAILED (failures=2)

@@ -1,0 +1,39 @@
+{
+  "run_id": "20260824-f41-quality-release-gates",
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    {
+      "pass": true,
+      "name": "real.f40.evidence.approved"
+    },
+    {
+      "pass": true,
+      "name": "all.registry.gates.pass"
+    },
+    {
+      "pass": true,
+      "name": "quality.slice.latency.memory.cost.reported"
+    },
+    {
+      "pass": true,
+      "name": "catalog.audit.pass"
+    },
+    {
+      "pass": true,
+      "name": "subjective.without.review.blocked"
+    },
+    {
+      "pass": true,
+      "name": "exact.registry.hash.recorded"
+    },
+    {
+      "pass": true,
+      "name": "frozen.manifest.identity.recorded"
+    },
+    {
+      "pass": true,
+      "name": "rollback.target.recorded"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Arial,66,&H00FFFFFF,&H00FFFFFF,&H00101010,&H50000000,-1,0,0,0,100,100,0,0,1,6,2,8,75,75,105,1
+Style: Caption,Arial,55,&H00FFFFFF,&H00FFFFFF,&H00101010,&H70000000,-1,0,0,0,100,100,0,0,1,6,2,2,72,72,260,1
+Style: Accent,Arial,59,&H0000FFFF,&H0000FFFF,&H00101010,&H70000000,-1,0,0,0,100,100,0,0,1,6,2,2,72,72,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:41.64,Title,,0,0,0,,$80 PROFIT — HERE'S THE MATH
+Dialogue: 0,0:00:00.00,0:00:03.36,Caption,,0,0,0,,AFTER FACTORING IN\NTHE $50 MARKETING COST
+Dialogue: 0,0:00:03.36,0:00:07.64,Caption,,0,0,0,,AND THE $1 SHOPIFY FEE\NAFTER THE FREE TRIAL
+Dialogue: 0,0:00:07.68,0:00:11.96,Caption,,0,0,0,,OUR TOTAL COST\NCAME TO $90.50
+Dialogue: 0,0:00:11.96,0:00:16.56,Accent,,0,0,0,,THAT LEAVES US WITH\NA PROFIT OF $80.35
+Dialogue: 0,0:00:16.56,0:00:19.88,Caption,,0,0,0,,$80 MIGHT NOT SOUND\NLIFE-CHANGING...
+Dialogue: 0,0:00:19.88,0:00:22.02,Caption,,0,0,0,,BUT LET'S PUT THIS\NINTO PERSPECTIVE
+Dialogue: 0,0:00:22.02,0:00:24.28,Caption,,0,0,0,,THIS WAS DONE WITH\NMINIMAL EFFORT
+Dialogue: 0,0:00:24.28,0:00:27.20,Accent,,0,0,0,,USING AI TOOLS AND\NJUST $1 TO SET UP
+Dialogue: 0,0:00:27.20,0:00:30.36,Caption,,0,0,0,,PLUS $50\NFOR MARKETING
+Dialogue: 0,0:00:30.36,0:00:32.56,Accent,,0,0,0,,NOW IMAGINE\NSCALING THIS
+Dialogue: 0,0:00:32.56,0:00:34.52,Caption,,0,0,0,,WHAT IF WE PROMOTED\N20 PRODUCTS?
+Dialogue: 0,0:00:34.52,0:00:37.16,Caption,,0,0,0,,AND THEY KEPT MAKING\NREGULAR SALES?
+Dialogue: 0,0:00:37.20,0:00:39.72,Accent,,0,0,0,,THIS COULD BECOME\NTHOUSANDS OF DOLLARS
+Dialogue: 0,0:00:39.72,0:00:41.64,Accent,,0,0,0,,IN PROFIT\NEVERY MONTH

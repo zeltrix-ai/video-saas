@@ -1,0 +1,22 @@
+PASS F12 new-video default remains three
+FAIL schema defines project_defaults
+PASS F12 database maximum remains enforced
+2/21 project-management checks passed
+FAIL schema defines project_video_setting_overrides
+FAIL schema defines generation_setting_snapshots
+FAIL schema defines upload_requests
+FAIL schema defines batch_generation_requests
+FAIL schema defines batch_generation_items
+FAIL empty-project creation has a database idempotency key
+FAIL empty-project API replays completed requests
+FAIL upload API replays a completed request without a duplicate asset
+FAIL settings API exposes effective values and reset-to-inherit
+FAIL single generation uses the shared resolved-settings service
+FAIL batch API creates separately traceable per-video children
+FAIL batch creation locks and validates active videos
+FAIL UI exposes empty-project creation
+FAIL UI exposes project defaults
+FAIL UI exposes explicit selected-video batch generation
+FAIL UI displays inherited/overridden setting sources
+FAIL UI can override and reset selected-video settings
+FAIL UI submits explicit selected video IDs for a batch

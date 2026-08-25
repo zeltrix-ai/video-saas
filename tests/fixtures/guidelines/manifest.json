@@ -1,0 +1,69 @@
+{
+  "schema_version": "guideline-fixtures.v1",
+  "limits": {
+    "file_max_bytes": 10485760,
+    "paste_max_bytes": 524288
+  },
+  "files": [
+    {
+      "name": "corrupt.docx",
+      "bytes": 30,
+      "sha256": "b4213117ce112637f08ca51603315df902e1bebed178b0dfd4b09d4625faf9e6"
+    },
+    {
+      "name": "corrupt.pdf",
+      "bytes": 39,
+      "sha256": "223a61b59fe602041d14d9fd4297a503c341c2189547b348c5fdc90da503d0f9"
+    },
+    {
+      "name": "empty.md",
+      "bytes": 4,
+      "sha256": "708708aa72d48546834083dabeebec20af2cf4be1fd2c237dd74bc3c7f61ed75"
+    },
+    {
+      "name": "empty.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "encrypted.pdf",
+      "bytes": 1125,
+      "sha256": "70a128117f15c2b9de504180447160cf8d969aca10b33f5a20476b7e3b0f1b00"
+    },
+    {
+      "name": "oversized.txt",
+      "bytes": 10485761,
+      "sha256": "4b5d4e4afa64835d7a9cc3a10ffeaa4160e49503e451f26173b659116c31a0ea"
+    },
+    {
+      "name": "prompt-injection.txt",
+      "bytes": 109,
+      "sha256": "113c7d8a0307af0818b3bac2e275102471270908039ec78725dd2d028b38fab0"
+    },
+    {
+      "name": "unsupported.exe",
+      "bytes": 48,
+      "sha256": "a06912ad63bb530c1c162f3ce86c11d8aa53e8b9a3fd3165226e9cfe70f704bf"
+    },
+    {
+      "name": "valid-guideline.docx",
+      "bytes": 970,
+      "sha256": "1b9834f4b2afae28cdc00a569c5f84548440d2bb5f4d9cf9ac785b66569b4977"
+    },
+    {
+      "name": "valid-guideline.md",
+      "bytes": 86,
+      "sha256": "0e3dfc5beecdb83ba5dd677a268612248cb55350dd88d146fc4c7a6998632414"
+    },
+    {
+      "name": "valid-guideline.pdf",
+      "bytes": 654,
+      "sha256": "f58b690c8250d8ed2c923fe9828abb5ab6eac09fa74c86a24d9b9fb514305c83"
+    },
+    {
+      "name": "valid-guideline.txt",
+      "bytes": 53,
+      "sha256": "6b058926c21e01354f39d05290dd8ee74c113af945c1f2af496f0ce872a94678"
+    }
+  ]
+}

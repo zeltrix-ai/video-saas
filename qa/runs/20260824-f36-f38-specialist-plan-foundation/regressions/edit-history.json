@@ -1,0 +1,123 @@
+{
+  "run_id": "20260824-f45-edit-history-undo",
+  "generated_at": "2026-08-24T11:59:45.2267561Z",
+  "project_id": 155,
+  "video_ids": [
+    187,
+    188
+  ],
+  "candidate_ids": [
+    104,
+    105
+  ],
+  "version_ids": [
+    157,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166
+  ],
+  "passed": 19,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "auth.owner",
+      "pass": true,
+      "detail": "{\"status\":\"registered\",\"user_id\":198,\"workspace_id\":183,\"csrf_token\":\"548a3d3e98232609c4f78e34a4cdc00921b55ff7a7b72a100ed5e7d4953e72e6\",\"expires_in\":2592000}"
+    },
+    {
+      "name": "auth.outsider",
+      "pass": true,
+      "detail": "{\"status\":\"registered\",\"user_id\":199,\"workspace_id\":184,\"csrf_token\":\"7f009d337f1216cdf7f0310977096be6e81d7eaff7bbe3562fd7babe5ff9f9a2\",\"expires_in\":2592000}"
+    },
+    {
+      "name": "two.video.context.created",
+      "pass": true,
+      "detail": "first=201;second=201"
+    },
+    {
+      "name": "regeneration.produced.two.exact.clips",
+      "pass": true,
+      "detail": "a=104;b=105"
+    },
+    {
+      "name": "regeneration.root.complete.lineage",
+      "pass": true,
+      "detail": "regeneration|request|worker:generation|183|155|187|104|context-envelope.v1|64|1"
+    },
+    {
+      "name": "autosave.draft.not.committed",
+      "pass": true,
+      "detail": "status=200;before=1;after=1"
+    },
+    {
+      "name": "manual.commit.parent.actor.and.idempotency",
+      "pass": true,
+      "detail": "{\"edit_version_id\":159,\"version_no\":2,\"parent_edit_version_id\":157,\"source_kind\":\"manual\",\"idempotent_replay\":true,\"edit_id\":102,\"processing_job_id\":422,\"render_job_id\":150,\"status\":\"queued\"}"
+    },
+    {
+      "name": "concurrent.same.parent.single.winner",
+      "pass": true,
+      "detail": "[{\"status\":202,\"raw\":\"{\\\"edit_id\\\":102,\\\"edit_version_id\\\":161,\\\"version_no\\\":4,\\\"parent_edit_version_id\\\":160,\\\"restored_from_edit_version_id\\\":null,\\\"source_kind\\\":\\\"manual\\\",\\\"idempotent_replay\\\":false,\\\"state\\\":{\\\"schema_version\\\":\\\"edit-state.v1\\\",\\\"source_start_ms\\\":0,\\\"source_end_ms\\\":1000,\\\"hook_text\\\":\\\"Concurrent edit A\\\",\\\"captions_enabled\\\":false,\\\"caption_style_id\\\":1,\\\"caption_placement\\\":\\\"auto\\\",\\\"source_text_policy\\\":\\\"auto\\\",\\\"caption_cues\\\":[],\\\"reframe_mode\\\":\\\"auto\\\",\\\"music_asset_id\\\":null,\\\"music_mix_percent\\\":20,\\\"speech_ducking_enabled\\\":true,\\\"beat_sync_strength\\\":\\\"balanced\\\"},\\\"context\\\":{\\\"schema_version\\\":\\\"context-envelope.v1\\\",\\\"request_id\\\":\\\"history-race-a-1787572762371\\\",\\\"user_id\\\":198,\\\"workspace_id\\\":183,\\\"project_id\\\":155,\\\"video_id\\\":187,\\\"media_asset_id\\\":476,\\\"clip_candidate_id\\\":104,\\\"guideline_version_id\\\":null,\\\"chat_scope_key\\\":null,\\\"generation_run_id\\\":104,\\\"processing_job_id\\\":420,\\\"release_snapshot_id\\\":55,\\\"project_defaults_revision\\\":1,\\\"policy_version_id\\\":1},\\\"affected_properties\\\":[\\\"hook_text\\\"],\\\"preserved_properties\\\":[\\\"beat_sync_strength\\\",\\\"caption_cues\\\",\\\"caption_placement\\\",\\\"caption_style_id\\\",\\\"captions_enabled\\\",\\\"music_asset_id\\\",\\\"music_mix_percent\\\",\\\"reframe_mode\\\",\\\"source_end_ms\\\",\\\"source_start_ms\\\",\\\"source_text_policy\\\",\\\"speech_ducking_enabled\\\"],\\\"locks\\\":[],\\\"version_checksum\\\":\\\"ef3aac212b9bcc78b6a27806efb091902c06abfd7505bdd0118d51d311576bf6\\\",\\\"project_id\\\":155,\\\"video_id\\\":187,\\\"processing_job_id\\\":424,\\\"render_job_id\\\":152,\\\"request_id\\\":\\\"history-race-a-1787572762371\\\",\\\"status\\\":\\\"queued\\\"}\",\"PSComputerName\":\"localhost\",\"RunspaceId\":\"534c0261-4e51-4192-897b-abc6247a701e\",\"PSShowComputerName\":false},{\"status\":409,\"raw\":\"{\\\"error\\\":\\\"stale_edit_version\\\",\\\"message\\\":\\\"A newer edit version exists. Refresh, merge, or retry.\\\",\\\"current_edit_version_id\\\":161}\",\"PSComputerName\":\"localhost\",\"RunspaceId\":\"987ef04a-76cf-4571-844d-0e8830106a5e\",\"PSShowComputerName\":false}]"
+    },
+    {
+      "name": "stale.parent.zero.side.effects",
+      "pass": true,
+      "detail": "{\"error\":\"stale_edit_version\",\"message\":\"A newer edit version exists. Refresh, merge, or retry.\",\"current_edit_version_id\":161}"
+    },
+    {
+      "name": "undo.append.only.restores.expected.state",
+      "pass": true,
+      "detail": "{\"edit_id\":102,\"edit_version_id\":162,\"version_no\":5,\"parent_edit_version_id\":161,\"restored_from_edit_version_id\":157,\"source_kind\":\"undo\",\"idempotent_replay\":false,\"state\":{\"schema_version\":\"edit-state.v1\",\"source_start_ms\":0,\"source_end_ms\":4000,\"hook_text\":\"A quick look at this video.\",\"captions_enabled\":false,\"caption_style_id\":1,\"caption_placement\":\"auto\",\"source_text_policy\":\"auto\",\"caption_cues\":[],\"reframe_mode\":\"auto\",\"music_asset_id\":null,\"music_mix_percent\":20,\"speech_ducking_enabled\":true,\"beat_sync_strength\":\"balanced\"},\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":\"history-undo-1787572762371\",\"user_id\":198,\"workspace_id\":183,\"project_id\":155,\"video_id\":187,\"media_asset_id\":476,\"clip_candidate_id\":104,\"guideline_version_id\":null,\"chat_scope_key\":null,\"generation_run_id\":104,\"processing_job_id\":420,\"release_snapshot_id\":55,\"project_defaults_revision\":1,\"policy_version_id\":1},\"affected_properties\":[\"hook_text\",\"source_end_ms\"],\"preserved_properties\":[\"beat_sync_strength\",\"caption_cues\",\"caption_placement\",\"caption_style_id\",\"captions_enabled\",\"music_asset_id\",\"music_mix_percent\",\"reframe_mode\",\"source_start_ms\",\"source_text_policy\",\"speech_ducking_enabled\"],\"locks\":[],\"version_checksum\":\"f2b7b797e898d6ef948a7eb36b384b7f799e3d59220873b2f2a8e928e1aac3c4\",\"project_id\":155,\"video_id\":187,\"processing_job_id\":425,\"render_job_id\":153,\"request_id\":\"history-undo-1787572762371\",\"status\":\"queued\"}"
+    },
+    {
+      "name": "undo.is.undoable",
+      "pass": true,
+      "detail": "{\"edit_id\":102,\"edit_version_id\":163,\"version_no\":6,\"parent_edit_version_id\":162,\"restored_from_edit_version_id\":161,\"source_kind\":\"undo\",\"idempotent_replay\":false,\"state\":{\"schema_version\":\"edit-state.v1\",\"source_start_ms\":0,\"source_end_ms\":1000,\"hook_text\":\"Concurrent edit A\",\"captions_enabled\":false,\"caption_style_id\":1,\"caption_placement\":\"auto\",\"source_text_policy\":\"auto\",\"caption_cues\":[],\"reframe_mode\":\"auto\",\"music_asset_id\":null,\"music_mix_percent\":20,\"speech_ducking_enabled\":true,\"beat_sync_strength\":\"balanced\"},\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":\"history-undo-undo-1787572762371\",\"user_id\":198,\"workspace_id\":183,\"project_id\":155,\"video_id\":187,\"media_asset_id\":476,\"clip_candidate_id\":104,\"guideline_version_id\":null,\"chat_scope_key\":null,\"generation_run_id\":104,\"processing_job_id\":420,\"release_snapshot_id\":55,\"project_defaults_revision\":1,\"policy_version_id\":1},\"affected_properties\":[\"hook_text\",\"source_end_ms\"],\"preserved_properties\":[\"beat_sync_strength\",\"caption_cues\",\"caption_placement\",\"caption_style_id\",\"captions_enabled\",\"music_asset_id\",\"music_mix_percent\",\"reframe_mode\",\"source_start_ms\",\"source_text_policy\",\"speech_ducking_enabled\"],\"locks\":[],\"version_checksum\":\"2a7f45d8d3850a1905c5cc3087b853b82ec0e5a0df552161af033dfc91041b84\",\"project_id\":155,\"video_id\":187,\"processing_job_id\":426,\"render_job_id\":154,\"request_id\":\"history-undo-undo-1787572762371\",\"status\":\"queued\"}"
+    },
+    {
+      "name": "repair.version.distinct.and.audited",
+      "pass": true,
+      "detail": "{\"edit_id\":102,\"edit_version_id\":164,\"version_no\":7,\"parent_edit_version_id\":163,\"restored_from_edit_version_id\":null,\"source_kind\":\"repair\",\"idempotent_replay\":false,\"state\":{\"schema_version\":\"edit-state.v1\",\"source_start_ms\":0,\"source_end_ms\":1000,\"hook_text\":\"Concurrent edit A [bounded repair]\",\"captions_enabled\":false,\"caption_style_id\":1,\"caption_placement\":\"auto\",\"source_text_policy\":\"auto\",\"caption_cues\":[],\"reframe_mode\":\"auto\",\"music_asset_id\":null,\"music_mix_percent\":20,\"speech_ducking_enabled\":true,\"beat_sync_strength\":\"balanced\"},\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":\"history-repair-1787572762371\",\"user_id\":198,\"workspace_id\":183,\"project_id\":155,\"video_id\":187,\"media_asset_id\":476,\"clip_candidate_id\":104,\"guideline_version_id\":null,\"chat_scope_key\":null,\"generation_run_id\":104,\"processing_job_id\":420,\"release_snapshot_id\":null,\"project_defaults_revision\":1,\"policy_version_id\":1},\"affected_properties\":[\"hook_text\"],\"preserved_properties\":[\"beat_sync_strength\",\"caption_cues\",\"caption_placement\",\"caption_style_id\",\"captions_enabled\",\"music_asset_id\",\"music_mix_percent\",\"reframe_mode\",\"source_end_ms\",\"source_start_ms\",\"source_text_policy\",\"speech_ducking_enabled\"],\"locks\":[],\"version_checksum\":\"20a471eea85f282cf7b4eaa2673610df8946380595a3293606a315ee7a012241\"}\r\n"
+    },
+    {
+      "name": "chat.version.trusted.distinct.and.locked",
+      "pass": true,
+      "detail": "{\"edit_id\":102,\"edit_version_id\":165,\"version_no\":8,\"parent_edit_version_id\":164,\"restored_from_edit_version_id\":null,\"source_kind\":\"chat\",\"idempotent_replay\":false,\"state\":{\"schema_version\":\"edit-state.v1\",\"source_start_ms\":0,\"source_end_ms\":1000,\"hook_text\":\"Concurrent edit A [bounded repair] [chat edit]\",\"captions_enabled\":false,\"caption_style_id\":1,\"caption_placement\":\"auto\",\"source_text_policy\":\"auto\",\"caption_cues\":[],\"reframe_mode\":\"auto\",\"music_asset_id\":null,\"music_mix_percent\":20,\"speech_ducking_enabled\":true,\"beat_sync_strength\":\"balanced\"},\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":\"history-chat-1787572762371\",\"user_id\":198,\"workspace_id\":183,\"project_id\":155,\"video_id\":187,\"media_asset_id\":476,\"clip_candidate_id\":104,\"guideline_version_id\":null,\"chat_scope_key\":null,\"generation_run_id\":104,\"processing_job_id\":420,\"release_snapshot_id\":null,\"project_defaults_revision\":1,\"policy_version_id\":1},\"affected_properties\":[\"hook_text\"],\"preserved_properties\":[\"beat_sync_strength\",\"caption_cues\",\"caption_placement\",\"caption_style_id\",\"captions_enabled\",\"music_asset_id\",\"music_mix_percent\",\"reframe_mode\",\"source_end_ms\",\"source_start_ms\",\"source_text_policy\",\"speech_ducking_enabled\"],\"locks\":[\"captions\",\"music\"],\"version_checksum\":\"ffbf8551b2dd7b6675889b886fe1222dfd52f416b83ea9242de2c06d0f764b49\"}\r\n"
+    },
+    {
+      "name": "restore.is.append.only.checkpoint",
+      "pass": true,
+      "detail": "{\"edit_id\":102,\"edit_version_id\":166,\"version_no\":9,\"parent_edit_version_id\":165,\"restored_from_edit_version_id\":157,\"source_kind\":\"restore\",\"idempotent_replay\":false,\"state\":{\"schema_version\":\"edit-state.v1\",\"source_start_ms\":0,\"source_end_ms\":4000,\"hook_text\":\"A quick look at this video.\",\"captions_enabled\":false,\"caption_style_id\":1,\"caption_placement\":\"auto\",\"source_text_policy\":\"auto\",\"caption_cues\":[],\"reframe_mode\":\"auto\",\"music_asset_id\":null,\"music_mix_percent\":20,\"speech_ducking_enabled\":true,\"beat_sync_strength\":\"balanced\"},\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":\"history-restore-1787572762371\",\"user_id\":198,\"workspace_id\":183,\"project_id\":155,\"video_id\":187,\"media_asset_id\":476,\"clip_candidate_id\":104,\"guideline_version_id\":null,\"chat_scope_key\":null,\"generation_run_id\":104,\"processing_job_id\":420,\"release_snapshot_id\":55,\"project_defaults_revision\":1,\"policy_version_id\":1},\"affected_properties\":[\"hook_text\",\"source_end_ms\"],\"preserved_properties\":[\"beat_sync_strength\",\"caption_cues\",\"caption_placement\",\"caption_style_id\",\"captions_enabled\",\"music_asset_id\",\"music_mix_percent\",\"reframe_mode\",\"source_start_ms\",\"source_text_policy\",\"speech_ducking_enabled\"],\"locks\":[],\"version_checksum\":\"d1918136d1bcdac761ccd95a3ad369b966ac92adb1ec4b04e8520e773d7dfb53\",\"project_id\":155,\"video_id\":187,\"processing_job_id\":427,\"render_job_id\":155,\"request_id\":\"history-restore-1787572762371\",\"status\":\"queued\"}"
+    },
+    {
+      "name": "public.model.source.cannot.forge.repair",
+      "pass": true,
+      "detail": "{\"error\":\"untrusted_context_field\",\"field\":\"source_kind\"}"
+    },
+    {
+      "name": "outside.workspace.version.hidden",
+      "pass": true,
+      "detail": "{\"error\":\"not_found\"}"
+    },
+    {
+      "name": "cross.video.version.rejected",
+      "pass": true,
+      "detail": "{\"error\":\"context_mismatch\",\"message\":\"That edit version is outside the selected clip context.\"}"
+    },
+    {
+      "name": "graph.context.and.draft.invariants",
+      "pass": true,
+      "detail": "orphans=0;leaks=0;roots=1;drafts=0"
+    },
+    {
+      "name": "database.blocks.history.rewrite",
+      "pass": true,
+      "detail": "ERROR 1644 (45000) at line 1: Committed edit versions are immutable\r\n"
+    }
+  ]
+}

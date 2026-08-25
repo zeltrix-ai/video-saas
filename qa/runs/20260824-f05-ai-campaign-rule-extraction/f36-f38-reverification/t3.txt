@@ -1,0 +1,19 @@
+PASS source.uploaded.with.exact.context
+PASS specialist.pipeline.submitted
+PASS mini.pipeline.completed.truthfully.partial
+PASS all.typed.specialist.stages.persisted
+PASS optional.failure.visible.and.no.fake.evidence
+PASS test.model.adapter.explicitly.labeled
+PASS pipeline.created.F36.plan.execution.F45.version
+PASS compatible.repeat.reuses.scoped.cache
+PASS cache.has.no.cross.context.leaks
+PASS preview.is.inspectable.before.confirmation
+PASS confirmation.required.zero.side.effects
+PASS confirmed.plan.executes.safe.immutable.edit
+PASS execution.idempotency.prevents.double.apply
+PASS unknown.and.model.identity.fail.closed
+PASS stale.plan.cannot.overwrite.newer.version
+PASS authorization.hides.plan.and.pipeline.context
+PASS database.blocks.plan.action.rewrite
+PASS F37.F45.F48.lineage.remains.exact
+RESULT passed=20 failed=0 evidence=E:\Clip SAAS\qa\runs\20260824-f36-f38-specialist-plan-foundation\T3\results.json

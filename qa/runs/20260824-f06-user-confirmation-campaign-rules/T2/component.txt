@@ -1,0 +1,7 @@
+PASS all F06 tables exist
+PASS generation and job snapshots store exact confirmed version
+PASS confirmed history rejects update and delete
+PASS context lineage foreign keys exist
+PASS active pointers have no context leaks
+PASS confirmed item lineage has no proposal leaks
+RESULT passed=6 failed=0

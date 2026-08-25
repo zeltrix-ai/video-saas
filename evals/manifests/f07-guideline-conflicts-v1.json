@@ -1,0 +1,33 @@
+{
+  "schema_version": "f07-evaluation-manifest.v1",
+  "feature_id": "F07",
+  "policy_version": "campaign-rule-scope-precedence.d022.v1",
+  "frozen_at": "2026-08-24T16:45:00Z",
+  "customer_data": false,
+  "cases": [
+    {"id":"exact-duplicate","slice":"duplicate","expected":"advisory_duplicate"},
+    {"id":"mandatory-prohibited","slice":"category","expected":"blocking"},
+    {"id":"mutually-exclusive","slice":"boolean","expected":"blocking"},
+    {"id":"duration-disjoint","slice":"duration","expected":"blocking"},
+    {"id":"duration-overlap","slice":"duration","expected":"compatible"},
+    {"id":"numeric-disjoint","slice":"numeric","expected":"blocking"},
+    {"id":"numeric-overlap","slice":"numeric","expected":"compatible"},
+    {"id":"different-subject","slice":"scope","expected":"compatible"},
+    {"id":"different-target","slice":"scope","expected":"compatible"},
+    {"id":"platform-over-project","slice":"precedence","expected":"platform_override"},
+    {"id":"video-over-platform","slice":"precedence","expected":"video_override"},
+    {"id":"clip-over-video","slice":"precedence","expected":"clip_override"},
+    {"id":"equal-scope-conflict","slice":"precedence","expected":"blocking"},
+    {"id":"multiple-conflicts","slice":"aggregation","expected":"blocking"},
+    {"id":"authorized-edit-resolution","slice":"resolution","expected":"child_version"},
+    {"id":"authorized-reject-resolution","slice":"resolution","expected":"child_version"},
+    {"id":"unauthorized-resolution","slice":"authorization","expected":"forbidden"},
+    {"id":"stale-resolution","slice":"concurrency","expected":"stale"},
+    {"id":"concurrent-resolution","slice":"concurrency","expected":"one_winner"},
+    {"id":"duplicate-resolution","slice":"idempotency","expected":"one_child"},
+    {"id":"historical-generation","slice":"lineage","expected":"unchanged"},
+    {"id":"explicit-revalidation","slice":"compliance","expected":"new_result"},
+    {"id":"duplicate-revalidation","slice":"idempotency","expected":"one_result"},
+    {"id":"cross-context","slice":"authorization","expected":"rejected"}
+  ]
+}

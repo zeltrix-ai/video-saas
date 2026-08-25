@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "feature-evidence-index.v1.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "index_id", "version", "status", "frozen_at", "features"],
+  "properties": {
+    "schema_version": {"const": "f41-feature-evidence-index.v1"},
+    "index_id": {"type": "string"},
+    "version": {"type": "string"},
+    "status": {"const": "frozen"},
+    "frozen_at": {"type": "string", "format": "date-time"},
+    "features": {"type": "array", "items": {"type": "object"}}
+  }
+}

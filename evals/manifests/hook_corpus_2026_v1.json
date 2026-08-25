@@ -1,0 +1,35 @@
+{
+  "manifest_version": "1.0.0",
+  "frozen_at_utc": "2026-08-22T18:06:48Z",
+  "authorization_class": "user_supplied_reference_corpus",
+  "intended_use": "offline pattern analysis and retrieval reference; not verified performance labels and not training data",
+  "sources": [
+    {
+      "id": "hooks-2400-csv",
+      "path": "data/hook-sources/clipping-hooks-2026/2400_short_form_hooks_2026.csv",
+      "sha256": "052E81654ED69249FCD4CB6FBFB0D25AAB634C949B7A99E9FDCADED41D92CCCD"
+    },
+    {
+      "id": "hooks-2400-txt",
+      "path": "data/hook-sources/clipping-hooks-2026/2400_short_form_hooks_2026.txt",
+      "sha256": "0243843BF80E8D08CDF11DA1C088F2F0FCB7E81995AC6B0EE1E77F49366D14E6"
+    },
+    {
+      "id": "hooks-200k-csv",
+      "path": "data/hook-sources/clipping-hooks-2026/pack-200k/clipping_hooks_200k_2026.csv",
+      "sha256": "B024A245CDEE19B249F5164F2FF0BB2DD601A6F3976DA68A12206BE5A09726BE"
+    },
+    {
+      "id": "hooks-200k-jsonl",
+      "path": "data/hook-sources/clipping-hooks-2026/pack-200k/clipping_hooks_200k_2026.jsonl",
+      "sha256": "69BCA6A22F17C139C14F91CA28B42939BA70D68663EEDCD60550BB479FD70363"
+    },
+    {
+      "id": "hooks-200k-guide",
+      "path": "data/hook-sources/clipping-hooks-2026/pack-200k/CLIPPING_HOOK_REVIEW_GUIDE_2026.md",
+      "sha256": "3D466A775E0C9C05F23C16091FC17F87ECBF5DED1EA5F980184844D04992531D"
+    }
+  ],
+  "holdout_policy": "No performance claims are available. Any future labeled platform outcomes must be stored separately and split by source video and creator.",
+  "provenance_warning": "The supplied guide describes the 200k rows as generated research-derived candidates, not individually verified viral hooks."
+}

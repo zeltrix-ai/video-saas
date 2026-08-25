@@ -1,0 +1,46 @@
+{
+  "manifest_version": "1.0.0",
+  "frozen_at_utc": "2026-08-22T18:25:20Z",
+  "case_id": "video1-shopify-result-first-hook",
+  "source": {
+    "path": "data/inputs/video1.mp4",
+    "sha256": "A39C4838F40F2A4103E5D0F14666670E6B93F85B2AAB2079768427BACAB6F9F8"
+  },
+  "transcript": {
+    "path": "data/colab-results/video1/video1-transcript.json",
+    "sha256": "839E135E93326718A2833303B11A8E445CAA5D5429FA8062A2123F7F8D85B952"
+  },
+  "champion": {
+    "path": "data/exports/video1-proof-clip-03-payoff.mp4",
+    "sha256": "A1319EE5653B3C3388D2F3067B4C3CBD0D471D2DF5CD0C2F0CBF7E89328C16F0"
+  },
+  "challenger_segments": [
+    {
+      "purpose": "result_first",
+      "source_start": 1122.37,
+      "source_end": 1126.97,
+      "evidence": "spoken profit of $80.35"
+    },
+    {
+      "purpose": "cost_context",
+      "source_start": 1110.41,
+      "source_end": 1122.37,
+      "evidence": "$50 marketing/influencer cost, $1 Shopify fee, and approximately $90.50 total cost"
+    },
+    {
+      "purpose": "meaning_and_scale",
+      "source_start": 1132.43,
+      "source_end": 1142.97,
+      "evidence": "minimal effort, $1 setup, $50 marketing, and scaling implication"
+    }
+  ],
+  "expected_duration_seconds": 27.10,
+  "hook_reasoning": {
+    "audience": "aspiring Shopify entrepreneurs and dropshippers",
+    "viewer_desire": "credible proof that a low-cost setup can produce profit",
+    "family": "Result First",
+    "supporting_families": ["Specificity", "Context / Clipping"],
+    "hook_text": "$1 Shopify Setup → $80 Profit?",
+    "truthfulness_constraint": "$1 describes setup, not total experiment spend; the clip must preserve the $50 marketing and total-cost context."
+  }
+}

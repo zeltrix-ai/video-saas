@@ -1,0 +1,21 @@
+0/20 guideline-center checks passed
+FAIL schema defines campaign_guidelines
+FAIL schema defines guideline_versions
+FAIL schema defines guideline_ingest_requests
+FAIL schema enforces one current pointer and project-version identity
+FAIL jobs persist exact guideline version and lease state
+FAIL seed registers guideline assets and document job type
+FAIL API declares explicit file and paste limits
+FAIL API allowlists supported types and inspects content
+FAIL API persists and replays guideline intake requests
+FAIL API separates manage roles from authorized viewing
+FAIL API prevents failed or incomplete source selection
+FAIL job status API exposes exact guideline context
+FAIL worker claims leased guideline jobs explicitly
+FAIL deterministic PDF/DOCX/TXT/Markdown parser exists
+FAIL PDF dependency is pinned
+FAIL project UI contains the Guideline Center and upload form
+FAIL project UI supports pasted guideline text
+FAIL UI loads versions and selects an exact source version
+FAIL UI distinguishes document selection from future F05/F06 confirmation
+FAIL extracted untrusted text is escaped for display

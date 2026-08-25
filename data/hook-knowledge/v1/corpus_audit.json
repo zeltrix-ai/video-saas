@@ -1,0 +1,302 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.15"
+  },
+  "generated_by": "scripts/build_hook_knowledge_base.py",
+  "interpretation": {
+    "allowed_use": [
+      "niche vocabulary",
+      "moment-signal retrieval",
+      "hook-family reasoning",
+      "offline candidate generation experiments"
+    ],
+    "forbidden_inference": [
+      "Tier A guarantees performance",
+      "platform_fit is experimentally proven",
+      "a raw hook can be copied without checking clip evidence"
+    ],
+    "performance_label_status": "unverified"
+  },
+  "large_corpus": {
+    "category_count": 25,
+    "csv_jsonl_parity_mismatch_count": 0,
+    "csv_jsonl_parity_mismatch_samples": [],
+    "distributions": {
+      "categories": {
+        "Automotive & Mobility": 6018,
+        "Business, Marketing & Sales": 10905,
+        "Comedy, Memes & Internet Culture": 5524,
+        "Commerce, Brands & Advertising": 8299,
+        "Education, Courses & Knowledge Creators": 8570,
+        "Entertainment, Film & Television": 11807,
+        "Events, Conferences & Community": 9696,
+        "Fashion, Beauty & Personal Style": 6024,
+        "Finance, Entrepreneurship & Professional Knowledge": 7771,
+        "Food, Travel & Hospitality": 6404,
+        "Gaming & Game Streaming": 11676,
+        "Health, Wellness & Medical Communication": 6182,
+        "Influencers & Personality Creators": 8970,
+        "Kids, Family & Youth Content": 4460,
+        "Livestreaming Beyond Gaming": 6459,
+        "Media Libraries, Archives & Clipping Operations": 8732,
+        "Music & Performance": 7681,
+        "News, Politics & Public Affairs": 9014,
+        "Nonprofits, Government & Civic Organizations": 5339,
+        "Podcasts & Conversation Content": 11792,
+        "Real Estate, Architecture & Home": 5665,
+        "Religion, Spirituality & Inspiration": 4543,
+        "Sports, Fitness & Competition": 11112,
+        "Technology, Products & Reviews": 6708,
+        "YouTube Long-Form Channels": 10649
+      },
+      "families": {
+        "Authority / Lesson": 6927,
+        "Challenge / Test": 7105,
+        "Comparison": 8921,
+        "Context / Clipping": 6168,
+        "Contrarian / Hot Take": 7946,
+        "Curiosity Gap": 11169,
+        "Debate / Comment": 8943,
+        "Direct Promise": 5219,
+        "Educational Value": 8063,
+        "Emotion / Stakes": 8073,
+        "Identity / Fan Callout": 5897,
+        "POV / Relatable": 7928,
+        "Prediction / Stakes": 7385,
+        "Question": 7949,
+        "Quote / Statement": 7941,
+        "Reaction": 11007,
+        "Result First": 8943,
+        "Social Proof / Replay": 6155,
+        "Specificity": 10586,
+        "Story Cold Open": 8958,
+        "Tease / Reveal": 7126,
+        "Transformation / Before-After": 6175,
+        "Urgency / Time": 9334,
+        "Visual Pattern Interrupt": 7119,
+        "Warning / Mistake": 8963
+      },
+      "platforms": {
+        "Instagram Reels": 63009,
+        "TikTok": 66752,
+        "YouTube Shorts": 70239
+      }
+    },
+    "exact_duplicate_row_count": 89345,
+    "family_count": 25,
+    "missing_values": {},
+    "niche_assignment_diagnostics": {
+      "all_family_niche_rate": 1.0,
+      "interpretation": "Platform and family columns describe generated corpus allocation, not validated niche/platform performance.",
+      "maximum_rows_per_niche": 974,
+      "mean_dominant_family_share": 0.058028,
+      "minimum_rows_per_niche": 684,
+      "niches_containing_all_hook_families": 237,
+      "niches_with_exactly_one_platform": 237,
+      "single_platform_niche_rate": 1.0
+    },
+    "niche_count": 237,
+    "platform_count": 3,
+    "plural_after_singular_was_grammar_risk_count": 1859,
+    "record_count": 200000,
+    "required_fields": [
+      "hook_id",
+      "hook",
+      "hook_family",
+      "platform_fit",
+      "category_id",
+      "category",
+      "niche",
+      "source_content",
+      "clipping_style",
+      "ai_signals",
+      "moment_signal",
+      "research_status"
+    ],
+    "surface_template_reuse_ratio": 0.889985,
+    "top_30_template_row_share": 0.158365,
+    "top_surface_templates": [
+      {
+        "count": 1139,
+        "share": 0.005695,
+        "template": "{number} things to notice about {moment}."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "the part nobody expected was {moment}."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "everything changes when {moment}."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "this is the exact second {moment} changed everything."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "you might disagree, but {moment} is the real highlight."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "did you catch what happened during {moment}?"
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "it started normally. then {moment} happened."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "nobody knew {moment} was about to happen."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "everyone's face changes the second {moment} happens."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "listen to the room when {moment} happens."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "be honest: was {moment} the right move?"
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "who had the better read on {moment}?"
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "wait until you see what {moment} leads to."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "here is the simplest way to understand {moment}."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "look at the screen when {moment} happens."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "watch the left side during {moment}."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "the emotion peaks the second {moment} happens."
+      },
+      {
+        "count": 1054,
+        "share": 0.00527,
+        "template": "the replay makes {moment} even better."
+      },
+      {
+        "count": 1053,
+        "share": 0.005265,
+        "template": "this looks normal until {moment}."
+      },
+      {
+        "count": 1053,
+        "share": 0.005265,
+        "template": "this is what {moment} actually looks like."
+      },
+      {
+        "count": 1053,
+        "share": 0.005265,
+        "template": "what would you do if {moment} happened here?"
+      },
+      {
+        "count": 1053,
+        "share": 0.005265,
+        "template": "pov: you realize {moment} is about to happen."
+      },
+      {
+        "count": 1053,
+        "share": 0.005265,
+        "template": "remember {moment}; it matters more than it looks."
+      },
+      {
+        "count": 1052,
+        "share": 0.00526,
+        "template": "expectation vs reality: {moment}."
+      },
+      {
+        "count": 1052,
+        "share": 0.00526,
+        "template": "there is a lesson hidden inside {moment}."
+      },
+      {
+        "count": 1052,
+        "share": 0.00526,
+        "template": "one clip, one lesson: {moment}."
+      },
+      {
+        "count": 1051,
+        "share": 0.005255,
+        "template": "if you skip the setup, {moment} loses all its impact."
+      },
+      {
+        "count": 1051,
+        "share": 0.005255,
+        "template": "the setup makes {moment} hit even harder."
+      },
+      {
+        "count": 1049,
+        "share": 0.005245,
+        "template": "everyone focuses on the obvious part. the real story is {moment}."
+      },
+      {
+        "count": 1044,
+        "share": 0.00522,
+        "template": "watch what happens right after {moment}."
+      }
+    ],
+    "unique_exact_hook_count": 110655,
+    "unique_surface_template_count": 22003
+  },
+  "schema_version": "1.0.0",
+  "small_corpus": {
+    "columns": [
+      "ID",
+      "Hook",
+      "Pattern",
+      "Best_Platform_Fit",
+      "Suggested_Niche",
+      "Strength_Tier"
+    ],
+    "exact_duplicate_row_count": 0,
+    "pattern_count": 24,
+    "platform_count": 3,
+    "record_count": 2400,
+    "strength_tier_distribution": {
+      "A": 1064,
+      "B": 1336
+    },
+    "suggested_niche_count": 10,
+    "unique_hook_count": 2400,
+    "warning": "Strength tiers are corpus annotations without supplied outcome evidence and must not be treated as measured performance."
+  },
+  "source_hashes": {
+    "family_reasoning": "29C617B3928156D84C34B012431E0EBA8EF509399AE9694108C3825D67ABB416",
+    "large_csv": "B024A245CDEE19B249F5164F2FF0BB2DD601A6F3976DA68A12206BE5A09726BE",
+    "large_jsonl": "69BCA6A22F17C139C14F91CA28B42939BA70D68663EEDCD60550BB479FD70363",
+    "small_csv": "052E81654ED69249FCD4CB6FBFB0D25AAB634C949B7A99E9FDCADED41D92CCCD"
+  }
+}

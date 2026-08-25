@@ -1,0 +1,23 @@
+{
+  "schema_version": "qa-metrics.v1",
+  "run_id": "20260824-f36-f38-specialist-plan-foundation",
+  "functional": {
+    "f36_acceptance_passed": 6,
+    "f36_acceptance_total": 6,
+    "f38_acceptance_passed": 8,
+    "f38_acceptance_total": 8,
+    "t3_passed": 20,
+    "t3_failed": 0,
+    "cross_context_cache_leaks": 0,
+    "rejected_plan_side_effects": 0
+  },
+  "technical_t4": {
+    "frozen_cases_passed": 6,
+    "frozen_cases_total": 6,
+    "gates_passed": 8,
+    "gates_failed": 0,
+    "model_adapter": "deterministic-contract-fake",
+    "real_qwen_quality_claim": false,
+    "details": "T4/technical-evaluation.json"
+  }
+}

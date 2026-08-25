@@ -1,0 +1,11 @@
+{
+  "schema_version": "qa-run.v1",
+  "run_id": "20260824-f45-edit-history-undo",
+  "feature_ids": ["F45"],
+  "supporting_regressions": ["F01", "F02", "F03", "F04", "F12", "F37-core", "F41", "F58"],
+  "status": "pass",
+  "feature_status": "implemented",
+  "production_ready": false,
+  "rollback_target": "baseline/clip_saas-pre-f45.sql",
+  "report": "REPORT.md"
+}

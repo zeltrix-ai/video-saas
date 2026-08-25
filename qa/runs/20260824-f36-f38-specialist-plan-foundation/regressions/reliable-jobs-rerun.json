@@ -1,0 +1,89 @@
+{
+  "run_id": "20260824-f58-reliable-job-management",
+  "generated_at": "2026-08-24T11:59:08.6836843Z",
+  "project_id": 154,
+  "passed": 16,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "auth.owner",
+      "pass": true,
+      "detail": "status=201"
+    },
+    {
+      "name": "auth.outsider",
+      "pass": true,
+      "detail": "status=201"
+    },
+    {
+      "name": "project.created",
+      "pass": true,
+      "detail": "status=201;project=154"
+    },
+    {
+      "name": "reconnect.exact.authorized.context",
+      "pass": true,
+      "detail": "{\"job\":{\"processing_job_id\":412,\"project_id\":154,\"video_id\":null,\"guideline_version_id\":256,\"requested_by_user_id\":196,\"request_id\":\"cancel-queued-1787572734774\",\"context_schema_version\":\"guideline-context.v1\",\"policy_version\":\"job-policy.v1\",\"attempts\":0,\"max_attempts\":3,\"next_attempt_at\":null,\"checkpoint_schema_version\":\"job-checkpoint.v1\",\"checkpoint_data\":null,\"timeout_seconds\":300,\"worker_id\":null,\"lease_expires_at\":null,\"heartbeat_at\":null,\"cancel_requested_at\":null,\"cancel_requested_by_user_id\":null,\"cancel_reason\":null,\"cancelled_at\":null,\"dead_lettered_at\":null,\"lock_version\":0,\"stage_key\":\"queued\",\"progress_percent\":0,\"error_code\":null,\"error_message\":null,\"queued_at\":\"2026-08-24 11:58:55.202\",\"started_at\":null,\"completed_at\":null,\"updated_at\":\"2026-08-24 11:58:55.202\",\"type_key\":\"guideline_extract\",\"status_key\":\"queued\",\"role_key\":\"owner\",\"attempt_audit_count\":0,\"event_count\":1,\"lease_health\":null,\"available_actions\":{\"cancel\":true,\"retry\":false}}}"
+    },
+    {
+      "name": "outside.workspace.cannot.discover.job",
+      "pass": true,
+      "detail": "status=404"
+    },
+    {
+      "name": "queued.cancel.is.immediate.idempotent.and.blocks.document",
+      "pass": true,
+      "detail": "first=200;again=200;guideline=1"
+    },
+    {
+      "name": "terminal.cancel.cannot.render.or.publish",
+      "pass": true,
+      "detail": "upload=201;cancel=cancelled;worker=1;renders=0;publications=0"
+    },
+    {
+      "name": "running.cancel.is.cooperative.and.lease.guarded",
+      "pass": true,
+      "detail": "claim=0;request=running;ack=0;final=cancelled;attempt=1"
+    },
+    {
+      "name": "interruption.reclaims.and.resumes.with.audit",
+      "pass": true,
+      "detail": "claim=0;worker=0;status=succeeded;attempts=2|1|1"
+    },
+    {
+      "name": "transient.failure.schedules.deterministic.backoff",
+      "pass": true,
+      "detail": "claim=0;failure=0;status=queued;stage=retry_wait;future=1"
+    },
+    {
+      "name": "automatic.retry.resumes.to.success",
+      "pass": true,
+      "detail": "worker=0;status=succeeded;attempts=2"
+    },
+    {
+      "name": "attempt.exhaustion.routes.dead.letter",
+      "pass": true,
+      "detail": "claim=0;fail=0;status=dead_lettered"
+    },
+    {
+      "name": "concurrent.claim.is.single.owner",
+      "pass": true,
+      "detail": "claims=1;attemptRows=1;exits=0,2"
+    },
+    {
+      "name": "concurrent.claimed.job.remains.recoverable",
+      "pass": true,
+      "detail": "worker=0"
+    },
+    {
+      "name": "viewer.can.reconnect.but.cannot.mutate",
+      "pass": true,
+      "detail": "get=200;cancel=403"
+    },
+    {
+      "name": "policy.resource.terminal.invariants",
+      "pass": true,
+      "detail": "policies=24;terminalLeases=0;badProgress=0"
+    }
+  ]
+}

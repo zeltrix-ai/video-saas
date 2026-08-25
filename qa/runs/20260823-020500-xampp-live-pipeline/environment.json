@@ -1,0 +1,12 @@
+{
+  "os": "Windows",
+  "xampp_root": "E:\\Xamppp",
+  "apache": "2.4.58",
+  "php": "8.2.12",
+  "database": "MariaDB 10.4.32",
+  "python_worker": "E:\\Python\\python.exe (3.11)",
+  "ffmpeg": "9.0 at E:\\Clip SAAS\\tools\\ffmpeg\\bin",
+  "ollama_url": "http://127.0.0.1:11434",
+  "qwen_model": "qwen3-vl:2b-instruct",
+  "fixture_sha256": "cabc7c31d15838b016832aa20e896bde825169c149ea72531956a73c16096478"
+}

@@ -1,0 +1,32 @@
+EE
+======================================================================
+ERROR: test_campaign_rules (unittest.loader._FailedTest.test_campaign_rules)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_campaign_rules
+Traceback (most recent call last):
+  File "E:\Python\Lib\unittest\loader.py", line 154, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Clip SAAS\tests\unit\test_campaign_rules.py", line 12, in <module>
+    from clip_saas.campaign_rules import (  # noqa: E402
+ModuleNotFoundError: No module named 'clip_saas.campaign_rules'
+
+
+======================================================================
+ERROR: test_campaign_rule_fixtures (unittest.loader._FailedTest.test_campaign_rule_fixtures)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_campaign_rule_fixtures
+Traceback (most recent call last):
+  File "E:\Python\Lib\unittest\loader.py", line 154, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Clip SAAS\tests\component\test_campaign_rule_fixtures.py", line 13, in <module>
+    from clip_saas.campaign_rules import build_anchors, build_extraction_prompt  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'clip_saas.campaign_rules'
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (errors=2)

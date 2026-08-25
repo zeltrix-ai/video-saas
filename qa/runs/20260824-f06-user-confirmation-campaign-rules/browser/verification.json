@@ -1,0 +1,41 @@
+{
+  "schema_version": "f06-browser-verification.v1",
+  "verified_at": "2026-08-24T15:10:00Z",
+  "tool": "in-app browser",
+  "url": "http://127.0.0.1:4173",
+  "workflow": {
+    "proposal_states_visible": ["Proposed", "Needs clarification", "Accepted", "Edited", "Rejected", "Confirmed", "Active"],
+    "accepted_proposal_reviewed": true,
+    "edited_proposal_reviewed": true,
+    "rejected_proposal_reviewed": true,
+    "material_uncertainty_explicitly_accepted": true,
+    "authorized_confirmation_performed": true,
+    "active_version_badge": "Active · v1 · 3 rules",
+    "immutable_history_visible": true,
+    "history_counts": {"accepted": 2, "edited": 1, "rejected": 1, "enforceable": 3},
+    "authority_boundary_visible": true
+  },
+  "desktop": {
+    "viewport_width_px": 1265,
+    "viewport_height_px": 720,
+    "document_scroll_width_px": 1265,
+    "horizontal_overflow": false,
+    "minimum_action_height_px": 44,
+    "console_errors": 0,
+    "console_warnings": 0
+  },
+  "mobile": {
+    "requested_viewport": "390x844 same-origin browser frame",
+    "client_width_px": 375,
+    "client_height_px": 844,
+    "document_scroll_width_px": 375,
+    "horizontal_overflow": false,
+    "overflowing_campaign_rule_nodes": 0,
+    "minimum_action_height_px": 44,
+    "console_errors": 0,
+    "console_warnings": 0
+  },
+  "temporary_console_and_mobile_harness_removed": true,
+  "passed": 17,
+  "failed": 0
+}

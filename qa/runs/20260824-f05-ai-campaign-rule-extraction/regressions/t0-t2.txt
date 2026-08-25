@@ -1,0 +1,21 @@
+.................................................................................
+----------------------------------------------------------------------
+Ran 81 tests in 0.444s
+
+OK
+.....................F......
+======================================================================
+FAIL: test_current_catalog_is_not_ahead_of_frozen_baseline_index (test_quality_gate_reports.QualityGateReportComponentTests.test_current_catalog_is_not_ahead_of_frozen_baseline_index)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Clip SAAS\tests\component\test_quality_gate_reports.py", line 43, in test_current_catalog_is_not_ahead_of_frozen_baseline_index
+    self.assertEqual(result["status"], "pass")
+AssertionError: 'blocked' != 'pass'
+- blocked
++ pass
+
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.684s
+
+FAILED (failures=1)

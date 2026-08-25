@@ -1,0 +1,15 @@
+{
+  "run_id": "20260824-f04-guideline-center",
+  "feature": "F04",
+  "result": "pass",
+  "promotion": "implemented",
+  "production_ready": false,
+  "frozen_fixture_manifest_sha256": "3EC4963BCA0C81B5149CF4020682276DF9A3CF099BFBFEB217670D2E5451F99B",
+  "parser_version": "guideline-parser.v1",
+  "model_changed": false,
+  "required_tiers": ["T0", "T1", "T2", "T3"],
+  "passed_tiers": ["T0", "T1", "T2", "T3"],
+  "failed_final_assertions": 0,
+  "t5_available": false,
+  "rollback": "database-pre-slice.sql"
+}

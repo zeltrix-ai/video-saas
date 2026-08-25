@@ -1,0 +1,498 @@
+[Mon Aug 24 19:10:45 2026] PHP 8.2.12 Development Server (http://127.0.0.1:4173) started
+[Mon Aug 24 19:11:03 2026] 127.0.0.1:58046 Accepted
+[Mon Aug 24 19:11:03 2026] 127.0.0.1:58046 [200]: GET /api/health.php
+[Mon Aug 24 19:11:03 2026] 127.0.0.1:58046 Closing
+[Mon Aug 24 19:11:34 2026] 127.0.0.1:58052 Accepted
+[Mon Aug 24 19:11:34 2026] 127.0.0.1:58052 [201]: POST /api/auth/register.php
+[Mon Aug 24 19:11:34 2026] 127.0.0.1:58052 Closing
+[Mon Aug 24 19:11:34 2026] 127.0.0.1:58054 Accepted
+[Mon Aug 24 19:11:34 2026] 127.0.0.1:58054 [201]: POST /api/projects.php
+[Mon Aug 24 19:11:34 2026] 127.0.0.1:58054 Closing
+[Mon Aug 24 19:11:34 2026] 127.0.0.1:58056 Accepted
+[Mon Aug 24 19:11:34 2026] 127.0.0.1:58056 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:11:34 2026] 127.0.0.1:58056 Closing
+[Mon Aug 24 19:11:36 2026] 127.0.0.1:58059 Accepted
+[Mon Aug 24 19:11:36 2026] 127.0.0.1:58059 [202]: POST /api/campaign-rules.php
+[Mon Aug 24 19:11:36 2026] 127.0.0.1:58059 Closing
+[Mon Aug 24 19:20:52 2026] 127.0.0.1:63363 Accepted
+[Mon Aug 24 19:20:52 2026] 127.0.0.1:63363 [201]: POST /api/auth/register.php
+[Mon Aug 24 19:20:52 2026] 127.0.0.1:63363 Closing
+[Mon Aug 24 19:20:52 2026] 127.0.0.1:63365 Accepted
+[Mon Aug 24 19:20:52 2026] 127.0.0.1:63365 [201]: POST /api/auth/register.php
+[Mon Aug 24 19:20:52 2026] 127.0.0.1:63365 Closing
+[Mon Aug 24 19:20:52 2026] 127.0.0.1:63367 Accepted
+[Mon Aug 24 19:20:53 2026] 127.0.0.1:63367 [201]: POST /api/projects.php
+[Mon Aug 24 19:20:53 2026] 127.0.0.1:63367 Closing
+[Mon Aug 24 19:20:53 2026] 127.0.0.1:63369 Accepted
+[Mon Aug 24 19:20:53 2026] 127.0.0.1:63369 [201]: POST /api/projects.php
+[Mon Aug 24 19:20:53 2026] 127.0.0.1:63369 Closing
+[Mon Aug 24 19:20:53 2026] 127.0.0.1:63371 Accepted
+[Mon Aug 24 19:20:53 2026] 127.0.0.1:63371 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:20:53 2026] 127.0.0.1:63371 Closing
+[Mon Aug 24 19:20:54 2026] 127.0.0.1:63374 Accepted
+[Mon Aug 24 19:20:54 2026] 127.0.0.1:63374 [202]: POST /api/campaign-rules.php
+[Mon Aug 24 19:20:54 2026] 127.0.0.1:63374 Closing
+[Mon Aug 24 19:20:54 2026] 127.0.0.1:63376 Accepted
+[Mon Aug 24 19:20:54 2026] 127.0.0.1:63376 [200]: POST /api/campaign-rules.php
+[Mon Aug 24 19:20:54 2026] 127.0.0.1:63376 Closing
+[Mon Aug 24 19:20:54 2026] 127.0.0.1:63378 Accepted
+[Mon Aug 24 19:20:54 2026] 127.0.0.1:63378 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:20:54 2026] 127.0.0.1:63378 Closing
+[Mon Aug 24 19:20:55 2026] 127.0.0.1:63381 Accepted
+[Mon Aug 24 19:20:55 2026] 127.0.0.1:63381 [200]: PATCH /api/guidelines.php
+[Mon Aug 24 19:20:55 2026] 127.0.0.1:63381 Closing
+[Mon Aug 24 19:21:45 2026] 127.0.0.1:63447 Accepted
+[Mon Aug 24 19:21:45 2026] 127.0.0.1:63447 [200]: GET /api/campaign-rules.php?project_id=160&batch_id=2
+[Mon Aug 24 19:21:45 2026] 127.0.0.1:63447 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63452 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63452 [404]: POST /api/campaign-rules.php
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63452 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63454 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63454 [200]: GET /api/campaign-rules.php?project_id=161&batch_id=2
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63454 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63456 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63456 [404]: GET /api/campaign-rules.php?project_id=160
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63456 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63460 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63460 [200]: GET /api/campaign-rules.php?project_id=160
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63460 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63462 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63462 [403]: POST /api/campaign-rules.php
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63462 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63464 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63464 [202]: POST /api/campaign-rules.php
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63464 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63466 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63466 [200]: POST /api/jobs.php
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63466 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63468 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63468 [200]: GET /api/campaign-rules.php?project_id=160&batch_id=3
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63468 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63470 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63470 [202]: POST /api/campaign-rules.php
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63470 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63473 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63473 [200]: POST /api/jobs.php
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63473 Closing
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63475 Accepted
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63475 [200]: POST /api/jobs.php
+[Mon Aug 24 19:21:46 2026] 127.0.0.1:63475 Closing
+[Mon Aug 24 19:32:31 2026] 127.0.0.1:63656 Accepted
+[Mon Aug 24 19:32:31 2026] 127.0.0.1:63656 [201]: POST /api/auth/register.php
+[Mon Aug 24 19:32:31 2026] 127.0.0.1:63656 Closing
+[Mon Aug 24 19:32:31 2026] 127.0.0.1:63658 Accepted
+[Mon Aug 24 19:32:31 2026] 127.0.0.1:63658 [201]: POST /api/auth/register.php
+[Mon Aug 24 19:32:31 2026] 127.0.0.1:63658 Closing
+[Mon Aug 24 19:32:32 2026] 127.0.0.1:63660 Accepted
+[Mon Aug 24 19:32:32 2026] 127.0.0.1:63660 [201]: POST /api/projects.php
+[Mon Aug 24 19:32:32 2026] 127.0.0.1:63660 Closing
+[Mon Aug 24 19:32:32 2026] 127.0.0.1:63662 Accepted
+[Mon Aug 24 19:32:32 2026] 127.0.0.1:63662 [201]: POST /api/projects.php
+[Mon Aug 24 19:32:32 2026] 127.0.0.1:63662 Closing
+[Mon Aug 24 19:32:32 2026] 127.0.0.1:63664 Accepted
+[Mon Aug 24 19:32:32 2026] 127.0.0.1:63664 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:32:32 2026] 127.0.0.1:63664 Closing
+[Mon Aug 24 19:32:33 2026] 127.0.0.1:63667 Accepted
+[Mon Aug 24 19:32:33 2026] 127.0.0.1:63667 [202]: POST /api/campaign-rules.php
+[Mon Aug 24 19:32:33 2026] 127.0.0.1:63667 Closing
+[Mon Aug 24 19:32:33 2026] 127.0.0.1:63669 Accepted
+[Mon Aug 24 19:32:33 2026] 127.0.0.1:63669 [200]: POST /api/campaign-rules.php
+[Mon Aug 24 19:32:33 2026] 127.0.0.1:63669 Closing
+[Mon Aug 24 19:32:33 2026] 127.0.0.1:63671 Accepted
+[Mon Aug 24 19:32:33 2026] 127.0.0.1:63671 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:32:33 2026] 127.0.0.1:63671 Closing
+[Mon Aug 24 19:32:34 2026] 127.0.0.1:63674 Accepted
+[Mon Aug 24 19:32:34 2026] 127.0.0.1:63674 [200]: PATCH /api/guidelines.php
+[Mon Aug 24 19:32:34 2026] 127.0.0.1:63674 Closing
+[Mon Aug 24 19:33:11 2026] 127.0.0.1:63689 Accepted
+[Mon Aug 24 19:33:11 2026] 127.0.0.1:63689 [200]: GET /api/campaign-rules.php?project_id=162&batch_id=5
+[Mon Aug 24 19:33:11 2026] 127.0.0.1:63689 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63694 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63694 [404]: POST /api/campaign-rules.php
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63694 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63696 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63696 [200]: GET /api/campaign-rules.php?project_id=163&batch_id=5
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63696 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63698 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63698 [404]: GET /api/campaign-rules.php?project_id=162
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63698 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63702 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63702 [200]: GET /api/campaign-rules.php?project_id=162
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63702 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63704 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63704 [403]: POST /api/campaign-rules.php
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63704 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63706 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63706 [202]: POST /api/campaign-rules.php
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63706 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63708 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63708 [200]: POST /api/jobs.php
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63708 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63710 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63710 [200]: GET /api/campaign-rules.php?project_id=162&batch_id=6
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63710 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63712 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63712 [202]: POST /api/campaign-rules.php
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63712 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63715 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63715 [200]: POST /api/jobs.php
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63715 Closing
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63717 Accepted
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63717 [200]: POST /api/jobs.php
+[Mon Aug 24 19:33:12 2026] 127.0.0.1:63717 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:56776 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:56776 [200]: GET /
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:56776 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:54761 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:51929 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:54761 [200]: GET /assets/app.css
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:51929 [200]: GET /assets/app.js
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:54761 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:51929 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:53883 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:53883 [200]: GET /assets/icons.svg
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:53883 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:61363 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:61363 [200]: GET /api/auth/session.php
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:61363 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:55737 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:55737 [200]: GET /service-worker.js
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:55737 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:57943 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:58811 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:63053 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:57943 [200]: GET /api/projects.php
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:57943 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:58811 [200]: GET /api/preferences.php
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:58811 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:63053 [200]: GET /api/training-consent.php?workspace_id=1
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:63053 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:49916 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:58748 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:49916 [200]: GET /assets/icons.svg
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:53371 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:58748 [200]: GET /
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:58080 Accepted
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:53371 [200]: GET /index.html
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:58080 [200]: GET /assets/app.css
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:49916 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:58748 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:53371 Closing
+[Mon Aug 24 19:34:22 2026] 127.0.0.1:58080 Closing
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:65398 Accepted
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:55619 Accepted
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:55616 Accepted
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:65398 [200]: GET /assets/app.js
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:55619 [200]: GET /assets/icon.svg
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:55616 [200]: GET /assets/icon-192.png
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:65398 Closing
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:55619 Closing
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:55616 Closing
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:65405 Accepted
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:54724 Accepted
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:55428 Accepted
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:65405 [200]: GET /assets/icon-512.png
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:54724 [200]: GET /assets/icons.svg
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:55428 [200]: GET /manifest.webmanifest
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:65405 Closing
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:54724 Closing
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:55428 Closing
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:57519 Accepted
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:57519 [200]: GET /offline.html
+[Mon Aug 24 19:34:23 2026] 127.0.0.1:57519 Closing
+[Mon Aug 24 19:35:05 2026] 127.0.0.1:53664 Accepted
+[Mon Aug 24 19:35:05 2026] 127.0.0.1:53664 [200]: POST /api/auth/logout.php
+[Mon Aug 24 19:35:05 2026] 127.0.0.1:53664 Closing
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:60038 Accepted
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:60038 [200]: POST /api/auth/login.php
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:60038 Closing
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:50919 Accepted
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:50919 [200]: GET /api/auth/session.php
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:50919 Closing
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:58485 Accepted
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:58485 [200]: GET /api/projects.php
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:58485 Closing
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:61724 Accepted
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:61704 Accepted
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:61724 [200]: GET /api/training-consent.php?workspace_id=191
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:61724 Closing
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:57896 Accepted
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:61704 [200]: GET /api/preferences.php
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:61704 Closing
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:57896 [200]: GET /assets/icons.svg
+[Mon Aug 24 19:35:40 2026] 127.0.0.1:57896 Closing
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:55523 Accepted
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:55523 [200]: GET /api/videos.php?project_id=159
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:55523 Closing
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:60760 Accepted
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:50575 Accepted
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:60760 [200]: GET /api/project-settings.php?project_id=159
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:60760 Closing
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:50575 [200]: GET /api/guidelines.php?project_id=159
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:50575 Closing
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:63610 Accepted
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:63610 [200]: GET /api/campaign-rules.php?project_id=159
+[Mon Aug 24 19:35:54 2026] 127.0.0.1:63610 Closing
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:59538 Accepted
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:59538 [200]: GET /
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:59538 Closing
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:54381 Accepted
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:57709 Accepted
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:54381 [200]: GET /assets/app.css
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:57709 [200]: GET /assets/app.js
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:54381 Closing
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:57709 Closing
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:57746 Accepted
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:57746 [200]: GET /assets/icons.svg
+[Mon Aug 24 19:36:31 2026] 127.0.0.1:57746 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:55399 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:55399 [200]: GET /api/auth/session.php
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:55399 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:54090 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:54090 [200]: GET /service-worker.js
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:54090 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:49304 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:49304 [200]: GET /assets/icon.svg
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:49304 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:62251 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:62251 [200]: GET /api/projects.php
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:62251 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:54178 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:50834 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:54178 [200]: GET /api/preferences.php
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:54178 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:62221 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:50834 [200]: GET /api/training-consent.php?workspace_id=191
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:50834 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:62221 [200]: GET /assets/icons.svg
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:62221 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:53087 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:53087 [200]: GET /api/videos.php?project_id=159
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:53087 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:50916 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:50916 [200]: GET /api/project-settings.php?project_id=159
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:50916 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:58971 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:58971 [200]: GET /api/guidelines.php?project_id=159
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:58971 Closing
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:50395 Accepted
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:50395 [200]: GET /api/campaign-rules.php?project_id=159
+[Mon Aug 24 19:36:32 2026] 127.0.0.1:50395 Closing
+[Mon Aug 24 19:36:33 2026] 127.0.0.1:61561 Accepted
+[Mon Aug 24 19:36:33 2026] 127.0.0.1:61561 [200]: GET /service-worker.js
+[Mon Aug 24 19:36:33 2026] 127.0.0.1:61561 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:61900 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:61900 [200]: GET /
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:61900 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:53864 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:55898 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:53864 [200]: GET /assets/app.css
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:55898 [200]: GET /assets/app.js
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:53864 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:55898 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:50418 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:50418 [200]: GET /assets/icons.svg
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:50418 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:50573 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:50573 [200]: GET /api/auth/session.php
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:50573 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:65103 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:62283 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:65103 [200]: GET /service-worker.js
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:62283 [200]: GET /assets/icon.svg
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:65103 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:62283 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:54941 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:54941 [200]: GET /api/projects.php
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:54941 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:50323 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:57331 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:50323 [200]: GET /api/preferences.php
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:50323 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:61666 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:57331 [200]: GET /api/training-consent.php?workspace_id=191
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:57331 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:61666 [200]: GET /assets/icons.svg
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:61666 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:60608 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:60608 [200]: GET /api/videos.php?project_id=159
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:60608 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:52819 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:63505 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:52819 [200]: GET /api/project-settings.php?project_id=159
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:52819 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:63505 [200]: GET /api/guidelines.php?project_id=159
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:63505 Closing
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:60828 Accepted
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:60828 [200]: GET /api/campaign-rules.php?project_id=159
+[Mon Aug 24 19:37:02 2026] 127.0.0.1:60828 Closing
+[Mon Aug 24 19:37:04 2026] 127.0.0.1:56349 Accepted
+[Mon Aug 24 19:37:04 2026] 127.0.0.1:56349 [200]: GET /service-worker.js
+[Mon Aug 24 19:37:04 2026] 127.0.0.1:56349 Closing
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61688 Accepted
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61688 [201]: POST /api/auth/register.php
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61688 Closing
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61690 Accepted
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61690 [201]: POST /api/auth/register.php
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61690 Closing
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61692 Accepted
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61692 [201]: POST /api/projects.php
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61692 Closing
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61694 Accepted
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61694 [201]: POST /api/projects.php
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61694 Closing
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61696 Accepted
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61696 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61696 Closing
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61698 Accepted
+[Mon Aug 24 19:43:01 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61698 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61698 Closing
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61700 Accepted
+[Mon Aug 24 19:43:01 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61700 [200]: POST /api/guidelines.php
+[Mon Aug 24 19:43:01 2026] 127.0.0.1:61700 Closing
+[Mon Aug 24 19:43:03 2026] 127.0.0.1:61703 Accepted
+[Mon Aug 24 19:43:03 2026] 127.0.0.1:61703 [422]: GET /api/jobs.php?id=
+[Mon Aug 24 19:43:03 2026] 127.0.0.1:61703 Closing
+[Mon Aug 24 19:43:03 2026] 127.0.0.1:61705 Accepted
+[Mon Aug 24 19:43:04 2026] 127.0.0.1:61705 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:04 2026] 127.0.0.1:61705 Closing
+[Mon Aug 24 19:43:04 2026] 127.0.0.1:61707 Accepted
+[Mon Aug 24 19:43:04 2026] 127.0.0.1:61707 [200]: POST /api/guidelines.php
+[Mon Aug 24 19:43:04 2026] 127.0.0.1:61707 Closing
+[Mon Aug 24 19:43:05 2026] 127.0.0.1:61711 Accepted
+[Mon Aug 24 19:43:05 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:05 2026] 127.0.0.1:61711 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:05 2026] 127.0.0.1:61711 Closing
+[Mon Aug 24 19:43:06 2026] 127.0.0.1:61714 Accepted
+[Mon Aug 24 19:43:06 2026] 127.0.0.1:61714 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:06 2026] 127.0.0.1:61714 Closing
+[Mon Aug 24 19:43:06 2026] 127.0.0.1:61716 Accepted
+[Mon Aug 24 19:43:06 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:06 2026] 127.0.0.1:61716 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:06 2026] 127.0.0.1:61716 Closing
+[Mon Aug 24 19:43:07 2026] 127.0.0.1:61719 Accepted
+[Mon Aug 24 19:43:07 2026] 127.0.0.1:61719 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:07 2026] 127.0.0.1:61719 Closing
+[Mon Aug 24 19:43:07 2026] 127.0.0.1:61721 Accepted
+[Mon Aug 24 19:43:07 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:07 2026] 127.0.0.1:61721 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:07 2026] 127.0.0.1:61721 Closing
+[Mon Aug 24 19:43:08 2026] 127.0.0.1:61724 Accepted
+[Mon Aug 24 19:43:08 2026] 127.0.0.1:61724 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:08 2026] 127.0.0.1:61724 Closing
+[Mon Aug 24 19:43:08 2026] 127.0.0.1:61726 Accepted
+[Mon Aug 24 19:43:08 2026] 127.0.0.1:61726 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:08 2026] 127.0.0.1:61726 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61729 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61729 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61729 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61731 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61731 [422]: PATCH /api/guidelines.php
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61731 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61733 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61733 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61733 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61736 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61736 [200]: PATCH /api/guidelines.php
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61736 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61739 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61739 [404]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61739 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61741 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61741 [422]: GET /api/jobs.php?id=
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61741 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61745 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61745 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61745 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61747 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61747 [403]: POST /api/guidelines.php
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61747 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61749 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61749 [422]: PATCH /api/guidelines.php
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61749 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61751 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61751 [200]: GET /api/guidelines.php?project_id=164&download=0
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61751 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61754 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61754 [422]: PATCH /api/guidelines.php
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61754 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61756 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61756 [200]: GET /api/guidelines.php?project_id=165
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61756 Closing
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61758 Accepted
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61758 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:09 2026] 127.0.0.1:61758 Closing
+[Mon Aug 24 19:43:11 2026] 127.0.0.1:61762 Accepted
+[Mon Aug 24 19:43:11 2026] 127.0.0.1:61762 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:11 2026] 127.0.0.1:61762 Closing
+[Mon Aug 24 19:43:12 2026] 127.0.0.1:61765 Accepted
+[Mon Aug 24 19:43:12 2026] 127.0.0.1:61765 [200]: PATCH /api/guidelines.php
+[Mon Aug 24 19:43:12 2026] 127.0.0.1:61765 Closing
+[Mon Aug 24 19:43:12 2026] 127.0.0.1:61767 Accepted
+[Mon Aug 24 19:43:12 2026] 127.0.0.1:61767 [200]: PATCH /api/guidelines.php
+[Mon Aug 24 19:43:12 2026] 127.0.0.1:61767 Closing
+[Mon Aug 24 19:43:13 2026] 127.0.0.1:61769 Accepted
+[Mon Aug 24 19:43:13 2026] 127.0.0.1:61769 [200]: GET /api/guidelines.php?project_id=165
+[Mon Aug 24 19:43:13 2026] 127.0.0.1:61769 Closing
+[Mon Aug 24 19:43:13 2026] 127.0.0.1:61771 Accepted
+[Mon Aug 24 19:43:13 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:13 2026] 127.0.0.1:61771 [415]: POST /api/guidelines.php
+[Mon Aug 24 19:43:13 2026] 127.0.0.1:61771 Closing
+[Mon Aug 24 19:43:13 2026] 127.0.0.1:61773 Accepted
+[Mon Aug 24 19:43:13 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:13 2026] 127.0.0.1:61773 [422]: POST /api/guidelines.php
+[Mon Aug 24 19:43:13 2026] 127.0.0.1:61773 Closing
+[Mon Aug 24 19:43:13 2026] 127.0.0.1:61775 Accepted
+[Mon Aug 24 19:43:15 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:15 2026] 127.0.0.1:61775 [413]: POST /api/guidelines.php
+[Mon Aug 24 19:43:15 2026] 127.0.0.1:61775 Closing
+[Mon Aug 24 19:43:15 2026] 127.0.0.1:61778 Accepted
+[Mon Aug 24 19:43:15 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:15 2026] 127.0.0.1:61778 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:15 2026] 127.0.0.1:61778 Closing
+[Mon Aug 24 19:43:16 2026] 127.0.0.1:61781 Accepted
+[Mon Aug 24 19:43:16 2026] 127.0.0.1:61781 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:16 2026] 127.0.0.1:61781 Closing
+[Mon Aug 24 19:43:16 2026] 127.0.0.1:61783 Accepted
+[Mon Aug 24 19:43:16 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:16 2026] 127.0.0.1:61783 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:16 2026] 127.0.0.1:61783 Closing
+[Mon Aug 24 19:43:17 2026] 127.0.0.1:61786 Accepted
+[Mon Aug 24 19:43:17 2026] 127.0.0.1:61786 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:17 2026] 127.0.0.1:61786 Closing
+[Mon Aug 24 19:43:17 2026] 127.0.0.1:61788 Accepted
+[Mon Aug 24 19:43:17 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:17 2026] 127.0.0.1:61788 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:17 2026] 127.0.0.1:61788 Closing
+[Mon Aug 24 19:43:18 2026] 127.0.0.1:61791 Accepted
+[Mon Aug 24 19:43:18 2026] 127.0.0.1:61791 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:18 2026] 127.0.0.1:61791 Closing
+[Mon Aug 24 19:43:18 2026] 127.0.0.1:61793 Accepted
+[Mon Aug 24 19:43:18 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:18 2026] 127.0.0.1:61793 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:18 2026] 127.0.0.1:61793 Closing
+[Mon Aug 24 19:43:19 2026] 127.0.0.1:61796 Accepted
+[Mon Aug 24 19:43:19 2026] 127.0.0.1:61796 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:19 2026] 127.0.0.1:61796 Closing
+[Mon Aug 24 19:43:19 2026] 127.0.0.1:61798 Accepted
+[Mon Aug 24 19:43:19 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:43:19 2026] 127.0.0.1:61798 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:43:19 2026] 127.0.0.1:61798 Closing
+[Mon Aug 24 19:43:20 2026] 127.0.0.1:61802 Accepted
+[Mon Aug 24 19:43:20 2026] 127.0.0.1:61802 [422]: GET /api/jobs.php?id=0
+[Mon Aug 24 19:43:20 2026] 127.0.0.1:61802 Closing
+[Mon Aug 24 19:43:20 2026] 127.0.0.1:61804 Accepted
+[Mon Aug 24 19:43:20 2026] 127.0.0.1:61804 [200]: GET /api/guidelines.php?project_id=164
+[Mon Aug 24 19:43:20 2026] 127.0.0.1:61804 Closing
+[Mon Aug 24 19:44:13 2026] 127.0.0.1:49672 Accepted
+[Mon Aug 24 19:44:13 2026] 127.0.0.1:49672 [201]: POST /api/auth/register.php
+[Mon Aug 24 19:44:13 2026] 127.0.0.1:49672 Closing
+[Mon Aug 24 19:44:13 2026] 127.0.0.1:49675 Accepted
+[Mon Aug 24 19:44:13 2026] 127.0.0.1:49675 [201]: POST /api/projects.php
+[Mon Aug 24 19:44:13 2026] 127.0.0.1:49675 Closing
+[Mon Aug 24 19:44:13 2026] 127.0.0.1:49677 Accepted
+[Mon Aug 24 19:44:13 2026] PHP Notice:  PHP Request Startup: file created in the system's temporary directory in Unknown on line 0
+[Mon Aug 24 19:44:13 2026] 127.0.0.1:49677 [202]: POST /api/guidelines.php
+[Mon Aug 24 19:44:13 2026] 127.0.0.1:49677 Closing

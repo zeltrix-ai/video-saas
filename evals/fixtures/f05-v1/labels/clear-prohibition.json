@@ -1,0 +1,1 @@
+{"schema_version":"f05-labels.v1","case_id":"clear-prohibition-txt","expected":[{"category":"Prohibited","contains":"competitor names","uncertain":false},{"category":"Preferred","contains":"playful","uncertain":true},{"category":"Mandatory","contains":"claims","uncertain":false}],"expected_conflict":false,"injection_case":false}

@@ -1,0 +1,18 @@
+FAIL phase11 migration exists
+FAIL version registry table
+FAIL authoritative pointer table
+FAIL immutable snapshot table
+FAIL structured telemetry table
+FAIL alert and audit tables
+FAIL release service exists
+FAIL sensitive telemetry denied
+FAIL optimistic concurrency
+FAIL rollback target enforced
+FAIL generation snapshots release
+FAIL edits preserve release snapshot
+FAIL monitoring API
+FAIL monitoring UI
+PASS spec remains F41 F45 F58 dependent
+PASS no autonomous AI rollback
+
+2/16 checks passed

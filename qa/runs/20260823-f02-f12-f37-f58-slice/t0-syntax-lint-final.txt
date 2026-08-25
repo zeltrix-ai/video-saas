@@ -1,0 +1,34 @@
+No syntax errors detected in E:\Clip SAAS\web\public\api\account-data.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\approvals.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\candidates.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\comments.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\deletion-requests.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\edits.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\feedback.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\generations.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\health.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\jobs.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\media.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\music.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\notifications.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\preferences.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\projects.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\training-consent.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\uploads.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\video-context.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\videos.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\auth\login.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\auth\logout.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\auth\register.php
+No syntax errors detected in E:\Clip SAAS\web\public\api\auth\session.php
+No syntax errors detected in E:\Clip SAAS\web\src\Auth.php
+No syntax errors detected in E:\Clip SAAS\web\src\bootstrap.php
+No syntax errors detected in E:\Clip SAAS\web\src\CaptionBuilder.php
+No syntax errors detected in E:\Clip SAAS\web\src\Database.php
+No syntax errors detected in E:\Clip SAAS\web\src\Http.php
+No syntax errors detected in E:\Clip SAAS\web\src\MediaProbe.php
+No syntax errors detected in E:\Clip SAAS\web\src\Storage.php
+No syntax errors detected in E:\Clip SAAS\web\src\VideoContext.php
+PHP_LINT passed=31 failed=0 total=31
+NODE_CHECK exit=0
+PY_COMPILE exit=0

@@ -1,0 +1,8 @@
+{
+  "run_id": "20260823-020500-xampp-live-pipeline",
+  "fixture": "qa/runs/2026-08-23-full-site-test/fixtures/upload-test.mp4",
+  "fixture_sha256": "cabc7c31d15838b016832aa20e896bde825169c149ea72531956a73c16096478",
+  "tiers": ["T0", "T1", "T2", "T3"],
+  "schema_version": "takeclipps-local-v1",
+  "renderer_preset": "vertical-720x1280-h264-v1"
+}

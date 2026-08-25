@@ -1,0 +1,5 @@
+source_id,clip_file,clip_purpose,editing_variant,hook_1_5,clarity_1_5,complete_thought_1_5,captions_1_5,reframing_1_5,transitions_1_5,would_watch_1_5,keep_yes_no,notes
+video1,video1-proof-clip-01.mp4,challenge_and_rules,clean,,,,,,,,,
+video1,video1-proof-clip-01-dynamic.mp4,challenge_and_rules,dynamic_punch,,,,,,,,,
+video1,video1-proof-clip-02-opening.mp4,fast_attention_hook,dynamic_punch,,,,,,,,,
+video1,video1-proof-clip-03-payoff.mp4,results_and_proof,dynamic_punch,,,,,,,,,

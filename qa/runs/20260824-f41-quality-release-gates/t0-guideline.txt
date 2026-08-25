@@ -1,0 +1,21 @@
+PASS schema defines campaign_guidelines
+PASS schema defines guideline_versions
+PASS schema defines guideline_ingest_requests
+PASS schema enforces one current pointer and project-version identity
+PASS jobs persist exact guideline version and lease state
+PASS seed registers guideline assets and document job type
+PASS API declares explicit file and paste limits
+PASS API allowlists supported types and inspects content
+PASS API persists and replays guideline intake requests
+PASS API separates manage roles from authorized viewing
+PASS API prevents failed or incomplete source selection
+PASS job status API exposes exact guideline context
+PASS worker claims leased guideline jobs explicitly
+PASS deterministic PDF/DOCX/TXT/Markdown parser exists
+PASS PDF dependency is pinned
+PASS project UI contains the Guideline Center and upload form
+PASS project UI supports pasted guideline text
+PASS UI loads versions and selects an exact source version
+PASS UI distinguishes document selection from future F05/F06 confirmation
+PASS extracted untrusted text is escaped for display
+20/20 guideline-center checks passed

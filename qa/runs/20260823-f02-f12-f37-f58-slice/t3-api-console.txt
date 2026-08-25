@@ -1,0 +1,26 @@
+PASS upload.first
+[33;1mWARNING: FAIL upload.second.same_project :: {"project_id":20,"video_id":17,"media_asset_id":48,"duration_ms":2000,"requested_clip_count":3,"clip_count_mode":"fixed","status":"uploaded"}[0m
+[33;1mWARNING: FAIL upload.third.same_project :: {"project_id":21,"video_id":18,"media_asset_id":49,"duration_ms":15000,"requested_clip_count":3,"clip_count_mode":"fixed","status":"uploaded"}[0m
+PASS three.unique.video_ids
+[33;1mWARNING: FAIL project.contains.three.videos :: {"project_id":19,"videos":[{"video_id":16,"project_id":19,"media_asset_id":47,"name":"Source A \u2014 scene silence","sort_order":0,"clip_count_mode":"fixed","requested_clip_count":3,"status":"uploaded","original_filename":"scene-silence.mp4","duration_ms":4000,"width_px":320,"height_px":180,"latest_job_id":null,"latest_job_status":null,"latest_progress":null}]}[0m
+PASS new.videos.default.three
+PASS settings.video.16.1
+[33;1mWARNING: FAIL settings.video.17.3 :: {"error":"context_mismatch","message":"The selected video does not belong to this project."}[0m
+[33;1mWARNING: FAIL settings.video.18.5 :: {"error":"context_mismatch","message":"The selected video does not belong to this project."}[0m
+[33;1mWARNING: FAIL generation.maximum.five :: {"error":"context_mismatch","message":"The selected video does not belong to this project."}[0m
+[33;1mWARNING: FAIL rename.stable.identity :: {"error":"context_mismatch","message":"The selected video does not belong to this project."}[0m
+[33;1mWARNING: FAIL reorder.stable.identities :: 0[0m
+PASS authorization.outside.workspace
+[33;1mWARNING: FAIL multi.project.requires.selection :: {"processing_job_id":28,"generation_run_id":14,"project_id":19,"video_id":16,"request_id":"slice-implicit-1787506853385","requested_clip_count":1,"clip_count_mode":"fixed","status":"queued","context":{"schema_version":"context-envelope.v1","request_id":"slice-implicit-1787506853385","user_id":32,"workspace_id":25,"project_id":19,"video_id":16,"media_asset_id":47,"clip_candidate_id":null,"edit_version_id":null}}[0m
+[33;1mWARNING: FAIL generation.selected.video :: {"error":"context_mismatch","message":"The selected video does not belong to this project."}[0m
+[33;1mWARNING: FAIL generation.idempotent.replay :: {"error":"context_mismatch","message":"The selected video does not belong to this project."}[0m
+PASS worker.once.succeeds
+[33;1mWARNING: FAIL job.video.progress.attempts :: {"error":"validation_error","field":"id"}[0m
+[33;1mWARNING: FAIL candidates.only.video.b :: {"error":"context_mismatch","message":"The selected video does not belong to this project."}[0m
+PASS requested.count.is.ceiling
+[33;1mWARNING: FAIL video.a.has.no.video.b.candidates :: {"project_id":19,"video_id":16,"context":{"schema_version":"context-envelope.v1","request_id":null,"user_id":32,"workspace_id":25,"project_id":19,"video_id":16,"media_asset_id":47,"clip_candidate_id":null,"edit_version_id":null},"personalization_applied":false,"candidates":[{"clip_candidate_id":14,"project_id":19,"video_id":16,"rank_no":1,"title":"Source video preview","summary":"A complete preview of this short source video.","duration_ms":4000,"overall_score":82.371,"status":"proposed","hook_text":"A quick look at this video.","source_start_ms":0,"source_end_ms":4000,"preview_url":"api/media.php?id=50","scores":{"hook_strength":76.8,"payoff":76.2,"platform_fit":92,"retention":82,"standalone_clarity":75.6,"truthfulness":96,"visual_dynamics":78},"personalized_score":82.371}]}[0m
+[33;1mWARNING: FAIL chat.ready.context.exact :: {"error":"context_mismatch","message":"The selected video does not belong to this project."}[0m
+[33;1mWARNING: FAIL stale.cross.video.context.rejected :: {"context":{"schema_version":"context-envelope.v1","request_id":null,"user_id":32,"workspace_id":25,"project_id":19,"video_id":16,"media_asset_id":47,"clip_candidate_id":null,"edit_version_id":null}}[0m
+[33;1mWARNING: FAIL archive.one.preserves.siblings :: [0m
+PASS single.video.project.compatibility
+RESULT passed=10 failed=17 evidence=E:\Clip SAAS\qa\runs\20260823-f02-f12-f37-f58-slice\t3-api-results.json

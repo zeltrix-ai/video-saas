@@ -1,0 +1,118 @@
+{
+  "run_id": "20260824-f36-f38-specialist-plan-foundation",
+  "generated_at": "2026-08-24T11:47:50.7712042Z",
+  "project_id": 142,
+  "video_id": 172,
+  "candidate_id": 96,
+  "pipeline_job_ids": [
+    369,
+    370
+  ],
+  "edit_plan_id": 3,
+  "edit_version_id": 147,
+  "model_adapter": "deterministic-test-adapter.v1",
+  "passed": 18,
+  "failed": 2,
+  "checks": [
+    {
+      "name": "auth.owner",
+      "pass": true,
+      "detail": "{\"status\":\"registered\",\"user_id\":180,\"workspace_id\":166,\"csrf_token\":\"2eeff3672d15ffa1900173279fc3dd213d1fd2743ddb18bf336883e1a5afb7d4\",\"expires_in\":2592000}"
+    },
+    {
+      "name": "auth.outsider",
+      "pass": true,
+      "detail": "{\"status\":\"registered\",\"user_id\":181,\"workspace_id\":167,\"csrf_token\":\"66e8e146e1cb63674e517aee0bfb713f5753282c9cdc87578f1d9975ae3f858d\",\"expires_in\":2592000}"
+    },
+    {
+      "name": "source.uploaded.with.exact.context",
+      "pass": true,
+      "detail": "{\"project_id\":142,\"video_id\":172,\"media_asset_id\":431,\"duration_ms\":4000,\"requested_clip_count\":3,\"clip_count_mode\":\"fixed\",\"status\":\"uploaded\",\"request_id\":\"56cab3f979bc8757788adba3c9095f4a\",\"idempotent_replay\":false}"
+    },
+    {
+      "name": "specialist.pipeline.submitted",
+      "pass": true,
+      "detail": "{\"processing_job_id\":369,\"generation_run_id\":96,\"release_snapshot_id\":43,\"release_manifest_checksum\":\"2eaaa63185d59caba8707fbe64931be125a1cb2f345b015f461c3b515973c70e\",\"project_id\":142,\"video_id\":172,\"request_id\":\"specialist-first-1787572046623\",\"requested_clip_count\":1,\"clip_count_mode\":\"fixed\",\"job_type\":\"specialist_pipeline\",\"pipeline_definition_version\":\"specialist-pipeline.v1\",\"status\":\"queued\",\"idempotent_replay\":false,\"resolved_settings\":{\"schema_version\":\"project-settings.v1\",\"project_defaults_revision\":1,\"target_platform\":\"YouTube Shorts\",\"target_platform_source\":\"request\",\"objective\":\"Foundation mini pipeline\",\"objective_source\":\"request\",\"min_duration_ms\":1000,\"min_duration_ms_source\":\"request\",\"max_duration_ms\":4000,\"max_duration_ms_source\":\"request\",\"edit_intensity\":\"balanced\",\"edit_intensity_source\":\"project\"},\"context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":\"specialist-first-1787572046623\",\"user_id\":180,\"workspace_id\":166,\"project_id\":142,\"video_id\":172,\"media_asset_id\":431,\"clip_candidate_id\":null,\"edit_version_id\":null}}"
+    },
+    {
+      "name": "mini.pipeline.completed.truthfully.partial",
+      "pass": false,
+      "detail": "{\"job_id\": 369, \"status\": \"succeeded\"}\r\n"
+    },
+    {
+      "name": "all.typed.specialist.stages.persisted",
+      "pass": true,
+      "detail": "[{\"sequence_no\":1,\"stage_key\":\"media_probe\",\"input_schema_version\":\"media_probe-input.v1\",\"output_schema_version\":\"media_probe-output.v1\",\"component_key\":\"ffprobe\",\"component_version\":\"ffprobe.application-configured.v1\",\"model_revision\":null,\"prompt_version\":null,\"timeout_seconds\":120,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 2048, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"cpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"7be9861959d52b29cff31c63c7a5fcff86cd3b3f251f2a0d719bb7b2987b8ae3\",\"input_hash\":\"9825e5436a86c02dc0dd9900e14fd334031b463455f3560b718295dfaf574b9d\",\"is_required\":1,\"failure_policy\":\"block\",\"status\":\"succeeded\",\"evidence_status\":\"complete\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:30.209\",\"completed_at\":\"2026-08-24 11:47:30.209\"},{\"sequence_no\":2,\"stage_key\":\"preprocessing\",\"input_schema_version\":\"preprocessing-input.v1\",\"output_schema_version\":\"preprocessing-output.v1\",\"component_key\":\"media-preprocessor\",\"component_version\":\"media-preprocessor.v1\",\"model_revision\":null,\"prompt_version\":null,\"timeout_seconds\":600,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 2048, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"cpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"55012adc2641ac11c040dd5b472fe7ebbd7b8490b8583242c1dd6f737a386adb\",\"input_hash\":\"6939491e0b0cb83e5448350bfb0b7a9b8f518919f7bbcfa2478d3fe3c2d115e2\",\"is_required\":1,\"failure_policy\":\"block\",\"status\":\"succeeded\",\"evidence_status\":\"complete\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:30.246\",\"completed_at\":\"2026-08-24 11:47:30.246\"},{\"sequence_no\":3,\"stage_key\":\"transcription\",\"input_schema_version\":\"transcription-input.v1\",\"output_schema_version\":\"transcription-output.v1\",\"component_key\":\"faster-whisper\",\"component_version\":\"faster-whisper.small-en\",\"model_revision\":\"small.en\",\"prompt_version\":null,\"timeout_seconds\":1800,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 8192, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"gpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"68166d8478b3d7838a3da0253d363fd505e0bc1eaa83cbbbcea913022d7c3006\",\"input_hash\":\"e61df82c912b01546af6b41aca0c5452c62f2883d447555166354e6b715af397\",\"is_required\":1,\"failure_policy\":\"block\",\"status\":\"succeeded\",\"evidence_status\":\"complete\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:38.175\",\"completed_at\":\"2026-08-24 11:47:38.175\"},{\"sequence_no\":4,\"stage_key\":\"speaker_diarization\",\"input_schema_version\":\"speaker_diarization-input.v1\",\"output_schema_version\":\"speaker_diarization-output.v1\",\"component_key\":\"speaker-diarizer\",\"component_version\":\"speaker-diarizer.optional.v1\",\"model_revision\":\"declared-at-runtime\",\"prompt_version\":null,\"timeout_seconds\":600,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 2048, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"gpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"cc13e04ba2d36ec6282d12532c75b6e29d043de034997221736d79dd82a07bcd\",\"input_hash\":\"a65b3fe3ba4ea97f3e3673e14e1862ccb4543502a75e49bdeb2151da1ca9fc74\",\"is_required\":0,\"failure_policy\":\"continue_unavailable\",\"status\":\"failed\",\"evidence_status\":\"unavailable\",\"failure_code\":\"component_unavailable\",\"started_at\":\"2026-08-24 11:47:38.216\",\"completed_at\":\"2026-08-24 11:47:38.216\"},{\"sequence_no\":5,\"stage_key\":\"visual_analysis\",\"input_schema_version\":\"visual_analysis-input.v1\",\"output_schema_version\":\"visual_analysis-output.v1\",\"component_key\":\"opencv-visual-analyzer\",\"component_version\":\"opencv-visual.v1\",\"model_revision\":null,\"prompt_version\":null,\"timeout_seconds\":600,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 2048, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"cpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"307bb33ff50d9393924df7d7c56a9bd271c5a7e2448f38a0a4784e11c714072d\",\"input_hash\":\"c3e9fec0d55f4451582527034d1e8169b090d8d9e7a5c4bfabcde6994af7222d\",\"is_required\":0,\"failure_policy\":\"continue_partial\",\"status\":\"succeeded\",\"evidence_status\":\"complete\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:40.545\",\"completed_at\":\"2026-08-24 11:47:40.545\"},{\"sequence_no\":6,\"stage_key\":\"evidence_normalization\",\"input_schema_version\":\"evidence_normalization-input.v1\",\"output_schema_version\":\"evidence_normalization-output.v1\",\"component_key\":\"evidence-normalizer\",\"component_version\":\"evidence-normalizer.v1\",\"model_revision\":null,\"prompt_version\":null,\"timeout_seconds\":600,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 2048, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"cpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"21c22abadeb4151be9d464e367c44ddf2853299b321964c75b9d7739eaf2d83f\",\"input_hash\":\"0d211d0741826a0f576d7ced892e064f5055b4b718214e9a37c95847b49af77c\",\"is_required\":1,\"failure_policy\":\"block\",\"status\":\"succeeded\",\"evidence_status\":\"partial\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:40.563\",\"completed_at\":\"2026-08-24 11:47:40.563\"},{\"sequence_no\":7,\"stage_key\":\"qwen_synthesis\",\"input_schema_version\":\"qwen_synthesis-input.v1\",\"output_schema_version\":\"qwen_synthesis-output.v1\",\"component_key\":\"qwen-adapter\",\"component_version\":\"deterministic-test-adapter.v1\",\"model_revision\":\"deterministic-test-adapter.v1\",\"prompt_version\":\"candidate-discovery.v1\",\"timeout_seconds\":900,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 8192, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"gpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"7ff5353b694cf1855307483ebf4463ccb2b7a8da3a1f0d788174c06b7babb0ef\",\"input_hash\":\"a397a2cac629e8d10a8db08e2dec5a82fdd9211680cbdbf22e372293345e8b75\",\"is_required\":1,\"failure_policy\":\"block\",\"status\":\"succeeded\",\"evidence_status\":\"partial\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:40.584\",\"completed_at\":\"2026-08-24 11:47:40.584\"},{\"sequence_no\":8,\"stage_key\":\"candidate_ranking\",\"input_schema_version\":\"candidate_ranking-input.v1\",\"output_schema_version\":\"candidate_ranking-output.v1\",\"component_key\":\"cliprank\",\"component_version\":\"cliprank-rules.v1\",\"model_revision\":null,\"prompt_version\":null,\"timeout_seconds\":600,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 2048, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"cpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"a260c53589d2774e9ab228e0a17d711bcb154af819fda9153b6346a6c76a83b9\",\"input_hash\":\"459da9ef46d2f0546aef8fd79b13c32495a8a39352d65f8a7e48370751499a49\",\"is_required\":1,\"failure_policy\":\"block\",\"status\":\"succeeded\",\"evidence_status\":\"complete\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:40.634\",\"completed_at\":\"2026-08-24 11:47:40.634\"},{\"sequence_no\":9,\"stage_key\":\"structured_edit_planning\",\"input_schema_version\":\"structured_edit_planning-input.v1\",\"output_schema_version\":\"structured_edit_planning-output.v1\",\"component_key\":\"edit-plan-engine\",\"component_version\":\"edit-plan.v1\",\"model_revision\":null,\"prompt_version\":null,\"timeout_seconds\":600,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 2048, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"cpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"5319876012d6e29958358839988d4ac71a5f7444179ba8b451a5fb9fb6f7311d\",\"input_hash\":\"ccf296a1b79fe74e5240313df50c2ce05dab464d1513d86a7c661a2442daceb4\",\"is_required\":1,\"failure_policy\":\"block\",\"status\":\"succeeded\",\"evidence_status\":\"complete\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:40.694\",\"completed_at\":\"2026-08-24 11:47:40.694\"},{\"sequence_no\":10,\"stage_key\":\"deterministic_rendering\",\"input_schema_version\":\"deterministic_rendering-input.v1\",\"output_schema_version\":\"deterministic_rendering-output.v1\",\"component_key\":\"ffmpeg-renderer\",\"component_version\":\"ffmpeg.application-configured.v1\",\"model_revision\":null,\"prompt_version\":null,\"timeout_seconds\":1800,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 2048, \\\"max_output_bytes\\\": 2147483648, \\\"profile_key\\\": \\\"cpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"f994d14218dc249507d1f36f22c6a2339522221d9220638d615385600172f14a\",\"input_hash\":\"2cda7ea234d95fe7d1610fccd9edbae5cbebd6020883d36a7ff51ee7ec46b50c\",\"is_required\":1,\"failure_policy\":\"block\",\"status\":\"succeeded\",\"evidence_status\":\"complete\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:43.346\",\"completed_at\":\"2026-08-24 11:47:43.346\"},{\"sequence_no\":11,\"stage_key\":\"qa_handoff\",\"input_schema_version\":\"qa_handoff-input.v1\",\"output_schema_version\":\"qa_handoff-output.v1\",\"component_key\":\"clipguard-handoff\",\"component_version\":\"clipguard-handoff.v1\",\"model_revision\":null,\"prompt_version\":null,\"timeout_seconds\":600,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 2048, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"cpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"9b5c9134506262fb279548075971d16c30d8d22e26e2e9798058b24d2fb24337\",\"input_hash\":\"b7e4fc838dfafe676177a51fa4dd54b36ce2753978873c72bc5c53b42641071c\",\"is_required\":1,\"failure_policy\":\"block\",\"status\":\"succeeded\",\"evidence_status\":\"partial\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:43.374\",\"completed_at\":\"2026-08-24 11:47:43.374\"}]"
+    },
+    {
+      "name": "optional.failure.visible.and.no.fake.evidence",
+      "pass": true,
+      "detail": "component_unavailable"
+    },
+    {
+      "name": "test.model.adapter.explicitly.labeled",
+      "pass": true,
+      "detail": "{\"sequence_no\":7,\"stage_key\":\"qwen_synthesis\",\"input_schema_version\":\"qwen_synthesis-input.v1\",\"output_schema_version\":\"qwen_synthesis-output.v1\",\"component_key\":\"qwen-adapter\",\"component_version\":\"deterministic-test-adapter.v1\",\"model_revision\":\"deterministic-test-adapter.v1\",\"prompt_version\":\"candidate-discovery.v1\",\"timeout_seconds\":900,\"retry_safe\":1,\"retry_policy\":\"bounded_backoff\",\"attempt_limit\":3,\"cancellation_behavior\":\"cooperative\",\"checkpoint_schema_version\":\"pipeline-checkpoint.v1\",\"resource_profile\":\"{\\\"max_memory_mb\\\": 8192, \\\"max_output_bytes\\\": 67108864, \\\"profile_key\\\": \\\"gpu-medium\\\"}\",\"cache_version\":\"specialist-cache.v1\",\"cache_key\":\"7ff5353b694cf1855307483ebf4463ccb2b7a8da3a1f0d788174c06b7babb0ef\",\"input_hash\":\"a397a2cac629e8d10a8db08e2dec5a82fdd9211680cbdbf22e372293345e8b75\",\"is_required\":1,\"failure_policy\":\"block\",\"status\":\"succeeded\",\"evidence_status\":\"partial\",\"failure_code\":null,\"started_at\":\"2026-08-24 11:47:40.584\",\"completed_at\":\"2026-08-24 11:47:40.584\"}"
+    },
+    {
+      "name": "pipeline.created.F36.plan.execution.F45.version",
+      "pass": true,
+      "detail": "1|succeeded|172|145|369|43"
+    },
+    {
+      "name": "compatible.repeat.reuses.scoped.cache",
+      "pass": true,
+      "detail": "cached=7;lineage=1|2"
+    },
+    {
+      "name": "cache.has.no.cross.context.leaks",
+      "pass": true,
+      "detail": "leaks=0"
+    },
+    {
+      "name": "preview.is.inspectable.before.confirmation",
+      "pass": true,
+      "detail": "{\"plan\":{\"edit_plan_id\":3,\"workspace_id\":166,\"project_id\":142,\"video_id\":172,\"media_asset_id\":431,\"clip_candidate_id\":96,\"guideline_version_id\":null,\"generation_run_id\":96,\"parent_edit_version_id\":145,\"release_snapshot_id\":43,\"policy_version_id\":1,\"created_by_user_id\":180,\"request_id\":\"plan-create-1787572046623\",\"idempotency_key\":\"plan-create-1787572046623\",\"schema_version\":\"edit-plan.v1\",\"proposal_schema_version\":\"edit-plan-proposal.v1\",\"context_schema_version\":\"context-envelope.v1\",\"exact_context\":{\"schema_version\":\"context-envelope.v1\",\"request_id\":\"plan-create-1787572046623\",\"user_id\":180,\"workspace_id\":166,\"project_id\":142,\"video_id\":172,\"media_asset_id\":431,\"clip_candidate_id\":96,\"edit_version_id\":145,\"guideline_version_id\":null,\"generation_run_id\":96,\"processing_job_id\":369,\"release_snapshot_id\":43,\"project_defaults_revision\":1,\"policy_version_id\":1},\"base_state\":{\"schema_version\":\"edit-state.v1\",\"source_start_ms\":0,\"source_end_ms\":4000,\"hook_text\":\"A quick look at this video.\",\"captions_enabled\":false,\"caption_style_id\":1,\"caption_placement\":\"auto\",\"source_text_policy\":\"auto\",\"caption_cues\":[],\"reframe_mode\":\"auto\",\"music_asset_id\":null,\"music_mix_percent\":20,\"speech_ducking_enabled\":true,\"beat_sync_strength\":\"balanced\"},\"actions\":[{\"action_type\":\"set_hook_text\",\"scope\":\"clip\",\"parameters\":{\"hook_text\":\"A verified structured-plan hook\"},\"reason\":\"Grounded hook adjustment requested by the user\",\"evidence\":[{\"kind\":\"user_instruction\",\"start_ms\":0,\"end_ms\":1000,\"reference\":\"user:editor\"}]}],\"affected_properties\":[\"hook_text\"],\"preserved_properties\":[\"boundaries\",\"captions\",\"music\",\"reframe\"],\"preserved_locks\":[],\"evidence\":[{\"kind\":\"user_instruction\",\"start_ms\":0,\"end_ms\":1000,\"reference\":\"user:editor\"}],\"assumptions\":[\"The selected clip identity and its source interval remain unchanged\"],\"reason\":\"Apply one inspectable hook-text change\",\"confirmation_required\":true,\"preview\":{\"changes\":[{\"action_type\":\"set_hook_text\",\"scope\":\"clip\",\"parameters\":{\"hook_text\":\"A verified structured-plan hook\"},\"affected_properties\":[\"hook_text\"],\"evidence\":[{\"kind\":\"user_instruction\",\"start_ms\":0,\"end_ms\":1000,\"reference\":\"user:editor\"}]}],\"affected_properties\":[\"hook_text\"],\"preserved_properties\":[\"boundaries\",\"captions\",\"music\",\"reframe\"],\"preserved_locks\":[],\"assumptions\":[\"The selected clip identity and its source interval remain unchanged\"],\"confirmation_required\":true},\"plan_checksum\":\"e7e1158f01b221d4d7a873c112f3eea9f94437108440cb3eb266f1380c1178e2\",\"status\":\"awaiting_confirmation\",\"validation_error_code\":null,\"confirmed_by_user_id\":null,\"validated_at\":\"2026-08-24 11:47:49.855\",\"confirmed_at\":null,\"executed_at\":null,\"rejected_at\":null,\"created_at\":\"2026-08-24 11:47:49.855\",\"display_name\":\"Foundation owner\",\"event_count\":1,\"idempotent_replay\":false}}"
+    },
+    {
+      "name": "confirmation.required.zero.side.effects",
+      "pass": true,
+      "detail": "{\"error\":\"confirmation_required\",\"message\":\"Confirm this plan before applying it.\"}"
+    },
+    {
+      "name": "confirmed.plan.executes.safe.immutable.edit",
+      "pass": false,
+      "detail": "{\"edit_plan_id\":3,\"edit_plan_execution_id\":3,\"edit_version_id\":147,\"processing_job_id\":371,\"render_job_id\":138,\"side_effects\":{\"edit_version_id\":147,\"processing_job_id\":371,\"render_job_id\":138,\"affected_properties\":[\"hook_text\"],\"preserved_properties\":[\"boundaries\",\"captions\",\"music\",\"reframe\"]},\"idempotent_replay\":false}"
+    },
+    {
+      "name": "execution.idempotency.prevents.double.apply",
+      "pass": true,
+      "detail": "{\"edit_plan_id\":3,\"execution\":{\"edit_plan_execution_id\":3,\"processing_job_id\":371,\"edit_version_id\":147,\"outcome\":\"succeeded\"},\"idempotent_replay\":true}"
+    },
+    {
+      "name": "unknown.and.model.identity.fail.closed",
+      "pass": true,
+      "detail": "bad={\"error\":\"validation_error\",\"message\":\"unknown_action\"};forged={\"error\":\"validation_error\",\"message\":\"model_supplied_trusted_identity\"}"
+    },
+    {
+      "name": "stale.plan.cannot.overwrite.newer.version",
+      "pass": true,
+      "detail": "{\"error\":\"stale_edit_version\",\"message\":\"A newer edit version exists. Refresh, merge, or retry.\"}"
+    },
+    {
+      "name": "authorization.hides.plan.and.pipeline.context",
+      "pass": true,
+      "detail": "plan=404;pipeline=404"
+    },
+    {
+      "name": "database.blocks.plan.action.rewrite",
+      "pass": true,
+      "detail": "ERROR 1644 (45000) at line 1: edit_plan_actions are immutable\r\n"
+    },
+    {
+      "name": "F37.F45.F48.lineage.remains.exact",
+      "pass": true,
+      "detail": "leaks=0"
+    }
+  ]
+}

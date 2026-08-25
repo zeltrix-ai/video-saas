@@ -1,0 +1,5 @@
+tables=8
+immutable_triggers=3
+job_types=1
+stage_policies=14
+result=PASS

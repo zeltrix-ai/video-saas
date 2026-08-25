@@ -1,0 +1,16 @@
+test_catalog_status_cannot_exceed_indexed_evidence (tests.unit.test_quality_gates.QualityGateUnitTests.test_catalog_status_cannot_exceed_indexed_evidence) ... ok
+test_critical_regression_blocks_higher_average (tests.unit.test_quality_gates.QualityGateUnitTests.test_critical_regression_blocks_higher_average) ... ok
+test_decision_identity_changes_when_evidence_content_changes (tests.unit.test_quality_gates.QualityGateUnitTests.test_decision_identity_changes_when_evidence_content_changes) ... ok
+test_evaluated_requires_frozen_inputs_and_t4 (tests.unit.test_quality_gates.QualityGateUnitTests.test_evaluated_requires_frozen_inputs_and_t4) ... ok
+test_locked_registry_declares_complete_gate_metadata (tests.unit.test_quality_gates.QualityGateUnitTests.test_locked_registry_declares_complete_gate_metadata) ... ok
+test_registry_mutation_fails_closed (tests.unit.test_quality_gates.QualityGateUnitTests.test_registry_mutation_fails_closed) ... ok
+test_required_report_dimensions_are_preserved (tests.unit.test_quality_gates.QualityGateUnitTests.test_required_report_dimensions_are_preserved) ... ok
+test_subjective_change_requires_completed_human_review (tests.unit.test_quality_gates.QualityGateUnitTests.test_subjective_change_requires_completed_human_review) ... ok
+test_thresholds_must_predate_the_run (tests.unit.test_quality_gates.QualityGateUnitTests.test_thresholds_must_predate_the_run) ... ok
+test_unauthorized_role_cannot_issue_decision (tests.unit.test_quality_gates.QualityGateUnitTests.test_unauthorized_role_cannot_issue_decision) ... ok
+test_unknown_fields_fail_closed (tests.unit.test_quality_gates.QualityGateUnitTests.test_unknown_fields_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.107s
+
+OK

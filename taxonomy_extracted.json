@@ -1,0 +1,2020 @@
+{
+  "source": "E:\\Clip SAAS\\AI_Clipping_Niche_Market_Taxonomy-1.docx",
+  "table_count": 26,
+  "tables": [
+    {
+      "index": 0,
+      "preceding_paragraphs": [
+        "25 major categories • 237 distinct sub-niches • Research snapshot: August 2026",
+        "How to read this document",
+        "Niche / user type: the creator, organization, media operation, or content vertical that may need clipping.",
+        "Typical source content: the long-form video, livestream, broadcast, recording, or catalog being clipped.",
+        "Typical clipping style: the moments that users in that niche are usually trying to extract.",
+        "AI signals to prioritize: what an AI clipping system should detect to produce good candidates for that niche.",
+        "Scope note. No internet taxonomy can literally enumerate every possible clipping use case because creators constantly invent new formats. This document therefore aims for practical market completeness: it covers the major commercial, creator, media, education, entertainment, sports, institutional, and archive-based clipping niches, plus detailed sub-niches within them.",
+        "Core clipping patterns that appear across niches"
+      ],
+      "rows": [
+        [
+          "Clipping pattern",
+          "What it means"
+        ],
+        [
+          "Highlight clipping",
+          "Find the objectively strongest event: goal, clutch, reveal, result, win, dramatic action."
+        ],
+        [
+          "Reaction clipping",
+          "Find laughter, shock, anger, excitement, surprise, celebration, or other high-energy responses."
+        ],
+        [
+          "Quote / hot-take clipping",
+          "Extract a complete, memorable statement that can stand alone."
+        ],
+        [
+          "Educational clipping",
+          "Extract one self-contained definition, example, framework, tip, or solved problem."
+        ],
+        [
+          "Story clipping",
+          "Extract a mini narrative with setup, conflict/tension, and payoff."
+        ],
+        [
+          "Product / conversion clipping",
+          "Extract demonstrations, benefits, testimonials, objections, results, offers, and CTAs."
+        ],
+        [
+          "Search-driven clipping",
+          "Find every occurrence of a person, object, topic, event, phrase, action, product, or scene."
+        ],
+        [
+          "Teaser clipping",
+          "Build curiosity without giving away the full payoff; drive viewers to the long-form source."
+        ],
+        [
+          "Compilation clipping",
+          "Collect several related events into a theme-based montage or best-of sequence."
+        ],
+        [
+          "Recap clipping",
+          "Compress a long event, webinar, match, stream, episode, or conference into key moments."
+        ],
+        [
+          "Platform-native clipping",
+          "Reframe and edit for TikTok, Reels, Shorts, LinkedIn, X, Facebook, or other destinations."
+        ],
+        [
+          "Archive resurfacing",
+          "Search large owned/licensed libraries and repurpose old content around current topics or anniversaries."
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "preceding_paragraphs": [
+        "Niche / user type: the creator, organization, media operation, or content vertical that may need clipping.",
+        "Typical source content: the long-form video, livestream, broadcast, recording, or catalog being clipped.",
+        "Typical clipping style: the moments that users in that niche are usually trying to extract.",
+        "AI signals to prioritize: what an AI clipping system should detect to produce good candidates for that niche.",
+        "Scope note. No internet taxonomy can literally enumerate every possible clipping use case because creators constantly invent new formats. This document therefore aims for practical market completeness: it covers the major commercial, creator, media, education, entertainment, sports, institutional, and archive-based clipping niches, plus detailed sub-niches within them.",
+        "Core clipping patterns that appear across niches",
+        "1. Gaming & Game Streaming",
+        "15 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Tactical FPS streamers (Valorant, CS2, R6)",
+          "Twitch/Kick/YouTube VODs, local gameplay",
+          "Aces, multi-kills, clutch rounds, headshots, last-second defuses, reaction peaks",
+          "Game-UI/event detection + action intensity + streamer reaction"
+        ],
+        [
+          "Battle royale streamers (Fortnite, PUBG, Apex, Warzone)",
+          "Full matches and live VODs",
+          "Squad wipes, final-circle fights, rare snipes, wins, funny deaths, chaotic escapes",
+          "Combat spikes + placement/win UI + facecam/audio reaction"
+        ],
+        [
+          "MOBA streamers (LoL, Dota 2)",
+          "Long matches and streams",
+          "Teamfight wins, outplays, steals, pentakills, base races, throws, reactions",
+          "Game-state change + kill feed + caster/player reaction"
+        ],
+        [
+          "Sports-game creators (EA FC, NBA 2K, Madden, MLB)",
+          "Gameplay VODs and recorded matches",
+          "Late winners, comeback sequences, skill moves, saves, rage, pack/opening reactions",
+          "Scoreboard/OCR + time remaining + emotion"
+        ],
+        [
+          "Fighting-game creators",
+          "Matches, tournaments, practice streams",
+          "Perfects, KOs, comebacks, parries, combo showcases, pop-offs",
+          "Round state + health bars + rapid action + crowd/player reaction"
+        ],
+        [
+          "Racing-game creators",
+          "Races and sim streams",
+          "Overtakes, crashes, photo finishes, saves, fastest laps, rage",
+          "Track position + speed change + crash/action detection"
+        ],
+        [
+          "Sandbox creators (Minecraft, Roblox)",
+          "Long-form gameplay, challenges, SMPs",
+          "Build reveals, rare finds, deaths, pranks, funny interactions, challenge milestones",
+          "Scene change + object recognition + dialogue/context"
+        ],
+        [
+          "Open-world/RP creators (GTA RP, Red Dead RP)",
+          "Roleplay streams",
+          "Funny dialogue, confrontations, chases, betrayals, character moments, police encounters",
+          "Dialogue semantics + emotion + action/context"
+        ],
+        [
+          "Horror-game streamers",
+          "Gameplay streams",
+          "Jump scares, panic, near-deaths, monster encounters, funny fear reactions",
+          "Audio spikes + facecam emotion + event detection"
+        ],
+        [
+          "MMO/RPG streamers",
+          "Raids, questing, boss fights",
+          "Boss kills, rare drops, wipes, lore reactions, build milestones",
+          "Boss/state detection + loot/UI OCR + reaction"
+        ],
+        [
+          "Speedrunners",
+          "Speedruns and attempts",
+          "World-record pace, skips, mistakes, clutch saves, finish reaction",
+          "Timer/OCR + route milestones + reaction"
+        ],
+        [
+          "Esports broadcasts",
+          "Tournament broadcasts",
+          "Round-winning plays, upset moments, caster calls, crowd reactions, trophy moments",
+          "Game events + commentary excitement + scoreboard context"
+        ],
+        [
+          "Game review/commentary channels",
+          "YouTube long-form reviews",
+          "Strong opinions, comparisons, jokes, verdicts, key gameplay examples",
+          "Transcript hooks + referenced gameplay + sentiment"
+        ],
+        [
+          "Gaming podcasts/shows",
+          "Video podcasts and panels",
+          "Hot takes, leaks/speculation, debates, funny stories, predictions",
+          "Semantic topic extraction + speaker reaction"
+        ],
+        [
+          "Challenge/speedbuild creators",
+          "Recorded challenge videos",
+          "Setup, failure, breakthrough, reveal, final result",
+          "Narrative structure + milestone detection"
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "preceding_paragraphs": [
+        "Typical clipping style: the moments that users in that niche are usually trying to extract.",
+        "AI signals to prioritize: what an AI clipping system should detect to produce good candidates for that niche.",
+        "Scope note. No internet taxonomy can literally enumerate every possible clipping use case because creators constantly invent new formats. This document therefore aims for practical market completeness: it covers the major commercial, creator, media, education, entertainment, sports, institutional, and archive-based clipping niches, plus detailed sub-niches within them.",
+        "Core clipping patterns that appear across niches",
+        "1. Gaming & Game Streaming",
+        "15 sub-niches",
+        "2. Livestreaming Beyond Gaming",
+        "8 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Just Chatting streamers",
+          "Twitch/Kick/YouTube live VODs",
+          "Hot takes, funny stories, arguments, confessions, chat interactions, reaction peaks",
+          "Speech semantics + emotion + chat spikes"
+        ],
+        [
+          "IRL streamers",
+          "Walking/travel/event livestreams",
+          "Unexpected encounters, funny public moments, reveals, conflict, emotional reactions",
+          "Scene/action + audio + face/people tracking"
+        ],
+        [
+          "Reaction streamers",
+          "Live reactions to videos/events",
+          "Shock, laughter, disagreement, key commentary, synchronized source/reaction moments",
+          "Face emotion + audio energy + source-event alignment"
+        ],
+        [
+          "Watch-party creators",
+          "Sports/esports/entertainment watch-alongs",
+          "Goals/wins/reveals + creator reaction",
+          "External-event timing + reaction synchronization"
+        ],
+        [
+          "Live shopping hosts",
+          "TikTok/Instagram/Facebook live commerce",
+          "Product demos, price reveals, testimonials, urgency, Q&A answers",
+          "Product detection + sales phrases + engagement spikes"
+        ],
+        [
+          "Live educational streamers",
+          "Coding, study, art, tutorials",
+          "Breakthrough explanations, mistakes/fixes, concise lessons, Q&A",
+          "Topic segmentation + instructional completeness"
+        ],
+        [
+          "Live music/DJ streams",
+          "Performance streams",
+          "Drops, transitions, solos, crowd/host reactions, signature moments",
+          "Beat/audio structure + crowd response + scene change"
+        ],
+        [
+          "Virtual events/community streams",
+          "Online communities, launches, AMAs",
+          "Announcements, reactions, memorable answers, milestones",
+          "Speaker/topic detection + applause/chat spike"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "preceding_paragraphs": [
+        "Scope note. No internet taxonomy can literally enumerate every possible clipping use case because creators constantly invent new formats. This document therefore aims for practical market completeness: it covers the major commercial, creator, media, education, entertainment, sports, institutional, and archive-based clipping niches, plus detailed sub-niches within them.",
+        "Core clipping patterns that appear across niches",
+        "1. Gaming & Game Streaming",
+        "15 sub-niches",
+        "2. Livestreaming Beyond Gaming",
+        "8 sub-niches",
+        "3. Podcasts & Conversation Content",
+        "14 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Interview podcasts",
+          "Video podcast episodes",
+          "Strong answers, personal stories, surprising claims, vulnerable moments",
+          "Question-answer boundaries + emotion + standalone coherence"
+        ],
+        [
+          "Solo podcasts",
+          "Talking-head episodes",
+          "Hot takes, frameworks, stories, lessons, quotable statements",
+          "Hook/value detection + semantic segmentation"
+        ],
+        [
+          "Comedy podcasts",
+          "Multi-host shows",
+          "Punchlines, riffs, callbacks, laughter bursts, absurd stories",
+          "Laughter + conversational payoff"
+        ],
+        [
+          "Business podcasts",
+          "Founder/executive interviews",
+          "Growth lessons, failures, tactics, contrarian opinions, numbers",
+          "Business-topic semantics + quote strength"
+        ],
+        [
+          "Finance/investing podcasts",
+          "Market and personal-finance shows",
+          "Predictions, thesis statements, warnings, explanations, debates",
+          "Financial entities + strong claims + context integrity"
+        ],
+        [
+          "True-crime podcasts",
+          "Narrative video/audio podcasts",
+          "Revelations, suspense peaks, evidence explanations, cliffhangers",
+          "Narrative tension + key fact extraction"
+        ],
+        [
+          "Sports podcasts",
+          "Panel and interview shows",
+          "Predictions, controversial takes, player debates, breaking reactions",
+          "Named entities + debate intensity"
+        ],
+        [
+          "Pop-culture/celebrity podcasts",
+          "Entertainment talk shows",
+          "Celebrity stories, rumors, reactions, relationship/culture takes",
+          "Entity/topic detection + emotional/social-worthiness"
+        ],
+        [
+          "Tech podcasts",
+          "Product/AI/developer discussions",
+          "Predictions, demos, technical explanations, disagreements",
+          "Topic/value extraction + terminology"
+        ],
+        [
+          "Health/wellness podcasts",
+          "Expert interviews",
+          "Actionable tips, myths, cautionary insights, personal transformations",
+          "Advice extraction + caveat/context preservation"
+        ],
+        [
+          "Faith/spiritual podcasts",
+          "Sermons/interviews/discussions",
+          "Teachings, testimony, inspirational lines, scripture explanation",
+          "Topic segmentation + emotional resonance"
+        ],
+        [
+          "Political/current-affairs podcasts",
+          "Interviews/panels",
+          "Policy claims, debates, sharp exchanges, explanations",
+          "Speaker attribution + claim completeness"
+        ],
+        [
+          "Relationship/advice podcasts",
+          "Advice shows",
+          "Dilemmas, memorable advice, conflict, emotional insight",
+          "Story-question-answer arc"
+        ],
+        [
+          "Audio-first radio shows with cameras",
+          "Studio recordings",
+          "Caller moments, host monologues, jokes, breaking commentary",
+          "Speaker/caller separation + peak detection"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "preceding_paragraphs": [
+        "1. Gaming & Game Streaming",
+        "15 sub-niches",
+        "2. Livestreaming Beyond Gaming",
+        "8 sub-niches",
+        "3. Podcasts & Conversation Content",
+        "14 sub-niches",
+        "4. YouTube Long-Form Channels",
+        "13 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Video essay channels",
+          "10–90 minute essays",
+          "Core thesis, surprising evidence, strongest analogy, conclusion, provocative questions",
+          "Argument structure + visual reference alignment"
+        ],
+        [
+          "Documentary channels",
+          "Long documentaries",
+          "Reveals, emotional scenes, key facts, before/after, dramatic sequences",
+          "Narrative/event grounding + visual storytelling"
+        ],
+        [
+          "Explainer channels",
+          "Science/history/business explainers",
+          "Definitions, surprising facts, analogies, concise explanations",
+          "Educational completeness + visual support"
+        ],
+        [
+          "Tutorial/how-to channels",
+          "Step-by-step videos",
+          "Single useful step, mistake/fix, shortcut, before/after result",
+          "Procedure segmentation + action recognition"
+        ],
+        [
+          "Review channels",
+          "Tech, cars, products, media reviews",
+          "Verdicts, pros/cons, comparisons, tests, surprising findings",
+          "Opinion + product/object alignment"
+        ],
+        [
+          "Challenge/experiment channels",
+          "Large-format YouTube challenges",
+          "Setup, stakes, failures, breakthroughs, winner/reveal",
+          "Narrative beats + emotion"
+        ],
+        [
+          "Prank/social-experiment channels",
+          "Public interaction videos",
+          "Reveal, reaction, escalation, unexpected response",
+          "People/action tracking + dialogue"
+        ],
+        [
+          "Storytime channels",
+          "Personal narratives",
+          "Hook, conflict, twist, payoff, lesson",
+          "Narrative arc detection"
+        ],
+        [
+          "Commentary channels",
+          "Culture/internet commentary",
+          "Strong takes, jokes, evidence clips, conclusions",
+          "Sentiment + argument quality"
+        ],
+        [
+          "Compilation channels (authorized content)",
+          "Owned/licensed source libraries",
+          "Theme-based best moments, fails, wins, reactions",
+          "Semantic/event clustering + deduplication"
+        ],
+        [
+          "DIY/maker channels",
+          "Builds and projects",
+          "Key build step, failure, test, transformation, final reveal",
+          "Object/state change + milestone detection"
+        ],
+        [
+          "Science experiment channels",
+          "Experiments/demonstrations",
+          "Hypothesis, dramatic reaction, result, unexpected finding",
+          "Procedure/result detection"
+        ],
+        [
+          "History channels",
+          "Long history narratives",
+          "Turning points, quotes, surprising facts, maps/visuals",
+          "Named entities + timeline segmentation"
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "preceding_paragraphs": [
+        "2. Livestreaming Beyond Gaming",
+        "8 sub-niches",
+        "3. Podcasts & Conversation Content",
+        "14 sub-niches",
+        "4. YouTube Long-Form Channels",
+        "13 sub-niches",
+        "5. Influencers & Personality Creators",
+        "11 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Lifestyle influencers",
+          "Vlogs, routines, day-in-life videos",
+          "Relatable moments, transformations, tips, aesthetic sequences, emotional beats",
+          "Lifestyle scene recognition + hook/relatability"
+        ],
+        [
+          "Beauty influencers",
+          "Tutorials, reviews, GRWM videos",
+          "Before/after, product result, technique, reaction, recommendation",
+          "Face/product tracking + visual change"
+        ],
+        [
+          "Fashion influencers",
+          "Hauls, styling, runway/review videos",
+          "Outfit reveal, transitions, styling tips, comparisons, reactions",
+          "Garment/person tracking + reveal detection"
+        ],
+        [
+          "Fitness influencers",
+          "Workouts, education, transformations",
+          "Exercise demo, form cue, PR, transformation, motivational quote",
+          "Pose/action detection + instructional semantics"
+        ],
+        [
+          "Travel influencers",
+          "Travel vlogs and guides",
+          "Destination reveals, views, food, reactions, tips, itinerary highlights",
+          "Scene/location + emotion + informational value"
+        ],
+        [
+          "Food influencers",
+          "Restaurant visits, recipes, tastings",
+          "First bite, reaction, recipe step, plating reveal, rating",
+          "Food/object detection + facial/audio reaction"
+        ],
+        [
+          "Parenting/family creators",
+          "Family vlogs and advice",
+          "Milestones, funny moments, parenting lessons, family reactions",
+          "People/event detection + dialogue context"
+        ],
+        [
+          "Relationship/couple creators",
+          "Vlogs, Q&A, challenges",
+          "Banter, reactions, surprises, proposals/reveals, advice",
+          "Conversation + emotion + event"
+        ],
+        [
+          "Motivational creators",
+          "Talks, podcasts, livestreams",
+          "High-impact quote, story, transformation lesson, call to action",
+          "Quote strength + emotional cadence"
+        ],
+        [
+          "Celebrity/public-personality channels",
+          "Interviews, vlogs, behind-the-scenes",
+          "Candid moments, announcements, reactions, memorable quotes",
+          "Entity/person tracking + social-worthiness"
+        ],
+        [
+          "Micro-influencers/UGC creators",
+          "Product/lifestyle content",
+          "Authentic testimonial, demo, hook, objection answer",
+          "Product/speech alignment + conversion cues"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "preceding_paragraphs": [
+        "3. Podcasts & Conversation Content",
+        "14 sub-niches",
+        "4. YouTube Long-Form Channels",
+        "13 sub-niches",
+        "5. Influencers & Personality Creators",
+        "11 sub-niches",
+        "6. Business, Marketing & Sales",
+        "13 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "B2B webinars",
+          "Zoom/Webex/Restream recordings",
+          "Expert insight, customer Q&A, stats, product value, executive quotes",
+          "Speaker focus + standalone insight + lead-generation relevance"
+        ],
+        [
+          "Product demos",
+          "Sales/demo recordings",
+          "Feature reveal, workflow, before/after, use case, customer benefit",
+          "UI/object action + feature-value alignment"
+        ],
+        [
+          "Sales calls/demos (with permission)",
+          "Recorded calls",
+          "Objection handling, discovery insight, strong pitch, customer reaction",
+          "Speaker roles + objection/response detection"
+        ],
+        [
+          "Customer testimonials",
+          "Interview recordings",
+          "Problem, result, quantified outcome, emotional endorsement",
+          "Problem-solution-result extraction"
+        ],
+        [
+          "Case-study interviews",
+          "Customer interviews",
+          "Before/after, implementation insight, metrics, quote-worthy proof",
+          "Evidence + outcome detection"
+        ],
+        [
+          "Founder content",
+          "Founder podcasts, AMAs, updates",
+          "Vision, lessons, mistakes, product philosophy, announcements",
+          "Quote/value detection"
+        ],
+        [
+          "Executive thought leadership",
+          "Panels, interviews, internal/external talks",
+          "Contrarian viewpoint, strategic insight, market prediction",
+          "Professional relevance + statement completeness"
+        ],
+        [
+          "Marketing agency content",
+          "Webinars, audits, trainings",
+          "Tactics, campaign breakdowns, before/after, mistakes",
+          "Actionable insight detection"
+        ],
+        [
+          "SaaS company content",
+          "Demos, webinars, podcasts, events",
+          "Feature education, customer value, workflow tips, product launches",
+          "Product context + CTA suitability"
+        ],
+        [
+          "Recruiting/employer-brand content",
+          "Employee interviews, events",
+          "Culture moments, employee stories, role insights, workplace highlights",
+          "People/sentiment + employer-brand relevance"
+        ],
+        [
+          "Internal communications",
+          "Town halls, all-hands, training",
+          "Announcements, executive messages, policy summaries, recognition",
+          "Speaker/topic segmentation + compliance filters"
+        ],
+        [
+          "Investor relations / earnings media",
+          "Earnings calls, presentations",
+          "Guidance, strategy, milestones, CEO/CFO statements",
+          "Financial topic/claim extraction + attribution"
+        ],
+        [
+          "Consultants/coaches",
+          "Workshops, calls, seminars",
+          "Frameworks, advice, client transformation, Q&A",
+          "Instructional completeness + authority"
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "preceding_paragraphs": [
+        "4. YouTube Long-Form Channels",
+        "13 sub-niches",
+        "5. Influencers & Personality Creators",
+        "11 sub-niches",
+        "6. Business, Marketing & Sales",
+        "13 sub-niches",
+        "7. Education, Courses & Knowledge Creators",
+        "10 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Online course creators",
+          "Course modules",
+          "Definition + example + takeaway, key concept, practical step",
+          "Educational completeness + chapter/topic tagging"
+        ],
+        [
+          "University lecturers",
+          "Lecture recordings",
+          "Core concept, worked example, exam tip, key definition",
+          "Topic segmentation + board/slide awareness"
+        ],
+        [
+          "School teachers/tutors",
+          "Lessons and revision sessions",
+          "Short explanation, memory trick, solved problem, misconception correction",
+          "Pedagogy/value + OCR/math/board context"
+        ],
+        [
+          "Coding educators",
+          "Screen recordings + webcam",
+          "Code fix, concept explanation, debugging insight, before/after output",
+          "Screen/UI understanding + speech"
+        ],
+        [
+          "Language teachers",
+          "Lessons/conversations",
+          "Vocabulary, pronunciation, grammar rule, example dialogue",
+          "ASR + language segmentation"
+        ],
+        [
+          "Career coaches",
+          "Webinars/interviews",
+          "CV/interview tips, negotiation advice, career stories",
+          "Actionable advice + hook"
+        ],
+        [
+          "Exam-prep creators",
+          "Long revision videos",
+          "Formula, shortcut, common error, sample solution",
+          "Topic/problem boundaries"
+        ],
+        [
+          "Academic/research communicators",
+          "Talks, seminars, explainers",
+          "Finding, method insight, surprising result, implication",
+          "Technical topic + evidence"
+        ],
+        [
+          "Corporate L&D",
+          "Training videos",
+          "Policy point, procedure step, safety reminder, knowledge check",
+          "Compliance/topic segmentation"
+        ],
+        [
+          "Conference workshops/masterclasses",
+          "Recorded sessions",
+          "Framework, demo, Q&A answer, exercise result",
+          "Speaker/section detection"
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "preceding_paragraphs": [
+        "5. Influencers & Personality Creators",
+        "11 sub-niches",
+        "6. Business, Marketing & Sales",
+        "13 sub-niches",
+        "7. Education, Courses & Knowledge Creators",
+        "10 sub-niches",
+        "8. Sports, Fitness & Competition",
+        "14 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Professional sports broadcasts",
+          "Licensed match footage",
+          "Goals, touchdowns, wickets, dunks, saves, KOs, overtakes, celebrations",
+          "Scoreboard/event + replay + crowd/audio peaks"
+        ],
+        [
+          "Sports teams/leagues",
+          "Matches, training, interviews",
+          "Highlights, locker-room reaction, player interview, tactical moment",
+          "Player/event recognition + brand-safe selection"
+        ],
+        [
+          "Sports commentary channels",
+          "Watch-alongs, analysis",
+          "Hot takes, tactical breakdowns, predictions, reactions",
+          "Speech + referenced play alignment"
+        ],
+        [
+          "Combat sports",
+          "Fight footage, press conferences",
+          "Knockdowns, submissions, exchanges, staredowns, quotes",
+          "Action intensity + round context"
+        ],
+        [
+          "Motorsport",
+          "Races, onboard, interviews",
+          "Overtakes, crashes, pit drama, finishes, radio reactions",
+          "Telemetry/position + action"
+        ],
+        [
+          "Cricket",
+          "Matches, analysis",
+          "Wickets, sixes, milestones, appeals, catches, celebrations",
+          "Score/OCR + ball-event context"
+        ],
+        [
+          "Football/soccer",
+          "Matches, analysis",
+          "Goals, assists, saves, skills, fouls, celebrations, manager reactions",
+          "Ball/player tracking + scoreboard"
+        ],
+        [
+          "Basketball",
+          "Games, analysis",
+          "Dunks, buzzer-beaters, blocks, ankle-breakers, runs, bench reaction",
+          "Clock/score + action"
+        ],
+        [
+          "American football",
+          "Games, analysis",
+          "Touchdowns, interceptions, sacks, catches, celebrations",
+          "Play segmentation + scoreboard"
+        ],
+        [
+          "Tennis/racket sports",
+          "Matches",
+          "Aces, long rallies, match points, trick shots, emotional reactions",
+          "Score + rally duration/action"
+        ],
+        [
+          "Fitness competitions",
+          "CrossFit/bodybuilding/powerlifting",
+          "PRs, finishes, posing, transformation, crowd reaction",
+          "Pose/action + event result"
+        ],
+        [
+          "Extreme/action sports",
+          "Skate, surf, snow, BMX",
+          "Tricks, crashes, saves, landings, POV moments",
+          "Motion/action quality + reaction"
+        ],
+        [
+          "Chess and mind sports",
+          "Broadcasts/streams",
+          "Blunders, brilliant moves, time scrambles, reactions",
+          "Board-state/engine signal + commentary"
+        ],
+        [
+          "Esports",
+          "Game broadcasts",
+          "Game-winning plays, clutches, caster calls, player/crowd reaction",
+          "Game-state + commentary + crowd"
+        ]
+      ]
+    },
+    {
+      "index": 9,
+      "preceding_paragraphs": [
+        "6. Business, Marketing & Sales",
+        "13 sub-niches",
+        "7. Education, Courses & Knowledge Creators",
+        "10 sub-niches",
+        "8. Sports, Fitness & Competition",
+        "14 sub-niches",
+        "9. Entertainment, Film & Television",
+        "14 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Movies (licensed/owned)",
+          "Feature films",
+          "Action set pieces, emotional scenes, quotes, character moments, teasers",
+          "Character/action/emotion + narrative context"
+        ],
+        [
+          "TV drama series",
+          "Episodes",
+          "Cliffhangers, confrontations, reveals, emotional scenes",
+          "Character/story arc + scene boundaries"
+        ],
+        [
+          "Sitcoms",
+          "Episodes",
+          "Punchlines, reaction shots, recurring jokes, cold opens",
+          "Dialogue timing + laughter/punchline"
+        ],
+        [
+          "Reality TV",
+          "Episodes and extras",
+          "Arguments, eliminations, reveals, confessionals, reactions",
+          "Emotion/conflict + event structure"
+        ],
+        [
+          "Talk shows",
+          "Full episodes",
+          "Guest stories, jokes, games, announcements, emotional exchanges",
+          "Speaker/topic + audience response"
+        ],
+        [
+          "Late-night shows",
+          "Monologues, interviews, sketches",
+          "Jokes, topical bits, celebrity answers, sketches",
+          "Comedy payoff + topic relevance"
+        ],
+        [
+          "Award shows",
+          "Broadcasts",
+          "Speeches, wins, red-carpet moments, reactions, performances",
+          "Person/event recognition + applause"
+        ],
+        [
+          "Red carpet / premiere coverage",
+          "Interviews and arrivals",
+          "Fashion reveals, quotes, reunions, reactions",
+          "Person recognition + social-worthiness"
+        ],
+        [
+          "Documentaries",
+          "Films/episodes",
+          "Key revelations, human stories, striking visuals, quotes, teasers",
+          "Narrative + visual/emotional salience"
+        ],
+        [
+          "Animation",
+          "Films/series",
+          "Funny scenes, action, emotional beats, kid-attractive moments",
+          "Scene/action/character understanding"
+        ],
+        [
+          "Anime",
+          "Episodes/films",
+          "Fights, transformations, reveals, emotional speeches, comedy",
+          "Character/action + story context"
+        ],
+        [
+          "Trailers/promotional footage",
+          "Long trailers, BTS",
+          "Teaser sequences, reveals, feature moments",
+          "Trailer pacing + spoiler controls"
+        ],
+        [
+          "Behind-the-scenes / EPK",
+          "Production footage",
+          "Cast moments, stunts, making-of, funny mistakes",
+          "Person/action + novelty"
+        ],
+        [
+          "Entertainment news",
+          "Studio packages/interviews",
+          "Announcements, quotes, reactions, red-carpet clips",
+          "Entity/topic detection"
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "preceding_paragraphs": [
+        "7. Education, Courses & Knowledge Creators",
+        "10 sub-niches",
+        "8. Sports, Fitness & Competition",
+        "14 sub-niches",
+        "9. Entertainment, Film & Television",
+        "14 sub-niches",
+        "10. Music & Performance",
+        "9 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Music videos",
+          "Official videos",
+          "Hook, chorus, dance break, signature visual, lyric moment",
+          "Beat/section detection + visual salience"
+        ],
+        [
+          "Live concerts",
+          "Concert recordings",
+          "Chorus, solo, crowd singalong, entrance, encore",
+          "Music structure + crowd/audio peaks"
+        ],
+        [
+          "DJ sets",
+          "Long sets",
+          "Drops, transitions, crowd peaks, mashups",
+          "Beat/drop detection"
+        ],
+        [
+          "Musician livestreams",
+          "Practice/creation streams",
+          "Song reveal, improvisation, reaction, production insight",
+          "Audio/music + dialogue"
+        ],
+        [
+          "Dance performances",
+          "Rehearsals/shows",
+          "Signature move, formation, drop, solo, finale",
+          "Pose/motion + beat alignment"
+        ],
+        [
+          "Theater/musical performances",
+          "Licensed recordings",
+          "Big number, monologue, applause, dramatic reveal",
+          "Scene/dialogue/music structure"
+        ],
+        [
+          "Stand-up comedy",
+          "Specials/sets",
+          "Jokes, crowd work, punchlines, callbacks",
+          "Setup-punchline + laughter"
+        ],
+        [
+          "Spoken-word/poetry",
+          "Performances",
+          "Powerful stanza, emotional peak, audience reaction",
+          "Speech rhythm + sentiment"
+        ],
+        [
+          "Talent competitions",
+          "Auditions/performances",
+          "Reveal, judge reaction, standout act, elimination",
+          "Performance + reaction + event"
+        ]
+      ]
+    },
+    {
+      "index": 11,
+      "preceding_paragraphs": [
+        "8. Sports, Fitness & Competition",
+        "14 sub-niches",
+        "9. Entertainment, Film & Television",
+        "14 sub-niches",
+        "10. Music & Performance",
+        "9 sub-niches",
+        "11. News, Politics & Public Affairs",
+        "10 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Breaking-news broadcasts",
+          "Newsroom/live coverage",
+          "Key statement, eyewitness clip, major update, dramatic footage",
+          "Topic urgency + speaker attribution"
+        ],
+        [
+          "News interviews",
+          "Long interviews",
+          "Complete answers, confrontations, clarifications, notable quotes",
+          "Question-answer + claim boundaries"
+        ],
+        [
+          "Press conferences",
+          "Government/company/sports briefings",
+          "Announcements, direct answers, tense exchanges",
+          "Speaker/statement extraction"
+        ],
+        [
+          "Political debates",
+          "Debates/town halls",
+          "Exchanges, rebuttals, policy positions, memorable lines",
+          "Speaker attribution + debate context"
+        ],
+        [
+          "Legislative hearings",
+          "Public hearings",
+          "Opening statements, witness answers, sharp exchanges",
+          "Speaker identity + topic/claim extraction"
+        ],
+        [
+          "Election coverage",
+          "Broadcasts and speeches",
+          "Results, concession/victory speeches, key reactions",
+          "Event/timeline + person recognition"
+        ],
+        [
+          "Investigative journalism",
+          "Long reports",
+          "Evidence, revelation, interview quote, key visual",
+          "Fact/evidence segmentation"
+        ],
+        [
+          "Local news",
+          "Broadcast segments",
+          "Community incidents, weather impact, interviews, announcements",
+          "Location/topic + urgency"
+        ],
+        [
+          "Business/financial news",
+          "Market programs",
+          "Market-moving statements, CEO interviews, data explanation",
+          "Financial entities + relevance"
+        ],
+        [
+          "Tech/news commentary",
+          "Long-form analysis",
+          "Major development, opinion, implication, quote",
+          "Topic/entity + insight"
+        ]
+      ]
+    },
+    {
+      "index": 12,
+      "preceding_paragraphs": [
+        "9. Entertainment, Film & Television",
+        "14 sub-niches",
+        "10. Music & Performance",
+        "9 sub-niches",
+        "11. News, Politics & Public Affairs",
+        "10 sub-niches",
+        "12. Events, Conferences & Community",
+        "11 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Industry conferences",
+          "Keynotes/panels",
+          "Announcements, quotes, demos, audience Q&A",
+          "Speaker/topic + applause"
+        ],
+        [
+          "Keynote speeches",
+          "Stage recordings",
+          "Big idea, story, memorable quote, reveal",
+          "Rhetorical structure + audience reaction"
+        ],
+        [
+          "Panel discussions",
+          "Multi-speaker video",
+          "Debates, disagreements, concise answers, predictions",
+          "Speaker diarization + topic"
+        ],
+        [
+          "AMAs/Q&A sessions",
+          "Live/recorded Q&A",
+          "Best questions, surprising answers, actionable advice",
+          "Q&A boundary detection"
+        ],
+        [
+          "Product launch events",
+          "Launch streams",
+          "Product reveal, feature demo, price/date announcement",
+          "Object/UI + announcement detection"
+        ],
+        [
+          "Trade shows/expos",
+          "Booth demos/interviews",
+          "Product demo, reactions, trend insights, quick interviews",
+          "Object/person/topic"
+        ],
+        [
+          "Hackathons/demo days",
+          "Pitches and demos",
+          "Demo payoff, judge feedback, winner moments",
+          "Pitch structure + reaction"
+        ],
+        [
+          "Graduations/ceremonies",
+          "Ceremony recordings",
+          "Speech excerpts, name/milestone moments, reactions",
+          "Event segmentation + person recognition"
+        ],
+        [
+          "Weddings/private events",
+          "Owned footage",
+          "Vows, speeches, first look, dance, reactions",
+          "Emotion/person/event"
+        ],
+        [
+          "Festivals",
+          "Performances/interviews/atmosphere",
+          "Crowd peaks, artist moments, reveals, interviews",
+          "Music/action/crowd"
+        ],
+        [
+          "Community/nonprofit events",
+          "Talks/fundraisers",
+          "Impact story, donor appeal, milestone, testimonial",
+          "Story/emotion + CTA"
+        ]
+      ]
+    },
+    {
+      "index": 13,
+      "preceding_paragraphs": [
+        "10. Music & Performance",
+        "9 sub-niches",
+        "11. News, Politics & Public Affairs",
+        "10 sub-niches",
+        "12. Events, Conferences & Community",
+        "11 sub-niches",
+        "13. Food, Travel & Hospitality",
+        "8 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Recipe creators",
+          "Long recipe videos",
+          "Critical step, transformation, plating, taste test",
+          "Food/object state change"
+        ],
+        [
+          "Restaurant reviewers",
+          "Visits/reviews",
+          "First bite, verdict, price/value, signature dish",
+          "Food + reaction + opinion"
+        ],
+        [
+          "Chef content",
+          "Kitchen demos",
+          "Technique, plating, mistake/fix, reveal",
+          "Procedure + object tracking"
+        ],
+        [
+          "Travel vloggers",
+          "Destination videos",
+          "Scenic reveal, hotel/food reaction, activity, travel tip",
+          "Scene/location + emotion"
+        ],
+        [
+          "Travel guides",
+          "Destination explainers",
+          "Must-see place, cost/tip, warning, itinerary moment",
+          "Location/topic segmentation"
+        ],
+        [
+          "Hotel/resort brands",
+          "Property tours and guest content",
+          "Room reveal, amenities, view, food, testimonial",
+          "Scene/space recognition + luxury cues"
+        ],
+        [
+          "Airline/aviation creators",
+          "Flights/reviews",
+          "Cabin/seat reveal, service, takeoff/landing, verdict",
+          "Object/scene + review"
+        ],
+        [
+          "Cruise/travel experience creators",
+          "Long trip videos",
+          "Cabin, food, port, entertainment, tips",
+          "Scene/topic + reaction"
+        ]
+      ]
+    },
+    {
+      "index": 14,
+      "preceding_paragraphs": [
+        "11. News, Politics & Public Affairs",
+        "10 sub-niches",
+        "12. Events, Conferences & Community",
+        "11 sub-niches",
+        "13. Food, Travel & Hospitality",
+        "8 sub-niches",
+        "14. Fashion, Beauty & Personal Style",
+        "7 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Makeup tutorials",
+          "Long tutorials",
+          "Technique, product application, before/after",
+          "Face region + visual change"
+        ],
+        [
+          "Skincare creators",
+          "Routines/reviews",
+          "Product explanation, application, result, caution",
+          "Product + advice"
+        ],
+        [
+          "Hair creators",
+          "Cuts/color/styling",
+          "Transformation, technique, reveal, reaction",
+          "Before/after + action"
+        ],
+        [
+          "Fashion hauls",
+          "Try-ons",
+          "Outfit reveal, rating, fit comment, styling idea",
+          "Garment/person + opinion"
+        ],
+        [
+          "Styling educators",
+          "Long advice videos",
+          "Rule, comparison, do/don't, transformation",
+          "Visual comparison + advice"
+        ],
+        [
+          "Runway/fashion shows",
+          "Licensed show footage",
+          "Looks, designer finale, celebrity reaction",
+          "Person/garment tracking"
+        ],
+        [
+          "Luxury/watch/jewelry creators",
+          "Reviews/tours",
+          "Close-up, feature, comparison, valuation, reaction",
+          "Object detail + expert commentary"
+        ]
+      ]
+    },
+    {
+      "index": 15,
+      "preceding_paragraphs": [
+        "12. Events, Conferences & Community",
+        "11 sub-niches",
+        "13. Food, Travel & Hospitality",
+        "8 sub-niches",
+        "14. Fashion, Beauty & Personal Style",
+        "7 sub-niches",
+        "15. Technology, Products & Reviews",
+        "8 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Tech reviewers",
+          "Long reviews",
+          "Feature demo, benchmark, verdict, comparison",
+          "Product/UI + opinion"
+        ],
+        [
+          "Smartphone channels",
+          "Reviews/comparisons",
+          "Camera test, performance result, feature, verdict",
+          "Device/output alignment"
+        ],
+        [
+          "PC/hardware channels",
+          "Builds/reviews",
+          "Benchmark, install step, temperature/result, failure/fix",
+          "Screen/data OCR + procedure"
+        ],
+        [
+          "AI/software creators",
+          "Demos/tutorials",
+          "Workflow, prompt/result, feature reveal, productivity insight",
+          "Screen/UI + speech"
+        ],
+        [
+          "Coding/dev channels",
+          "Tutorials/builds",
+          "Bug fix, code concept, deployment moment, result",
+          "Screen/code + narration"
+        ],
+        [
+          "Automotive reviewers",
+          "Car reviews",
+          "Acceleration, interior feature, exhaust, handling, verdict",
+          "Vehicle/action + audio"
+        ],
+        [
+          "Camera/creator-gear reviewers",
+          "Gear reviews",
+          "Image comparison, feature, setup, verdict",
+          "Visual comparison + product"
+        ],
+        [
+          "Tool/DIY product reviewers",
+          "Tests/demos",
+          "Stress test, result, failure, recommendation",
+          "Object/action + outcome"
+        ]
+      ]
+    },
+    {
+      "index": 16,
+      "preceding_paragraphs": [
+        "13. Food, Travel & Hospitality",
+        "8 sub-niches",
+        "14. Fashion, Beauty & Personal Style",
+        "7 sub-niches",
+        "15. Technology, Products & Reviews",
+        "8 sub-niches",
+        "16. Commerce, Brands & Advertising",
+        "10 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "E-commerce brands",
+          "Demos, lives, creator videos",
+          "Problem/solution, product demo, benefit, social proof",
+          "Product + conversion hook"
+        ],
+        [
+          "DTC brands",
+          "Founder/customer/product videos",
+          "Origin story, testimonial, feature, transformation",
+          "Brand narrative + proof"
+        ],
+        [
+          "UGC ad creators",
+          "Long UGC takes",
+          "Hook, pain point, demo, testimonial, CTA",
+          "Ad-structure detection"
+        ],
+        [
+          "Amazon/TikTok Shop sellers",
+          "Live/product videos",
+          "Feature, price, comparison, urgency, FAQ",
+          "Product + sales cue"
+        ],
+        [
+          "Beauty brands",
+          "Tutorials/testimonials",
+          "Application, before/after, creator reaction",
+          "Face/product + transformation"
+        ],
+        [
+          "Food/beverage brands",
+          "Recipes/tastings",
+          "Pour, bite, reaction, recipe use, packaging",
+          "Food/product + sensory reaction"
+        ],
+        [
+          "Fashion brands",
+          "Campaign/BTS/try-ons",
+          "Look reveal, fit, movement, influencer quote",
+          "Garment/person"
+        ],
+        [
+          "Consumer electronics brands",
+          "Launches/demos",
+          "Feature reveal, use case, unboxing, reaction",
+          "Object/UI"
+        ],
+        [
+          "B2B brands",
+          "Webinars/case studies",
+          "Customer result, feature, expert insight, CTA",
+          "Business value + proof"
+        ],
+        [
+          "Ad agencies",
+          "Campaign case studies",
+          "Creative idea, result metric, before/after, testimonial",
+          "Campaign/result extraction"
+        ]
+      ]
+    },
+    {
+      "index": 17,
+      "preceding_paragraphs": [
+        "14. Fashion, Beauty & Personal Style",
+        "7 sub-niches",
+        "15. Technology, Products & Reviews",
+        "8 sub-niches",
+        "16. Commerce, Brands & Advertising",
+        "10 sub-niches",
+        "17. Real Estate, Architecture & Home",
+        "7 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Real-estate agents",
+          "Property tours and market updates",
+          "Exterior reveal, best room, view, price/value, neighborhood tip",
+          "Space/object + sales information"
+        ],
+        [
+          "Luxury property creators",
+          "High-end tours",
+          "Statement feature, view, pool, kitchen, design detail",
+          "Scene salience + luxury cues"
+        ],
+        [
+          "Property developers",
+          "Project walkthroughs",
+          "Progress, amenity, model unit, handover milestone",
+          "Construction/state change"
+        ],
+        [
+          "Interior designers",
+          "Project reveals",
+          "Before/after, design rationale, material/detail",
+          "Visual transformation + commentary"
+        ],
+        [
+          "Architects",
+          "Tours/presentations",
+          "Design concept, feature, problem/solution, model",
+          "Space + expert explanation"
+        ],
+        [
+          "Home renovation creators",
+          "Renovation series",
+          "Demolition, problem, transformation, reveal",
+          "Before/after + milestone"
+        ],
+        [
+          "DIY/home improvement",
+          "How-to videos",
+          "Technique, tool, mistake/fix, result",
+          "Procedure/action"
+        ]
+      ]
+    },
+    {
+      "index": 18,
+      "preceding_paragraphs": [
+        "15. Technology, Products & Reviews",
+        "8 sub-niches",
+        "16. Commerce, Brands & Advertising",
+        "10 sub-niches",
+        "17. Real Estate, Architecture & Home",
+        "7 sub-niches",
+        "18. Automotive & Mobility",
+        "7 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Car reviewers",
+          "Reviews",
+          "Performance, feature, interior, sound, verdict",
+          "Vehicle/action + audio"
+        ],
+        [
+          "Motorcycle creators",
+          "Reviews/rides",
+          "Acceleration, exhaust, handling, POV, verdict",
+          "Motion/audio + reaction"
+        ],
+        [
+          "Car vloggers",
+          "Builds, meets, ownership videos",
+          "Modification reveal, race, breakdown, reaction",
+          "Vehicle/state + emotion"
+        ],
+        [
+          "Motorsport teams",
+          "Race/BTS",
+          "Pit stop, overtake, radio, celebration",
+          "Action + telemetry/event"
+        ],
+        [
+          "Detailing/restoration",
+          "Long transformations",
+          "Dirty-to-clean, repair step, final reveal",
+          "Visual before/after"
+        ],
+        [
+          "EV/transport channels",
+          "Reviews/explainers",
+          "Range test, charging, features, infrastructure insight",
+          "Data + product/action"
+        ],
+        [
+          "Aviation/rail/transport enthusiasts",
+          "Trips/reviews",
+          "Vehicle reveal, ride experience, technical detail, arrival",
+          "Object/scene + commentary"
+        ]
+      ]
+    },
+    {
+      "index": 19,
+      "preceding_paragraphs": [
+        "16. Commerce, Brands & Advertising",
+        "10 sub-niches",
+        "17. Real Estate, Architecture & Home",
+        "7 sub-niches",
+        "18. Automotive & Mobility",
+        "7 sub-niches",
+        "19. Finance, Entrepreneurship & Professional Knowledge",
+        "9 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Personal finance creators",
+          "Long explainers/podcasts",
+          "Money rule, mistake, example, warning, actionable tip",
+          "Financial topic + advice"
+        ],
+        [
+          "Investing creators",
+          "Market breakdowns",
+          "Thesis, catalyst, risk, chart explanation, prediction",
+          "Finance entities + claim context"
+        ],
+        [
+          "Crypto creators",
+          "Streams/explainers",
+          "Market move, thesis, warning, protocol explanation",
+          "Ticker/topic + volatility/context"
+        ],
+        [
+          "Entrepreneurship creators",
+          "Podcasts/videos",
+          "Founder lesson, failure, growth tactic, revenue insight",
+          "Business insight + story"
+        ],
+        [
+          "Marketing creators",
+          "Audits/tutorials",
+          "Tactic, case study, hook, result",
+          "Actionable tactic + proof"
+        ],
+        [
+          "Sales creators",
+          "Roleplays/podcasts",
+          "Objection handling, opener, close, negotiation tip",
+          "Dialogue roles + tactic"
+        ],
+        [
+          "HR/career creators",
+          "Advice/interviews",
+          "Interview answer, CV tip, workplace issue, negotiation",
+          "Advice + scenario"
+        ],
+        [
+          "Legal education creators",
+          "Explainers (not legal advice substitutes)",
+          "Rule explanation, case insight, common mistake",
+          "Topic + caveat preservation"
+        ],
+        [
+          "Accounting/tax educators",
+          "Long explainers",
+          "Rule, example, deadline, common mistake",
+          "Technical completeness + date/context"
+        ]
+      ]
+    },
+    {
+      "index": 20,
+      "preceding_paragraphs": [
+        "17. Real Estate, Architecture & Home",
+        "7 sub-niches",
+        "18. Automotive & Mobility",
+        "7 sub-niches",
+        "19. Finance, Entrepreneurship & Professional Knowledge",
+        "9 sub-niches",
+        "20. Health, Wellness & Medical Communication",
+        "7 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Fitness educators",
+          "Long videos/podcasts",
+          "Exercise cue, myth, programming tip, demonstration",
+          "Pose + advice"
+        ],
+        [
+          "Nutrition educators",
+          "Podcasts/explainers",
+          "Food myth, practical advice, study finding",
+          "Claim/context + food"
+        ],
+        [
+          "Doctors/clinics (educational)",
+          "Interviews/explainers",
+          "General education, myths, warning signs, prevention",
+          "Medical-topic boundaries + safety context"
+        ],
+        [
+          "Mental-wellness creators",
+          "Podcasts/talks",
+          "Coping framework, story, explanation, supportive insight",
+          "Emotion + advice context"
+        ],
+        [
+          "Yoga/mobility creators",
+          "Classes/tutorials",
+          "Pose, sequence, correction, mobility drill",
+          "Pose/action segmentation"
+        ],
+        [
+          "Sports rehab/physio",
+          "Educational demos",
+          "Exercise, form correction, progression, mistake",
+          "Pose + instruction"
+        ],
+        [
+          "Wellness retreats/spas",
+          "Tours/testimonials",
+          "Experience, facility, client reaction, ritual",
+          "Scene + emotion"
+        ]
+      ]
+    },
+    {
+      "index": 21,
+      "preceding_paragraphs": [
+        "18. Automotive & Mobility",
+        "7 sub-niches",
+        "19. Finance, Entrepreneurship & Professional Knowledge",
+        "9 sub-niches",
+        "20. Health, Wellness & Medical Communication",
+        "7 sub-niches",
+        "21. Religion, Spirituality & Inspiration",
+        "5 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Sermons",
+          "Church/mosque/temple/community recordings",
+          "Key teaching, story, memorable line, call to reflection",
+          "Topic + emotional cadence"
+        ],
+        [
+          "Religious lectures",
+          "Long lectures/Q&A",
+          "Explanation, historical context, answer, moral lesson",
+          "Topic segmentation + quotation context"
+        ],
+        [
+          "Testimonies",
+          "Interviews/events",
+          "Transformation story, emotional turning point, lesson",
+          "Narrative arc + emotion"
+        ],
+        [
+          "Spiritual teachers",
+          "Talks/podcasts",
+          "Practice, insight, story, meditation principle",
+          "Advice + standalone coherence"
+        ],
+        [
+          "Faith-based youth content",
+          "Talks/podcasts/events",
+          "Relatable story, Q&A, motivational line",
+          "Audience relevance + emotion"
+        ]
+      ]
+    },
+    {
+      "index": 22,
+      "preceding_paragraphs": [
+        "19. Finance, Entrepreneurship & Professional Knowledge",
+        "9 sub-niches",
+        "20. Health, Wellness & Medical Communication",
+        "7 sub-niches",
+        "21. Religion, Spirituality & Inspiration",
+        "5 sub-niches",
+        "22. Comedy, Memes & Internet Culture",
+        "6 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Stand-up comics",
+          "Sets/specials",
+          "Jokes, crowd work, callbacks",
+          "Setup-punchline + laughter"
+        ],
+        [
+          "Sketch creators",
+          "Long compilations/shows",
+          "Best sketch beat, reveal, character moment",
+          "Scene + comedic payoff"
+        ],
+        [
+          "Improvisation shows",
+          "Long-form improv",
+          "Unexpected line, escalating bit, audience reaction",
+          "Conversation + laughter"
+        ],
+        [
+          "Meme/commentary channels",
+          "Streams/videos",
+          "Reaction, punchline, absurd visual, trend commentary",
+          "Visual/text meme + reaction"
+        ],
+        [
+          "Internet drama/commentary",
+          "Long breakdowns",
+          "Key allegation/response, timeline point, sharp opinion",
+          "Claim attribution + context"
+        ],
+        [
+          "Fails/viral compilations (licensed)",
+          "Owned/licensed footage",
+          "Impact moment, reaction, near miss, payoff",
+          "Action peak + safety filters"
+        ]
+      ]
+    },
+    {
+      "index": 23,
+      "preceding_paragraphs": [
+        "20. Health, Wellness & Medical Communication",
+        "7 sub-niches",
+        "21. Religion, Spirituality & Inspiration",
+        "5 sub-niches",
+        "22. Comedy, Memes & Internet Culture",
+        "6 sub-niches",
+        "23. Kids, Family & Youth Content",
+        "5 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Family channels",
+          "Vlogs/challenges",
+          "Milestones, reactions, games, funny moments",
+          "People/event + age-safe selection"
+        ],
+        [
+          "Kids educational channels",
+          "Lessons/shows",
+          "Song hook, learning point, character moment",
+          "Educational value + visual salience"
+        ],
+        [
+          "Toy/unboxing creators",
+          "Long unboxings",
+          "Reveal, feature, reaction, comparison",
+          "Object + reaction"
+        ],
+        [
+          "Animation for kids",
+          "Episodes",
+          "Funny/action/learning moments",
+          "Character/action + age suitability"
+        ],
+        [
+          "Youth sports",
+          "Matches (with permissions)",
+          "Goals, hits, wins, celebrations, skill moments",
+          "Event/player + privacy controls"
+        ]
+      ]
+    },
+    {
+      "index": 24,
+      "preceding_paragraphs": [
+        "21. Religion, Spirituality & Inspiration",
+        "5 sub-niches",
+        "22. Comedy, Memes & Internet Culture",
+        "6 sub-niches",
+        "23. Kids, Family & Youth Content",
+        "5 sub-niches",
+        "24. Nonprofits, Government & Civic Organizations",
+        "6 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Nonprofits/charities",
+          "Events, interviews, field footage",
+          "Impact story, beneficiary quote, milestone, appeal",
+          "Story/emotion + consent"
+        ],
+        [
+          "NGOs/development organizations",
+          "Field reports/panels",
+          "Project result, community voice, statistic, before/after",
+          "Impact evidence + location"
+        ],
+        [
+          "Government agencies",
+          "Briefings/events",
+          "Service announcement, policy explanation, public information",
+          "Topic + speaker attribution"
+        ],
+        [
+          "Municipal/public meetings",
+          "Meeting recordings",
+          "Decisions, public comments, votes, key explanations",
+          "Agenda/topic + speaker"
+        ],
+        [
+          "Universities/institutions",
+          "Events, lectures, ceremonies",
+          "Research result, keynote quote, student story, milestone",
+          "Institution topic + speaker"
+        ],
+        [
+          "Museums/cultural institutions",
+          "Talks/exhibits/tours",
+          "Artifact story, curator insight, exhibit reveal",
+          "Object + expert commentary"
+        ]
+      ]
+    },
+    {
+      "index": 25,
+      "preceding_paragraphs": [
+        "22. Comedy, Memes & Internet Culture",
+        "6 sub-niches",
+        "23. Kids, Family & Youth Content",
+        "5 sub-niches",
+        "24. Nonprofits, Government & Civic Organizations",
+        "6 sub-niches",
+        "25. Media Libraries, Archives & Clipping Operations",
+        "10 sub-niches"
+      ],
+      "rows": [
+        [
+          "Niche / user type",
+          "Typical source content",
+          "Typical clipping style",
+          "AI signals to prioritize"
+        ],
+        [
+          "Newsroom archive teams",
+          "Large owned broadcast archives",
+          "Search-by-person/topic/event, quote extraction, retrospective packages",
+          "Semantic video search + exact timestamps"
+        ],
+        [
+          "Sports archive teams",
+          "Licensed historical match libraries",
+          "Player moments, records, anniversaries, themed compilations",
+          "Entity/event indexing"
+        ],
+        [
+          "Entertainment studios",
+          "Owned film/TV catalogs",
+          "Promo scenes, character compilations, anniversary clips, teasers",
+          "Rights-aware scene search + spoiler controls"
+        ],
+        [
+          "Creator media teams",
+          "Entire YouTube/podcast catalog",
+          "Evergreen moments, thematic compilations, best-of clips",
+          "Catalog search + deduplication + freshness"
+        ],
+        [
+          "Influencer clipping teams/agencies",
+          "Client long-form catalog",
+          "High-virality moments, hooks, campaigns, platform-specific edits",
+          "Virality scoring + brand profile"
+        ],
+        [
+          "Brand content libraries",
+          "Webinars, ads, events, demos",
+          "Product mention, testimonial, use case, campaign theme",
+          "Brand entity + compliance"
+        ],
+        [
+          "Education archives",
+          "Course/lecture libraries",
+          "Topic-specific microlearning clips",
+          "Concept search + pedagogical completeness"
+        ],
+        [
+          "Religious/media archives",
+          "Sermon/talk libraries",
+          "Topic/verse/theme clips",
+          "Semantic search + context preservation"
+        ],
+        [
+          "Podcast networks",
+          "Multi-show catalogs",
+          "Guest/topic/quote search, promos, cross-show compilations",
+          "Speaker/entity indexing"
+        ],
+        [
+          "Radio networks",
+          "Studio video/audio archives",
+          "Host/caller moments, celebrity interviews, topical reactions",
+          "Speaker/topic + audio-first clipping"
+        ]
+      ]
+    }
+  ]
+}

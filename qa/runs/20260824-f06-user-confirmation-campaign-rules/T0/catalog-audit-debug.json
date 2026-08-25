@@ -1,0 +1,21 @@
+{
+  "catalog_feature_count": 59,
+  "generated_at": "2026-08-24T14:57:24.509960Z",
+  "indexed_feature_count": 15,
+  "schema_version": "f41-catalog-audit.v1",
+  "status": "blocked",
+  "violations": [
+    {
+      "feature_id": "F36",
+      "reason": "indexed artifact hash mismatch"
+    },
+    {
+      "feature_id": "F38",
+      "reason": "indexed artifact hash mismatch"
+    },
+    {
+      "feature_id": "F41",
+      "reason": "indexed artifact hash mismatch"
+    }
+  ]
+}

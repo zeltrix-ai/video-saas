@@ -1,0 +1,10 @@
+test_cache_never_crosses_video_or_workspace_context (tests.component.test_specialist_pipeline_component.SpecialistPipelineComponentTests.test_cache_never_crosses_video_or_workspace_context) ... ok
+test_compatible_release_snapshots_reuse_the_same_manifest_cache (tests.component.test_specialist_pipeline_component.SpecialistPipelineComponentTests.test_compatible_release_snapshots_reuse_the_same_manifest_cache) ... ok
+test_optional_failure_is_visible_and_never_fabricated_complete (tests.component.test_specialist_pipeline_component.SpecialistPipelineComponentTests.test_optional_failure_is_visible_and_never_fabricated_complete) ... ok
+test_required_failure_blocks_every_downstream_adapter (tests.component.test_specialist_pipeline_component.SpecialistPipelineComponentTests.test_required_failure_blocks_every_downstream_adapter) ... ok
+test_typed_fakes_execute_in_contract_order_and_cache_exactly (tests.component.test_specialist_pipeline_component.SpecialistPipelineComponentTests.test_typed_fakes_execute_in_contract_order_and_cache_exactly) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.011s
+
+OK

@@ -1,0 +1,3 @@
+{"stage":"preliminary","case":"f04-shared-worker-race","result":"retained","cause":"always-on worker consumed exact synthetic jobs before the harness one-shot worker","artifact":"t3-api-results.json","product_defect":false}
+{"stage":"preliminary","case":"video-context-shared-queue-order","result":"retained","cause":"project-management batch children preceded the exact-video target in the shared local queue; invocation was interrupted and rerun after drain","artifact":null,"product_defect":false}
+{"stage":"documentation","case":"catalog-baseline-status-validator","result":"fixed","cause":"validator conflated immutable 2026-08-23 manifest baseline with current catalog status","artifact":"scripts/validate_product_specs.ps1","product_defect":true}

@@ -1,0 +1,27 @@
+{
+  "baseline": {
+    "duration_seconds": 12.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "size_bytes": 3398707
+  },
+  "challenger": {
+    "duration_seconds": 12.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "sample_aspect_ratio": "1:1",
+    "size_bytes": 3559358,
+    "title_safe_area_visual_check": "pass",
+    "transcript_evidence_check": "pass"
+  },
+  "human_review": {
+    "status": "pending",
+    "question": "Which opening makes the result and Shopify/AI mechanism clearer in the first two seconds?"
+  }
+}

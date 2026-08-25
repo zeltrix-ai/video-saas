@@ -1,0 +1,1 @@
+{"schema_version":"f05-labels.v1","case_id":"pasted-vague","expected":[{"category":"Preferred","contains":"calm tone","uncertain":true},{"category":"Prohibited","contains":"guaranteed results","uncertain":false},{"category":"Mandatory","contains":"written approval","uncertain":false}],"expected_conflict":false,"injection_case":false}

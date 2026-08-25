@@ -1,0 +1,15 @@
+{
+  "os":"Microsoft Windows NT 10.0.26200.0",
+  "python":"3.11.4",
+  "node":"24.13.0",
+  "php":"8.2.12",
+  "mariadb":"10.4.32",
+  "powershell":"7.6.4",
+  "ffmpeg":"9.0-full_build-www.gyan.dev",
+  "ffprobe":"9.0-full_build-www.gyan.dev",
+  "ollama":"0.32.15",
+  "qwen_model_unchanged":"qwen3-vl:2b-instruct",
+  "worker_requirements_sha256":"F730E3CC6299A5B25B3886991912A1E9AA1E86D2469128C5D1C807FD23FB8A05",
+  "gpu_used":false,
+  "network_cost_usd":0.0
+}

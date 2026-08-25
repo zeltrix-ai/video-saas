@@ -1,0 +1,15 @@
+{
+  "run_id": "20260822-180648-hook-corpus-audit",
+  "status": "complete_reference_only",
+  "started_at_utc": "2026-08-22T18:06:48Z",
+  "completed_at_utc": "2026-08-22T18:15:15Z",
+  "test_tiers": ["T0", "T1", "T2-artifact-validation"],
+  "decision": "admit_as_unverified_reference_not_performance_labels",
+  "manifest_sha256": "C658B894CCF7627646CC5FCDA662C391E9177196DF53F48D1D1471B61741A284",
+  "artifact_hashes": {
+    "family_reasoning": "29C617B3928156D84C34B012431E0EBA8EF509399AE9694108C3825D67ABB416",
+    "corpus_audit": "7F9085BC44887707C2D40DDE0BCA7AC53674C8557F453B2E45092B2E26D54F5E",
+    "niche_profiles": "41E5A168F1E5845AA80BA0E22C85E4501D8FD84653D6E5AE6E09C6AC7C331CCC",
+    "retrieval_policy": "2C7FDA6953819DF0C6665811CA99A27CB71397D7B9A718B5494BC0105C2D502A"
+  }
+}

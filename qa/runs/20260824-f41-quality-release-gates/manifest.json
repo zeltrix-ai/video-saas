@@ -1,0 +1,17 @@
+{
+  "schema_version": "f41-run-manifest.v1",
+  "run_id": "20260824-f41-quality-release-gates",
+  "gate_registry": {
+    "path": "qa/gates/quality-gate-registry.v1.json",
+    "sha256": "16E7717DC179AE8895BCA355F1519F7920147EE8C5B47AF4D7A6C4C3D7C2AA09"
+  },
+  "evaluation_manifest": {
+    "path": "evals/manifests/f40-multi-niche-v1.json",
+    "sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E"
+  },
+  "feature_evidence_index": {
+    "path": "qa/feature-evidence/feature-evidence-index.v2.json",
+    "sha256": "DA2B885B29C5E5C8E792BE6C8FAB386993BFE993AF86A23E4082F67EE843FD5B"
+  },
+  "rollback_sha256": "1CE641F5A6B22BEBBA0C92B414F31F883AFB08972F28BEA3808C27BC4FE1866F"
+}

@@ -1,0 +1,16 @@
+PASS project.created
+PASS center.empty.and.authorized
+PASS upload.idempotent.same.version.job
+PASS pdf.worker.success
+PASS job.exact.context.visible
+PASS concurrent.duplicate.one.version.and.job
+PASS concurrent.document.job.processes.once
+PASS immutable.sequential.version.numbers
+PASS select.current.source.explicit
+PASS outsider.denied.project.and.job
+PASS viewer.can.view.and.download
+PASS viewer.cannot.upload.or.select
+PASS project.context.isolation
+PASS unsupported.empty.oversized.fail.before.job
+PASS database.context.and.current.invariants
+RESULT passed=17 failed=11 evidence=qa/runs/20260824-f05-ai-campaign-rule-extraction/regressions/f04-guidelines-rerun.json

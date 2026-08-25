@@ -1,0 +1,14 @@
+{
+  "schema_version": "qa-environment.v1",
+  "run_id": "20260824-f36-f38-specialist-plan-foundation",
+  "os": "Windows",
+  "timezone": "Asia/Dhaka",
+  "python": "worker/.venv/Scripts/python.exe",
+  "php": "E:/Xamppp/php/php.exe",
+  "mysql": "E:/Xamppp/mysql/bin/mysql.exe",
+  "ffmpeg": "tools/ffmpeg/bin/ffmpeg.exe",
+  "frozen_f40_manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+  "qwen_quality_exercised": false,
+  "t5_available": false,
+  "t6_executed": false
+}

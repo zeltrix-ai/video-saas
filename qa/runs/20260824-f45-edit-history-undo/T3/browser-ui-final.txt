@@ -1,0 +1,15 @@
+Browser: Codex in-app browser
+URL: http://127.0.0.1/takeclipps/#editor
+Title: Editor — takeclipps
+
+Verified visible flow:
+- Project list opened an exact project and displayed stable video identities.
+- Opening Video 54 displayed project, exact video, and candidate identity.
+- Edit clip opened Candidate 27, committed version 1.
+- History appeared as a distinct editor tab.
+- History stated that committed versions are immutable and undo/restore append versions.
+- Current version displayed source kind `regeneration`, actor `Project owner`, and `Current` status.
+- No browser console errors were reported.
+
+This is a read-only UI verification. Stateful edit/undo/restore behavior is
+covered by the deterministic T3 API/database test in results-final.json.

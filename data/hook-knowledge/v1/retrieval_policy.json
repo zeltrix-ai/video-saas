@@ -1,0 +1,26 @@
+{
+  "minimum_output_fields": [
+    "hook_text",
+    "hook_family",
+    "niche",
+    "viewer_desire_or_pain",
+    "mechanism_or_subject",
+    "evidence_timestamps",
+    "payoff_timestamp",
+    "truthfulness_check",
+    "platform_fit_reason",
+    "rejection_reasons"
+  ],
+  "order": [
+    "classify category and niche from full multimodal video evidence",
+    "identify the clip's viewer desire, moment type, proof, stakes, and payoff",
+    "retrieve the niche profile's reasoning-family priorities",
+    "filter families by evidence tags present in the candidate window",
+    "generate new wording from the source facts and platform constraints",
+    "reject unsupported promises, missing payoffs, and generic noun-swaps",
+    "rank surviving hooks and retain reasons and cited evidence"
+  ],
+  "performance_policy": "Platform analytics and paired human review are required before assigning winning weights.",
+  "raw_hook_policy": "Raw hooks are optional linguistic inspiration after reasoning selection; never retrieve by surface similarity alone.",
+  "schema_version": "1.0.0"
+}

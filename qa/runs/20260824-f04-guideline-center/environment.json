@@ -1,0 +1,12 @@
+{
+  "os": "Windows",
+  "php": "8.2.12",
+  "mariadb": "10.4.32",
+  "python": "3.11.4",
+  "pypdf": "6.16.2",
+  "pymysql_reported": "1.4.6",
+  "database": "clip_saas",
+  "web_server": "XAMPP Apache",
+  "worker_mode": "local deterministic --once --skip-qwen for QA",
+  "model_used": false
+}

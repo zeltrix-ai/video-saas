@@ -1,0 +1,72 @@
+{
+  "schema_version": "frozen-evaluation-manifest.v1",
+  "manifest_id": "takeclipps-f40-multi-niche",
+  "version": "v1",
+  "status": "frozen",
+  "frozen_at": "2026-08-24T00:00:00Z",
+  "generator": {
+    "recipe_path": "evals/fixtures/f40-v1/generate_fixtures.ps1",
+    "recipe_sha256": "9CD2FE64AE0FB47423E9483790803C1043FA9C7BDA943DC5BE36758E45209E57",
+    "ffmpeg_version": "9.0-full_build-www.gyan.dev"
+  },
+  "training_registry": {
+    "path": "evals/fixtures/f40-v1/training-registry.json",
+    "sha256": "85EA3019DC99817302E7F2227198708A3AC2C7C0AE79DEC8D8BBA7A87F4F8F10"
+  },
+  "required_coverage": {
+    "niche": ["gaming", "podcast", "education", "commentary", "product", "unclear"],
+    "language": ["en", "bn", "es", "none"],
+    "duration_bucket": ["very_short", "short", "medium", "long_form"],
+    "media_type": ["synthetic_motion", "synthetic_dialogue", "synthetic_screenshare", "synthetic_vertical", "synthetic_product", "synthetic_silence"],
+    "speaker_count": [0, 1, 2],
+    "aspect_ratio": ["16:9", "1:1", "9:16"],
+    "audio_difficulty": ["clean", "mixed_speakers", "noisy", "silent"],
+    "visual_difficulty": ["fast_motion", "speaker_grid", "screenshare", "vertical_bars", "product_motion", "dark_static"],
+    "no_good_clip": [false, true],
+    "split": ["train", "validation", "test"]
+  },
+  "cases": [
+    {
+      "case_id": "gaming-en-very-short", "source_id": "synthetic-source-001", "creator_id": "synthetic-creator-001", "split": "train",
+      "media_path": "evals/fixtures/f40-v1/gaming-en-very-short.mp4", "media_sha256": "5C919C0A3BE7B4FB9139363356984619CC9E6E28918BEF7055C8A3951344443B",
+      "label_path": "evals/fixtures/f40-v1/labels/gaming-en-very-short.json", "label_sha256": "5F15A1F961DC486D032AD661EB154CF03C741696C79F2A4A34B970C10839C23A",
+      "niche": "gaming", "language": "en", "duration_bucket": "very_short", "media_type": "synthetic_motion", "speaker_count": 1, "aspect_ratio": "16:9", "audio_difficulty": "clean", "visual_difficulty": "fast_motion", "no_good_clip": false,
+      "provenance": {"kind": "synthetic", "license": "CC0-1.0", "customer_data": false, "recipe_id": "f40-fixture-gaming-v1"}
+    },
+    {
+      "case_id": "podcast-en-two-speaker", "source_id": "synthetic-source-002", "creator_id": "synthetic-creator-002", "split": "train",
+      "media_path": "evals/fixtures/f40-v1/podcast-en-two-speaker.mp4", "media_sha256": "81D7228BF7467FD79A134CF8A9B2A00D4BC14B883D02933A38B33048B8532359",
+      "label_path": "evals/fixtures/f40-v1/labels/podcast-en-two-speaker.json", "label_sha256": "87950307AF007E72E188A6475D84F0D2D4589D8F000EE6D11D263903161DE2C4",
+      "niche": "podcast", "language": "en", "duration_bucket": "short", "media_type": "synthetic_dialogue", "speaker_count": 2, "aspect_ratio": "1:1", "audio_difficulty": "mixed_speakers", "visual_difficulty": "speaker_grid", "no_good_clip": false,
+      "provenance": {"kind": "synthetic", "license": "CC0-1.0", "customer_data": false, "recipe_id": "f40-fixture-podcast-v1"}
+    },
+    {
+      "case_id": "education-bn-screenshare", "source_id": "synthetic-source-003", "creator_id": "synthetic-creator-003", "split": "validation",
+      "media_path": "evals/fixtures/f40-v1/education-bn-screenshare.mp4", "media_sha256": "936B93070B255507C5BC531A4311D535095DA594F66A7CDA6CEAC7E13BBB6C2E",
+      "label_path": "evals/fixtures/f40-v1/labels/education-bn-screenshare.json", "label_sha256": "A8AA7612BA20838846B32515114F81232A19309B40812936973986ECBF7E7D64",
+      "niche": "education", "language": "bn", "duration_bucket": "short", "media_type": "synthetic_screenshare", "speaker_count": 1, "aspect_ratio": "16:9", "audio_difficulty": "clean", "visual_difficulty": "screenshare", "no_good_clip": false,
+      "provenance": {"kind": "synthetic", "license": "CC0-1.0", "customer_data": false, "recipe_id": "f40-fixture-education-v1"}
+    },
+    {
+      "case_id": "commentary-es-noisy-vertical", "source_id": "synthetic-source-004", "creator_id": "synthetic-creator-004", "split": "validation",
+      "media_path": "evals/fixtures/f40-v1/commentary-es-noisy-vertical.mp4", "media_sha256": "36DCE69D22672693E0A147F03CC933A11F9B849107D791EC229FC78D05061780",
+      "label_path": "evals/fixtures/f40-v1/labels/commentary-es-noisy-vertical.json", "label_sha256": "DF1FF7E961D6356E2A539FADE339FC86D775986295414CF63A549C6941F3D078",
+      "niche": "commentary", "language": "es", "duration_bucket": "medium", "media_type": "synthetic_vertical", "speaker_count": 1, "aspect_ratio": "9:16", "audio_difficulty": "noisy", "visual_difficulty": "vertical_bars", "no_good_clip": false,
+      "provenance": {"kind": "synthetic", "license": "CC0-1.0", "customer_data": false, "recipe_id": "f40-fixture-commentary-v1"}
+    },
+    {
+      "case_id": "product-en-medium", "source_id": "synthetic-source-005", "creator_id": "synthetic-creator-005", "split": "test",
+      "media_path": "evals/fixtures/f40-v1/product-en-medium.mp4", "media_sha256": "722DC0EAE376C9D23C7A0A1973FDBA0201F68912F8544CE9908189F0A904E986",
+      "label_path": "evals/fixtures/f40-v1/labels/product-en-medium.json", "label_sha256": "CFF135951446D44BDE0235EC075C8AF884067B8D9027B3CE10C9E2C9F62A07AA",
+      "niche": "product", "language": "en", "duration_bucket": "medium", "media_type": "synthetic_product", "speaker_count": 1, "aspect_ratio": "16:9", "audio_difficulty": "clean", "visual_difficulty": "product_motion", "no_good_clip": false,
+      "provenance": {"kind": "synthetic", "license": "CC0-1.0", "customer_data": false, "recipe_id": "f40-fixture-product-v1"}
+    },
+    {
+      "case_id": "unclear-none-long-silent", "source_id": "synthetic-source-006", "creator_id": "synthetic-creator-006", "split": "test",
+      "media_path": "evals/fixtures/f40-v1/unclear-none-long-silent.mp4", "media_sha256": "E04D3B7CD1C7EE5F66F9AE29A085DF48D6856FBFD08D312E483D4276F5368DC3",
+      "label_path": "evals/fixtures/f40-v1/labels/unclear-none-long-silent.json", "label_sha256": "B193A81E059889F1DC295E4A9F9F28E0A116E66609A44C14C215C08EF269B199",
+      "niche": "unclear", "language": "none", "duration_bucket": "long_form", "media_type": "synthetic_silence", "speaker_count": 0, "aspect_ratio": "16:9", "audio_difficulty": "silent", "visual_difficulty": "dark_static", "no_good_clip": true,
+      "provenance": {"kind": "synthetic", "license": "CC0-1.0", "customer_data": false, "recipe_id": "f40-fixture-unclear-v1"}
+    }
+  ]
+}

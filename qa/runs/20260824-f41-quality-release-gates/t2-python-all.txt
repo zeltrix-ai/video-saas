@@ -1,0 +1,17 @@
+test_all_frozen_files_hash_and_media_probes_match (test_f40_evaluation_corpus.FrozenEvaluationCorpusComponentTests.test_all_frozen_files_hash_and_media_probes_match) ... ok
+test_real_probe_runs_repeat_manifest_identity_and_compare (test_f40_evaluation_corpus.FrozenEvaluationCorpusComponentTests.test_real_probe_runs_repeat_manifest_identity_and_compare) ... ok
+test_corrupt_encrypted_empty_and_mismatched_documents_fail_closed (test_guideline_document_fixtures.GuidelineFixtureComponentTests.test_corrupt_encrypted_empty_and_mismatched_documents_fail_closed) ... ok
+test_frozen_manifest_hashes_match (test_guideline_document_fixtures.GuidelineFixtureComponentTests.test_frozen_manifest_hashes_match) ... ok
+test_hostile_document_text_remains_literal_data (test_guideline_document_fixtures.GuidelineFixtureComponentTests.test_hostile_document_text_remains_literal_data) ... ok
+test_supported_formats_extract_expected_text (test_guideline_document_fixtures.GuidelineFixtureComponentTests.test_supported_formats_extract_expected_text) ... ok
+test_audit_matches_frozen_pack_claims_without_parity_errors (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_audit_matches_frozen_pack_claims_without_parity_errors) ... ok
+test_every_niche_has_reasoning_profile_without_raw_hook_copy (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_every_niche_has_reasoning_profile_without_raw_hook_copy) ... ok
+test_family_definitions_have_required_reasoning_fields (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_family_definitions_have_required_reasoning_fields) ... ok
+test_frozen_source_hashes_match_manifest (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_frozen_source_hashes_match_manifest) ... ok
+test_current_catalog_is_not_ahead_of_frozen_baseline_index (test_quality_gate_reports.QualityGateReportComponentTests.test_current_catalog_is_not_ahead_of_frozen_baseline_index) ... ok
+test_known_pass_and_each_known_fail_report (test_quality_gate_reports.QualityGateReportComponentTests.test_known_pass_and_each_known_fail_report) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.319s
+
+OK

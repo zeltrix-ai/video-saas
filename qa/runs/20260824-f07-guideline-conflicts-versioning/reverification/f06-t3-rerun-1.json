@@ -1,0 +1,163 @@
+{
+  "run_id": "20260824-f06-user-confirmation-campaign-rules",
+  "generated_at": "2026-08-24T16:24:07.6462394Z",
+  "project_id": 209,
+  "video_id": 231,
+  "guideline_version_id": 348,
+  "batch_id": 24,
+  "campaign_rule_version_ids": [
+    10,
+    11
+  ],
+  "f05_model": "qwen3-vl:2b-instruct",
+  "f05_model_revision": "ea422f1e73652a95479954d8572d3c8c6022f628ce2d38a1a04aae1b7f2d5300",
+  "passed": 29,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "auth.owner",
+      "pass": true,
+      "detail": "201"
+    },
+    {
+      "name": "auth.viewer",
+      "pass": true,
+      "detail": "201"
+    },
+    {
+      "name": "auth.outsider",
+      "pass": true,
+      "detail": "201"
+    },
+    {
+      "name": "project.video.created",
+      "pass": true,
+      "detail": "{\"project_id\":209,\"video_id\":231,\"media_asset_id\":588,\"duration_ms\":15000,\"requested_clip_count\":3,\"clip_count_mode\":\"fixed\",\"status\":\"uploaded\",\"request_id\":\"f06-upload-1787588640279\",\"idempotent_replay\":false}"
+    },
+    {
+      "name": "readable.guideline.source",
+      "pass": true,
+      "detail": "{\"project_id\":209,\"workspace_id\":258,\"guideline_version_id\":348,\"version_no\":1,\"processing_job_id\":599,\"status\":\"queued\",\"request_id\":\"f06-source-1787588640279\",\"idempotent_replay\":false}"
+    },
+    {
+      "name": "f05.proposals.available.non_enforceable",
+      "pass": true,
+      "detail": "status=200;proposals=3;enforceable=0"
+    },
+    {
+      "name": "no.rule.enforceable.before.confirmation",
+      "pass": true,
+      "detail": "NULL"
+    },
+    {
+      "name": "review.saved.39",
+      "pass": true,
+      "detail": "{\"project_id\":209,\"batch_id\":24,\"proposal_id\":39,\"review\":{\"proposal_id\":39,\"decision\":\"edited\",\"category\":\"Preferred\",\"normalized_wording\":\"Use only supportable product claims.\",\"applicability_scope\":\"all_clips\",\"uncertainty_disposition\":\"not_applicable\",\"material_uncertainty\":false,\"user_authored\":true,\"is_enforceable\":true,\"campaign_rule_review_draft_id\":24},\"rules_are_proposals\":true,\"enforceable_rule_count\":0}"
+    },
+    {
+      "name": "review.saved.40",
+      "pass": true,
+      "detail": "{\"project_id\":209,\"batch_id\":24,\"proposal_id\":40,\"review\":{\"proposal_id\":40,\"decision\":\"rejected\",\"category\":\"Mandatory\",\"normalized_wording\":\"All product claims must use approved evidence.\",\"applicability_scope\":\"all_clips\",\"uncertainty_disposition\":\"not_applicable\",\"material_uncertainty\":false,\"user_authored\":false,\"is_enforceable\":false,\"campaign_rule_review_draft_id\":25},\"rules_are_proposals\":true,\"enforceable_rule_count\":0}"
+    },
+    {
+      "name": "review.saved.41",
+      "pass": true,
+      "detail": "{\"project_id\":209,\"batch_id\":24,\"proposal_id\":41,\"review\":{\"proposal_id\":41,\"decision\":\"accepted\",\"category\":\"Preferred\",\"normalized_wording\":\"The tone could be playful when it fits the speaker.\",\"applicability_scope\":\"all_clips\",\"uncertainty_disposition\":\"unresolved\",\"material_uncertainty\":true,\"user_authored\":false,\"is_enforceable\":false,\"campaign_rule_review_draft_id\":26},\"rules_are_proposals\":true,\"enforceable_rule_count\":0}"
+    },
+    {
+      "name": "unresolved.uncertainty.blocks.activation",
+      "pass": true,
+      "detail": "{\"error\":\"material_uncertainty_unresolved\"}"
+    },
+    {
+      "name": "material.uncertainty.explicitly.accepted",
+      "pass": true,
+      "detail": "{\"project_id\":209,\"batch_id\":24,\"proposal_id\":41,\"review\":{\"proposal_id\":41,\"decision\":\"accepted\",\"category\":\"Preferred\",\"normalized_wording\":\"The tone could be playful when it fits the speaker.\",\"applicability_scope\":\"all_clips\",\"uncertainty_disposition\":\"explicitly_accepted\",\"material_uncertainty\":true,\"user_authored\":false,\"is_enforceable\":true,\"campaign_rule_review_draft_id\":26},\"rules_are_proposals\":true,\"enforceable_rule_count\":0}"
+    },
+    {
+      "name": "unauthorized.viewer.cannot.review.or.activate",
+      "pass": true,
+      "detail": "save={\"error\":\"forbidden\",\"message\":\"Your role can review proposals but cannot confirm or activate campaign rules.\"};confirm={\"error\":\"forbidden\",\"message\":\"Your role can review proposals but cannot confirm or activate campaign rules.\"}"
+    },
+    {
+      "name": "outsider.context.hidden",
+      "pass": true,
+      "detail": "{\"error\":\"not_found\"}"
+    },
+    {
+      "name": "authorized.confirmation.activates.immutable.version",
+      "pass": true,
+      "detail": "{\"campaign_rule_version_id\":10,\"project_id\":209,\"campaign_guideline_id\":65,\"guideline_version_id\":348,\"campaign_rule_extraction_batch_id\":24,\"version_no\":1,\"parent_campaign_rule_version_id\":null,\"confirmed_by_user_id\":277,\"confirmer_role_key\":\"owner\",\"proposal_count\":3,\"accepted_count\":1,\"edited_count\":1,\"rejected_count\":1,\"enforceable_count\":2,\"confirmed_at\":\"2026-08-24 16:24:06.346\",\"active_revision\":1,\"active_campaign_rule_version_id\":10,\"status\":\"active\",\"is_active\":true,\"idempotent_replay\":false,\"rules_are_confirmed\":true}"
+    },
+    {
+      "name": "duplicate.confirmation.idempotent",
+      "pass": true,
+      "detail": "{\"campaign_rule_version_id\":10,\"project_id\":209,\"campaign_guideline_id\":65,\"guideline_version_id\":348,\"campaign_rule_extraction_batch_id\":24,\"version_no\":1,\"parent_campaign_rule_version_id\":null,\"confirmed_by_user_id\":277,\"confirmer_role_key\":\"owner\",\"proposal_count\":3,\"accepted_count\":1,\"edited_count\":1,\"rejected_count\":1,\"enforceable_count\":2,\"confirmed_at\":\"2026-08-24 16:24:06.346\",\"active_revision\":1,\"active_campaign_rule_version_id\":10,\"status\":\"active\",\"is_active\":true,\"idempotent_replay\":true,\"rules_are_confirmed\":true}"
+    },
+    {
+      "name": "confirmation.records.exact.actor.context.and.release.lineage",
+      "pass": true,
+      "detail": "258|209|65|348|24|277|owner|1|140|140|138"
+    },
+    {
+      "name": "edited.rule.user.authored.with.lineage",
+      "pass": true,
+      "detail": "{\"campaign_rule_version_item_id\":29,\"campaign_rule_version_id\":10,\"campaign_rule_extraction_batch_id\":24,\"campaign_rule_proposal_id\":39,\"source_guideline_text_anchor_id\":42,\"ordinal_no\":1,\"decision\":\"edited\",\"category\":\"Preferred\",\"normalized_wording\":\"Use only supportable product claims.\",\"applicability_scope\":\"all_clips\",\"applicability\":{\"target\":\"campaign\",\"conditions\":[]},\"severity\":\"high\",\"predicate_key\":\"content\",\"operator_key\":\"must_not\",\"confirmed_action\":\"block\",\"source_uncertainty\":\"clear\",\"source_evidence_kind\":\"direct\",\"uncertainty_disposition\":\"not_applicable\",\"material_uncertainty\":false,\"user_authored\":true,\"is_enforceable\":true,\"source_supporting_quote\":\"Never mention competitor names in any clip.\",\"source_conflict_group\":null,\"created_at\":\"2026-08-24 16:24:06.348\",\"anchor_ordinal\":1,\"page_number\":null,\"section_label\":\"F06 deterministic fixture\",\"char_start\":23,\"char_end\":66,\"anchor_sha256\":\"7b8f0ffc07b774ceca3c68f5b171cde39db4848d3703873c1be910c311888a15\"}"
+    },
+    {
+      "name": "rejected.rule.audit.visible.not.enforced",
+      "pass": true,
+      "detail": "{\"campaign_rule_version_item_id\":30,\"campaign_rule_version_id\":10,\"campaign_rule_extraction_batch_id\":24,\"campaign_rule_proposal_id\":40,\"source_guideline_text_anchor_id\":43,\"ordinal_no\":2,\"decision\":\"rejected\",\"category\":\"Mandatory\",\"normalized_wording\":\"All product claims must use approved evidence.\",\"applicability_scope\":\"all_clips\",\"applicability\":{\"target\":\"campaign\",\"conditions\":[]},\"severity\":\"high\",\"predicate_key\":\"claim\",\"operator_key\":\"must\",\"confirmed_action\":\"require\",\"source_uncertainty\":\"clear\",\"source_evidence_kind\":\"direct\",\"uncertainty_disposition\":\"not_applicable\",\"material_uncertainty\":false,\"user_authored\":false,\"is_enforceable\":false,\"source_supporting_quote\":\"All product claims must use approved evidence.\",\"source_conflict_group\":null,\"created_at\":\"2026-08-24 16:24:06.350\",\"anchor_ordinal\":2,\"page_number\":null,\"section_label\":\"F06 deterministic fixture\",\"char_start\":67,\"char_end\":113,\"anchor_sha256\":\"415d29069f01f4180f294d827aaf119d22a95aceeaa4080220ca2732c890d175\"}"
+    },
+    {
+      "name": "uncertainty.acceptance.audit.visible",
+      "pass": true,
+      "detail": "{\"campaign_rule_version_item_id\":31,\"campaign_rule_version_id\":10,\"campaign_rule_extraction_batch_id\":24,\"campaign_rule_proposal_id\":41,\"source_guideline_text_anchor_id\":44,\"ordinal_no\":3,\"decision\":\"accepted\",\"category\":\"Preferred\",\"normalized_wording\":\"The tone could be playful when it fits the speaker.\",\"applicability_scope\":\"all_clips\",\"applicability\":{\"target\":\"campaign\",\"conditions\":[]},\"severity\":\"low\",\"predicate_key\":\"tone\",\"operator_key\":\"prefer\",\"confirmed_action\":\"prefer\",\"source_uncertainty\":\"uncertain\",\"source_evidence_kind\":\"direct\",\"uncertainty_disposition\":\"explicitly_accepted\",\"material_uncertainty\":true,\"user_authored\":false,\"is_enforceable\":true,\"source_supporting_quote\":\"The tone could be playful when it fits the speaker.\",\"source_conflict_group\":null,\"created_at\":\"2026-08-24 16:24:06.350\",\"anchor_ordinal\":3,\"page_number\":null,\"section_label\":\"F06 deterministic fixture\",\"char_start\":114,\"char_end\":165,\"anchor_sha256\":\"8708cdafc29a4d10e631b785ed1b4c4b70d1412e24758dfb868f8820060069bb\"}"
+    },
+    {
+      "name": "generation.snapshots.exact.active.version",
+      "pass": true,
+      "detail": "10|10|10|10"
+    },
+    {
+      "name": "later.edit.saved.as.draft.not.history.rewrite",
+      "pass": true,
+      "detail": "{\"project_id\":209,\"batch_id\":24,\"proposal_id\":39,\"review\":{\"proposal_id\":39,\"decision\":\"edited\",\"category\":\"Mandatory\",\"normalized_wording\":\"Use only approved, supportable product claims.\",\"applicability_scope\":\"all_clips\",\"uncertainty_disposition\":\"not_applicable\",\"material_uncertainty\":false,\"user_authored\":true,\"is_enforceable\":true,\"campaign_rule_review_draft_id\":24},\"rules_are_proposals\":true,\"enforceable_rule_count\":0}"
+    },
+    {
+      "name": "concurrent.confirmation.one.winner.one.stale",
+      "pass": true,
+      "detail": "[{\"ok\":true,\"result\":{\"campaign_rule_version_id\":11,\"project_id\":209,\"campaign_guideline_id\":65,\"guideline_version_id\":348,\"campaign_rule_extraction_batch_id\":24,\"version_no\":2,\"parent_campaign_rule_version_id\":10,\"confirmed_by_user_id\":277,\"confirmer_role_key\":\"owner\",\"proposal_count\":3,\"accepted_count\":1,\"edited_count\":1,\"rejected_count\":1,\"enforceable_count\":2,\"confirmed_at\":\"2026-08-24 16:24:07.032\",\"active_revision\":2,\"active_campaign_rule_version_id\":11,\"status\":\"active\",\"is_active\":true,\"idempotent_replay\":false,\"rules_are_confirmed\":true}},{\"ok\":false,\"error\":\"stale_confirmation\"}]"
+    },
+    {
+      "name": "historical.idempotent.replay.never.reactivates",
+      "pass": true,
+      "detail": "{\"campaign_rule_version_id\":10,\"project_id\":209,\"campaign_guideline_id\":65,\"guideline_version_id\":348,\"campaign_rule_extraction_batch_id\":24,\"version_no\":1,\"parent_campaign_rule_version_id\":null,\"confirmed_by_user_id\":277,\"confirmer_role_key\":\"owner\",\"proposal_count\":3,\"accepted_count\":1,\"edited_count\":1,\"rejected_count\":1,\"enforceable_count\":2,\"confirmed_at\":\"2026-08-24 16:24:06.346\",\"active_revision\":2,\"active_campaign_rule_version_id\":11,\"status\":\"confirmed\",\"is_active\":false,\"idempotent_replay\":true,\"rules_are_confirmed\":true}"
+    },
+    {
+      "name": "later.confirmation.creates.new.version.old.immutable",
+      "pass": true,
+      "detail": "Use only supportable product claims."
+    },
+    {
+      "name": "cross.project.campaign.batch.rejected",
+      "pass": true,
+      "detail": "{\"error\":\"not_found\"}"
+    },
+    {
+      "name": "proposal.history.preserved.and.audit.complete",
+      "pass": true,
+      "detail": "proposalHash=367a0d0be3266bfb0221ffbd903f0f683cbc87b5dcffbde2d00d5e1e5f021bbb;events=4"
+    },
+    {
+      "name": "confirmed.version.database.immutable",
+      "pass": true,
+      "detail": "ERROR 1644 (45000) at line 1: campaign_rule_versions are immutable\r\n"
+    },
+    {
+      "name": "confirmed.history.database.non_deletable",
+      "pass": true,
+      "detail": "ERROR 1644 (45000) at line 1: campaign_rule_version_items cannot be deleted\r\n"
+    }
+  ]
+}

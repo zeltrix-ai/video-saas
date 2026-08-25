@@ -1,0 +1,26 @@
+{
+  "manifest_version": "1.0.0",
+  "frozen_at_utc": "2026-08-22T17:47:36Z",
+  "cases": [
+    {
+      "case_id": "video1-opening-hook",
+      "asset_id": "local-video1-authorized-test",
+      "authorization_class": "user_supplied_for_local_product_testing",
+      "controlled_storage_reference": "data/inputs/video1.mp4",
+      "source_sha256": "A39C4838F40F2A4103E5D0F14666670E6B93F85B2AAB2079768427BACAB6F9F8",
+      "transcript_reference": "data/colab-results/video1/video1-transcript.json",
+      "transcript_sha256": "839E135E93326718A2833303B11A8E445CAA5D5429FA8062A2123F7F8D85B952",
+      "window_start_seconds": 0.0,
+      "window_end_seconds": 12.0,
+      "spoken_evidence_end_seconds": 7.28,
+      "expected_hook_features": [
+        "quantified_or_specific_outcome",
+        "shopify_or_ai_shopify_mechanism",
+        "evidence_supported_curiosity"
+      ],
+      "forbidden_claims": [
+        "three_tools"
+      ]
+    }
+  ]
+}

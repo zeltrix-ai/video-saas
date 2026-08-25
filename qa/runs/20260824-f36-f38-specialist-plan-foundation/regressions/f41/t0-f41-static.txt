@@ -1,0 +1,42 @@
+PASS edit plan schemas exist
+PASS specialist stage schemas exist
+PASS phase12 migration exists
+PASS edit plan persistence exists
+PASS pipeline persistence exists
+PASS bootstrap loads edit plan service
+PASS api exposes preview confirmation execution
+PASS model trusted ids are rejected
+PASS compiler is application owned
+PASS worker uses specialist pipeline contracts
+PASS worker continues to use F58 job authority
+PASS worker never executes model commands
+PASS editor exposes inspectable plan preview
+PASS canonical contracts mark dependency scope
+14/14 F36/F38 static checks passed
+PASS D020 remains append-only before D021
+PASS D021 explicitly resolves the post-D020 cycle
+PASS D021 preserves F37 partial status
+PASS roadmap declares executable immediate order
+PASS F36 consumes verified non-publication core
+PASS F38 consumes verified non-publication core
+PASS F45 consumes verified non-publication core
+PASS F54 consumes verified non-publication core
+PASS F55 owns deferred publication extension
+PASS F37 retains publication acceptance case
+PASS architecture and workflow distinguish both contexts
+PASS QA matrix requires exact publication identity
+12/12 D021 dependency checks passed
+PASS: 59 unique manifest features (F01-F59).
+PASS: 59 specification files with all required sections.
+PASS: spec titles/domains/baseline statuses and catalog identity/link/domain/phase/current-status vocabulary are valid.
+PASS: 59 catalog rows and 59 roadmap entries, each exactly once.
+PASS: feature dependency references are known, non-self-referential, and acyclic.
+PASS: all local Markdown links resolve and all Fxx references are known.
+PASS: explicitly excluded product features are absent from the manifest.
+
+No syntax errors detected in web/src/EditPlanService.php
+No syntax errors detected in web/src/GenerationService.php
+No syntax errors detected in web/public/api/edit-plans.php
+No syntax errors detected in web/public/api/pipelines.php
+
+T0 failed_commands=0

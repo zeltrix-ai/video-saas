@@ -1,0 +1,23 @@
+{
+  "run_id": "20260823-full-app-audit",
+  "started_local": "2026-08-23",
+  "timezone": "Asia/Dhaka",
+  "base_url": "http://127.0.0.1/takeclipps/",
+  "fixtures": [
+    {
+      "kind": "video",
+      "path": "qa/runs/20260823-structure-phase3/artifacts/scene-silence.mp4",
+      "sha256": "A4D751BE823D78A435D36B6F8C8EFD7CD28325267B94A11F0CEDF4FB481ACBF7"
+    },
+    {
+      "kind": "music",
+      "path": "qa/runs/20260823-audio-beat-phase2/artifacts/120bpm-click.wav",
+      "sha256": "CD1261969027B923DA0E862BE0218ADAAE37B29CDCA9056D5EBD41880420BF91"
+    }
+  ],
+  "preservation": {
+    "existing_user_data": true,
+    "account_erasure": "not_executed",
+    "external_publishing": "not_executed"
+  }
+}

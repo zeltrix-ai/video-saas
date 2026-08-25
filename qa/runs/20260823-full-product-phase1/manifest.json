@@ -1,0 +1,16 @@
+{
+  "version": "phase1-acceptance-v1",
+  "frozen_at_utc": "2026-08-22T20:30:00Z",
+  "cases": [
+    "AUTH-ANON-001",
+    "AUTH-LOGIN-001",
+    "AUTH-CSRF-001",
+    "EDIT-BOUNDS-001",
+    "EDIT-VERSION-001",
+    "CAPTION-COMPLETE-001",
+    "RENDER-CAPTION-001",
+    "GEN-REGRESSION-001"
+  ],
+  "private_media_copied": false,
+  "baseline_run": "20260823-020500-xampp-live-pipeline"
+}

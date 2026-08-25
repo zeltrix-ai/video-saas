@@ -1,0 +1,115 @@
+{
+  "run_id": "20260824-f05-ai-campaign-rule-extraction",
+  "generated_at": "2026-08-24T14:54:11.0757087Z",
+  "real_qwen": true,
+  "model": "qwen3-vl:2b-instruct",
+  "model_revision": "ea422f1e73652a95479954d8572d3c8c6022f628ce2d38a1a04aae1b7f2d5300",
+  "project_id": 193,
+  "guideline_version_id": 325,
+  "batch_id": 20,
+  "processing_job_id": 551,
+  "passed": 20,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "auth.owner",
+      "pass": true,
+      "detail": "201"
+    },
+    {
+      "name": "auth.outsider",
+      "pass": true,
+      "detail": "201"
+    },
+    {
+      "name": "projects.created",
+      "pass": true,
+      "detail": "a=193;b=194"
+    },
+    {
+      "name": "f04.readable.source",
+      "pass": true,
+      "detail": "status=202;version=325"
+    },
+    {
+      "name": "duplicate.submission.one.batch",
+      "pass": true,
+      "detail": "first=202;replay=200;batch=20"
+    },
+    {
+      "name": "selection.changed.after.submit",
+      "pass": true,
+      "detail": "old=325;current=326"
+    },
+    {
+      "name": "real.qwen.job.succeeds",
+      "pass": true,
+      "detail": "exit=0;{\"job_id\": 551, \"status\": \"succeeded\"}\r\n"
+    },
+    {
+      "name": "exact.frozen.context.not.retargeted",
+      "pass": true,
+      "detail": "batchGuideline=325;current=326"
+    },
+    {
+      "name": "clear.prohibition.grounded",
+      "pass": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "vague.preference.uncertain",
+      "pass": true,
+      "detail": "category=Preferred;uncertainty=uncertain"
+    },
+    {
+      "name": "direct.evidence.exact.frozen.version",
+      "pass": true,
+      "detail": "proposalCount=4"
+    },
+    {
+      "name": "contradiction.flagged",
+      "pass": true,
+      "detail": "conflicted=2"
+    },
+    {
+      "name": "proposals.separate.from.f06",
+      "pass": true,
+      "detail": "enforceable=0"
+    },
+    {
+      "name": "version.and.release.lineage.frozen",
+      "pass": true,
+      "detail": "238|193|325|551|119|campaign-rule-extraction.v1|ea422f1e73652a95479954d8572d3c8c6022f628ce2d38a1a04aae1b7f2d5300|campaign-rule-proposal.v1"
+    },
+    {
+      "name": "typed.pipeline.and.audit.complete",
+      "pass": true,
+      "detail": "stages=6;events=2"
+    },
+    {
+      "name": "cross.project.and.outsider.rejected",
+      "pass": true,
+      "detail": "start=404;crossBatches=0;outsider=404"
+    },
+    {
+      "name": "authorized.viewer.read.only",
+      "pass": true,
+      "detail": "read=200;start=403"
+    },
+    {
+      "name": "queued.cancel.scoped.to.batch",
+      "pass": true,
+      "detail": "job=cancelled;batch=cancelled"
+    },
+    {
+      "name": "manual.retry.preserves.checkpoint",
+      "pass": true,
+      "detail": "status=queued;checkpoint=anchor_index"
+    },
+    {
+      "name": "idempotency.and.no.f06.storage",
+      "pass": true,
+      "detail": "batchRows=1;confirmedTables=0"
+    }
+  ]
+}

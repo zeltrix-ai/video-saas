@@ -1,0 +1,21 @@
+{
+  "tables": 90,
+  "foreign_keys": 156,
+  "orphan_total": 0,
+  "invalid_password_hashes": 0,
+  "invalid_session_ids": 0,
+  "duplicate_client_event_ids": 0,
+  "processing_jobs": {
+    "succeeded": 17,
+    "other": 0
+  },
+  "media_assets_checked": 29,
+  "missing_media_asset_files": 0,
+  "training_loop": {
+    "feedback_events": 5,
+    "provenance_rows": 5,
+    "training_examples": 5,
+    "training_labels": 5,
+    "consent_decisions": 5
+  }
+}

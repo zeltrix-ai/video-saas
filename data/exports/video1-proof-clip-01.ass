@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Arial,68,&H00FFFFFF,&H00FFFFFF,&H00101010,&H50000000,-1,0,0,0,100,100,0,0,1,6,2,8,75,75,105,1
+Style: Caption,Arial,57,&H00FFFFFF,&H00FFFFFF,&H00101010,&H70000000,-1,0,0,0,100,100,0,0,1,6,2,2,72,72,260,1
+Style: Accent,Arial,60,&H0000FFFF,&H0000FFFF,&H00101010,&H70000000,-1,0,0,0,100,100,0,0,1,6,2,2,72,72,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:27.28,Title,,0,0,0,,SHOPIFY STORE FOR UNDER $1?
+Dialogue: 0,0:00:00.00,0:00:02.56,Caption,,0,0,0,,TODAY, I WANT TO PUT IT\NTO THE TEST
+Dialogue: 0,0:00:02.56,0:00:05.92,Accent,,0,0,0,,USING ONLY FREE TOOLS\NTO MAKE A SHOPIFY STORE
+Dialogue: 0,0:00:05.92,0:00:08.72,Caption,,0,0,0,,AND SEE HOW MANY PRODUCTS\NI CAN SELL ONLINE
+Dialogue: 0,0:00:08.72,0:00:11.20,Caption,,0,0,0,,BUT I'M SETTING MYSELF\NTHREE RULES
+Dialogue: 0,0:00:11.20,0:00:14.24,Accent,,0,0,0,,NUMBER ONE:\NI MUST USE FREE AI TOOLS
+Dialogue: 0,0:00:14.24,0:00:18.32,Accent,,0,0,0,,KEEP THE TOTAL COST\NUNDER $1
+Dialogue: 0,0:00:18.32,0:00:21.92,Caption,,0,0,0,,NUMBER TWO:\NDO IT ALL FROM MY LAPTOP
+Dialogue: 0,0:00:21.92,0:00:25.36,Caption,,0,0,0,,NUMBER THREE:\NFINISH IN LESS THAN ONE HOUR
+Dialogue: 0,0:00:25.36,0:00:27.28,Accent,,0,0,0,,OKAY — START THE TIMER

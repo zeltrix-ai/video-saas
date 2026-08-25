@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "rule_set_id": "hook-outcome-mechanism-v1",
+  "status": "challenger_pending_human_review",
+  "knowledge_base": {
+    "version": "hook-knowledge-v1",
+    "status": "admitted_as_unverified_reference",
+    "family_reasoning": "config/hook-family-reasoning-v1.json",
+    "niche_profiles": "data/hook-knowledge/v1/niche_profiles.jsonl",
+    "retrieval_policy": "data/hook-knowledge/v1/retrieval_policy.json",
+    "raw_corpus_policy": "Use for niche vocabulary and optional linguistic inspiration only; do not copy mechanically or treat platform/tier fields as measured performance."
+  },
+  "principle": "Prefer hooks that communicate a desirable or surprising outcome, identify the mechanism or subject, and create an evidence-supported curiosity gap.",
+  "scoring_features": [
+    {
+      "id": "specific_outcome",
+      "weight": 0.30,
+      "description": "Names or clearly implies the result a viewer cares about."
+    },
+    {
+      "id": "mechanism_or_subject",
+      "weight": 0.25,
+      "description": "Identifies what produces the result, such as an AI-built Shopify store."
+    },
+    {
+      "id": "first_two_second_clarity",
+      "weight": 0.20,
+      "description": "The result and topic are understandable within the first two seconds."
+    },
+    {
+      "id": "evidence_support",
+      "weight": 0.15,
+      "description": "Every claim is supported by speech, on-screen evidence, or surrounding context."
+    },
+    {
+      "id": "curiosity_gap",
+      "weight": 0.10,
+      "description": "Creates a reason to continue without making a promise the clip cannot deliver."
+    }
+  ],
+  "hard_rejections": [
+    "Invented counts, tools, results, or guarantees",
+    "A result claim contradicted by the clip payoff",
+    "A hook that omits both the topic and the viewer-relevant outcome",
+    "Clickbait phrased as certainty when the source only poses or tests a claim"
+  ],
+  "example": {
+    "source_claim": "People are making thousands of dollars each month in passive income by dropshipping products from AI-built Shopify stores.",
+    "accepted_hook": "Thousands Every Month With an AI Shopify Store?",
+    "rejected_hook": "Three Powerful Tools to Run Shopify Under $1",
+    "rejection_reason": "The selected section contains three rules, not three tools."
+  }
+}

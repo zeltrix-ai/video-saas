@@ -1,0 +1,323 @@
+{
+  "challenger": {
+    "run_id": "ffprobe-challenger.v1-1787572839816",
+    "system_id": "ffprobe-challenger.v1"
+  },
+  "champion": {
+    "run_id": "ffprobe-champion.v1-1787572839189",
+    "system_id": "ffprobe-champion.v1"
+  },
+  "critical_regressions": [],
+  "generated_at": "2026-08-24T12:00:41.300671Z",
+  "human_review": {
+    "required": false,
+    "review_count": 0,
+    "status": "not_required"
+  },
+  "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+  "promotion_gate": {
+    "critical_regression_count": 0,
+    "status": "pass"
+  },
+  "quality_delta": {
+    "pass_rate": 0.0,
+    "technical_correctness_mean": 0.0
+  },
+  "resource_delta": {
+    "cost_usd": 0.0,
+    "latency_p50_ms": -0.255,
+    "latency_p95_ms": -0.614,
+    "latency_p99_ms": -0.631,
+    "peak_memory_bytes": 0
+  },
+  "schema_version": "f40-comparison.v1",
+  "slice_deltas": {
+    "aspect_ratio=16:9": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.413,
+      "pass_rate_delta": 0.0
+    },
+    "aspect_ratio=1:1": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.458,
+      "pass_rate_delta": 0.0
+    },
+    "aspect_ratio=9:16": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.052,
+      "pass_rate_delta": 0.0
+    },
+    "audio_difficulty=clean": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.366,
+      "pass_rate_delta": 0.0
+    },
+    "audio_difficulty=mixed_speakers": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.458,
+      "pass_rate_delta": 0.0
+    },
+    "audio_difficulty=noisy": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.052,
+      "pass_rate_delta": 0.0
+    },
+    "audio_difficulty=silent": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.554,
+      "pass_rate_delta": 0.0
+    },
+    "duration_bucket=long_form": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.554,
+      "pass_rate_delta": 0.0
+    },
+    "duration_bucket=medium": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": 0.019,
+      "pass_rate_delta": 0.0
+    },
+    "duration_bucket=short": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.505,
+      "pass_rate_delta": 0.0
+    },
+    "duration_bucket=very_short": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.635,
+      "pass_rate_delta": 0.0
+    },
+    "language=bn": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.552,
+      "pass_rate_delta": 0.0
+    },
+    "language=en": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.335,
+      "pass_rate_delta": 0.0
+    },
+    "language=es": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.052,
+      "pass_rate_delta": 0.0
+    },
+    "language=none": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.554,
+      "pass_rate_delta": 0.0
+    },
+    "media_type=synthetic_dialogue": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.458,
+      "pass_rate_delta": 0.0
+    },
+    "media_type=synthetic_motion": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.635,
+      "pass_rate_delta": 0.0
+    },
+    "media_type=synthetic_product": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": 0.089,
+      "pass_rate_delta": 0.0
+    },
+    "media_type=synthetic_screenshare": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.552,
+      "pass_rate_delta": 0.0
+    },
+    "media_type=synthetic_silence": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.554,
+      "pass_rate_delta": 0.0
+    },
+    "media_type=synthetic_vertical": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.052,
+      "pass_rate_delta": 0.0
+    },
+    "niche=commentary": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.052,
+      "pass_rate_delta": 0.0
+    },
+    "niche=education": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.552,
+      "pass_rate_delta": 0.0
+    },
+    "niche=gaming": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.635,
+      "pass_rate_delta": 0.0
+    },
+    "niche=podcast": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.458,
+      "pass_rate_delta": 0.0
+    },
+    "niche=product": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": 0.089,
+      "pass_rate_delta": 0.0
+    },
+    "niche=unclear": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.554,
+      "pass_rate_delta": 0.0
+    },
+    "no_good_clip=false": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.322,
+      "pass_rate_delta": 0.0
+    },
+    "no_good_clip=true": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.554,
+      "pass_rate_delta": 0.0
+    },
+    "speaker_count=0": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.554,
+      "pass_rate_delta": 0.0
+    },
+    "speaker_count=1": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.287,
+      "pass_rate_delta": 0.0
+    },
+    "speaker_count=2": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.458,
+      "pass_rate_delta": 0.0
+    },
+    "split=test": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.232,
+      "pass_rate_delta": 0.0
+    },
+    "split=train": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.547,
+      "pass_rate_delta": 0.0
+    },
+    "split=validation": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.302,
+      "pass_rate_delta": 0.0
+    },
+    "visual_difficulty=dark_static": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.554,
+      "pass_rate_delta": 0.0
+    },
+    "visual_difficulty=fast_motion": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.635,
+      "pass_rate_delta": 0.0
+    },
+    "visual_difficulty=product_motion": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": 0.089,
+      "pass_rate_delta": 0.0
+    },
+    "visual_difficulty=screenshare": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.552,
+      "pass_rate_delta": 0.0
+    },
+    "visual_difficulty=speaker_grid": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.458,
+      "pass_rate_delta": 0.0
+    },
+    "visual_difficulty=vertical_bars": {
+      "challenger_pass_rate": 1.0,
+      "champion_pass_rate": 1.0,
+      "cost_usd_delta": 0.0,
+      "latency_ms_delta": -0.052,
+      "pass_rate_delta": 0.0
+    }
+  }
+}

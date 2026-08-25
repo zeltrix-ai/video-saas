@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "validation-report",
+      "path": "qa/runs/20260824-f41-quality-release-gates/t0-f41-static.txt",
+      "sha256": "A553BBCDB0B06B91D65C971D357ACA9101E7A4E9CCA65FF3F9B8DDFCBF892AA5"
+    },
+    {
+      "artifact_id": "unit-report",
+      "path": "qa/runs/20260824-f41-quality-release-gates/t1-f41-unit.txt",
+      "sha256": "F6820C44BE75664F45BD8825C7211734FFE2D3FBD6210466B06AB66D6A7B1F98"
+    },
+    {
+      "artifact_id": "artifact-audit",
+      "path": "qa/runs/20260824-f41-quality-release-gates/t2-f41-component.txt",
+      "sha256": "110121EDE2B694329B3EAA8E2C8F52C4F0A0DD0F59844E34E0E56131DB9644BB"
+    },
+    {
+      "artifact_id": "t3-report",
+      "path": "qa/runs/20260824-f41-quality-release-gates/t3-f41-workflow.txt",
+      "sha256": "45F4F9DC3B5FB0936970C60FD8A6566560A3B09F2DF85C7491CF9259C53B1BF8"
+    },
+    {
+      "artifact_id": "evaluation-result",
+      "path": "qa/runs/20260824-f41-quality-release-gates/f41-challenger-results.json",
+      "sha256": "E0624453E5E86F7F949420CBD1776754E80F1134EC206639AEC6BE60A0C900EA"
+    },
+    {
+      "artifact_id": "comparison-report",
+      "path": "qa/runs/20260824-f41-quality-release-gates/f41-comparison.json",
+      "sha256": "78230F089C53AF6AABB32A1EF589E7A9A91483953B6920F694DC09985CBE5867"
+    }
+  ],
+  "change_type": "backend_media",
+  "completed_at": "2026-08-24T14:58:33.508632Z",
+  "evidence_id": "f41-f41-gate-challenger.v1-1787583512749",
+  "feature_id": "F41",
+  "frozen_inputs": {
+    "manifest_path": "evals/manifests/f40-multi-niche-v1.json",
+    "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+    "registry_sha256": "16E7717DC179AE8895BCA355F1519F7920147EE8C5B47AF4D7A6C4C3D7C2AA09"
+  },
+  "human_review": {
+    "artifact_id": null,
+    "required": true,
+    "reviewer_ids": [],
+    "status": "missing"
+  },
+  "metrics": {
+    "artifact_link_valid_rate": 1.0,
+    "cost_usd": 0.0,
+    "critical_regression_count": 0,
+    "failure_slices": [],
+    "latency_ms": {
+      "p50": 6.646,
+      "p95": 11.456,
+      "p99": 12.465,
+      "total": 93.601
+    },
+    "peak_memory_bytes": 2142485,
+    "quality": {
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "schema_valid_rate": 1.0
+  },
+  "rollback_target": {
+    "path": "qa/runs/20260824-f41-quality-release-gates/database-pre-slice.sql",
+    "sha256": "1CE641F5A6B22BEBBA0C92B414F31F883AFB08972F28BEA3808C27BC4FE1866F"
+  },
+  "schema_version": "f41-quality-evidence-envelope.v1",
+  "started_at": "2026-08-24T14:58:32.74939Z",
+  "target_status": "implemented",
+  "tiers": {
+    "T0": {
+      "artifact_ids": [
+        "validation-report"
+      ],
+      "status": "pass"
+    },
+    "T1": {
+      "artifact_ids": [
+        "unit-report"
+      ],
+      "status": "pass"
+    },
+    "T2": {
+      "artifact_ids": [
+        "artifact-audit"
+      ],
+      "status": "pass"
+    },
+    "T3": {
+      "artifact_ids": [
+        "t3-report"
+      ],
+      "status": "pass"
+    }
+  }
+}

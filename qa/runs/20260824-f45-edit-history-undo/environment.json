@@ -1,0 +1,13 @@
+{
+  "schema_version": "qa-environment.v1",
+  "os": "Windows",
+  "timezone": "Asia/Dhaka",
+  "php": "8.2.12",
+  "mariadb": "10.4.32",
+  "python": "3.11.4",
+  "node": "24.13.0",
+  "powershell": "7.6.4",
+  "ffmpeg": "9.0-full_build-www.gyan.dev",
+  "database": "clip_saas",
+  "api_base": "http://127.0.0.1/takeclipps/api"
+}

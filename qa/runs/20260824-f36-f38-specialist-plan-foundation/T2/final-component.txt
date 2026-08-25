@@ -1,0 +1,75 @@
+test_all_frozen_files_hash_and_media_probes_match (test_f40_evaluation_corpus.FrozenEvaluationCorpusComponentTests.test_all_frozen_files_hash_and_media_probes_match) ... ok
+test_real_probe_runs_repeat_manifest_identity_and_compare (test_f40_evaluation_corpus.FrozenEvaluationCorpusComponentTests.test_real_probe_runs_repeat_manifest_identity_and_compare) ... ok
+test_corrupt_encrypted_empty_and_mismatched_documents_fail_closed (test_guideline_document_fixtures.GuidelineFixtureComponentTests.test_corrupt_encrypted_empty_and_mismatched_documents_fail_closed) ... ok
+test_frozen_manifest_hashes_match (test_guideline_document_fixtures.GuidelineFixtureComponentTests.test_frozen_manifest_hashes_match) ... ok
+test_hostile_document_text_remains_literal_data (test_guideline_document_fixtures.GuidelineFixtureComponentTests.test_hostile_document_text_remains_literal_data) ... ok
+test_supported_formats_extract_expected_text (test_guideline_document_fixtures.GuidelineFixtureComponentTests.test_supported_formats_extract_expected_text) ... ok
+test_audit_matches_frozen_pack_claims_without_parity_errors (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_audit_matches_frozen_pack_claims_without_parity_errors) ... ok
+test_every_niche_has_reasoning_profile_without_raw_hook_copy (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_every_niche_has_reasoning_profile_without_raw_hook_copy) ... ok
+test_family_definitions_have_required_reasoning_fields (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_family_definitions_have_required_reasoning_fields) ... ok
+test_frozen_source_hashes_match_manifest (test_hook_knowledge_artifacts.HookKnowledgeArtifactTests.test_frozen_source_hashes_match_manifest) ... ok
+test_database_policy_snapshot_matches_worker_policy (test_job_policy_database.JobPolicyDatabaseComponentTests.test_database_policy_snapshot_matches_worker_policy) ... ok
+test_stale_lease_is_a_typed_failure (test_job_runtime_component.JobRuntimeWorkerComponentTests.test_stale_lease_is_a_typed_failure) ... ok
+test_worker_exposes_lease_guarded_runtime_operations (test_job_runtime_component.JobRuntimeWorkerComponentTests.test_worker_exposes_lease_guarded_runtime_operations) ... ok
+test_current_catalog_is_not_ahead_of_frozen_baseline_index (test_quality_gate_reports.QualityGateReportComponentTests.test_current_catalog_is_not_ahead_of_frozen_baseline_index) ... ok
+test_known_pass_and_each_known_fail_report (test_quality_gate_reports.QualityGateReportComponentTests.test_known_pass_and_each_known_fail_report) ... ok
+test_cache_never_crosses_video_or_workspace_context (test_specialist_pipeline_component.SpecialistPipelineComponentTests.test_cache_never_crosses_video_or_workspace_context) ... ok
+test_compatible_release_snapshots_reuse_the_same_manifest_cache (test_specialist_pipeline_component.SpecialistPipelineComponentTests.test_compatible_release_snapshots_reuse_the_same_manifest_cache) ... ok
+test_optional_failure_is_visible_and_never_fabricated_complete (test_specialist_pipeline_component.SpecialistPipelineComponentTests.test_optional_failure_is_visible_and_never_fabricated_complete) ... ok
+test_required_failure_blocks_every_downstream_adapter (test_specialist_pipeline_component.SpecialistPipelineComponentTests.test_required_failure_blocks_every_downstream_adapter) ... ok
+test_typed_fakes_execute_in_contract_order_and_cache_exactly (test_specialist_pipeline_component.SpecialistPipelineComponentTests.test_typed_fakes_execute_in_contract_order_and_cache_exactly) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.277s
+
+OK
+COMMAND php tests/component/edit-plan-pipeline-database.php
+PASS all F36 and F38 stores are migrated · tables=8
+PASS specialist pipeline uses the authoritative F58 job type
+PASS specialist pipeline has complete F58 stage policies
+PASS every stage policy defines timeout attempts cancellation and resources
+PASS canonical schema declares immutable plan action execution and audit facts · triggers=3
+PASS phase-12 migrations are recorded exactly once
+PASS pipeline run context has no project video workspace leaks
+PASS persisted stage output has no video-context leaks
+PASS cache identities remain exact and scoped
+PASS edit-plan trusted context has no relationship leaks
+PASS plan side effects preserve F45 and F37 relationships
+11/11 F36/F38 database component checks passed
+COMMAND php tests/component/edit-history-database.php
+PASS all edit history columns are migrated · columns=10
+PASS draft and QA-reference stores exist
+PASS database behavior rejects committed-version rewrites
+PASS all versions have valid state and checksum
+PASS every edit has an exact current pointer
+PASS every non-root parent belongs to the same edit
+PASS stored F37 core context has no relationship leaks
+PASS all committed source kinds are distinguishable · source_kinds=6
+PASS QA references attach only to immutable versions
+PASS phase-10 migration is recorded once
+10/10 edit-history database component checks passed
+COMMAND php tests/component/release-monitoring-database.php
+PASS all F48 stores exist · tables=10
+PASS jobs runs edits and renders accept immutable lineage · columns=4
+PASS baseline pointer is authorized active and version-complete
+PASS snapshot creation is idempotent
+PASS promotion is pointer-locked idempotent and audited
+PASS new work uses challenger while old snapshot is unchanged
+PASS pause blocks only new work and recovery is explicit
+PASS rollback restores prior approved path for new work
+PASS pre-rollback snapshots retain original lineage
+PASS database blocks release snapshot rewrites
+PASS stale release pointer cannot overwrite
+PASS unauthorized member cannot view or mutate release controls
+PASS multi-input threshold becomes systemic
+PASS sensitive source content cannot enter telemetry
+PASS every control operation has immutable audit evidence · audit=4
+PASS phase11 migration recorded once
+16/16 release-monitoring database component checks passed
+COMMAND fresh-schema
+tables=8
+immutable_triggers=3
+job_types=1
+stage_policies=14
+result=PASS
+failed_commands=0

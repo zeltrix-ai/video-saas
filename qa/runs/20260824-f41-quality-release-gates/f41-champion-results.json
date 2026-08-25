@@ -1,0 +1,579 @@
+{
+  "adapter": "pyav-libav-ground-truth.v2",
+  "aggregate": {
+    "case_count": 6,
+    "cost_usd": 0.0,
+    "failed": 0,
+    "latency_ms": {
+      "p50": 5.65,
+      "p95": 13.509,
+      "p99": 14.897,
+      "total": 101.776
+    },
+    "pass_rate": 1.0,
+    "passed": 6,
+    "peak_memory_bytes": 2142485,
+    "technical_correctness_mean": 1.0
+  },
+  "cases": [
+    {
+      "case_id": "gaming-en-very-short",
+      "cost_usd": 0.0,
+      "creator_id": "synthetic-creator-001",
+      "latency_ms": 15.244,
+      "passed": true,
+      "probe": {
+        "actual": {
+          "duration_ms": 3000,
+          "has_audio": true,
+          "has_video": true,
+          "height": 180,
+          "orientation": "landscape",
+          "width": 320
+        },
+        "expected": {
+          "duration_ms": 3000,
+          "duration_tolerance_ms": 100,
+          "has_audio": true,
+          "has_video": true,
+          "no_good_clip": false,
+          "orientation": "landscape"
+        },
+        "failures": []
+      },
+      "slices": {
+        "aspect_ratio": "16:9",
+        "audio_difficulty": "clean",
+        "duration_bucket": "very_short",
+        "language": "en",
+        "media_type": "synthetic_motion",
+        "niche": "gaming",
+        "no_good_clip": false,
+        "speaker_count": 1,
+        "split": "train",
+        "visual_difficulty": "fast_motion"
+      },
+      "source_id": "synthetic-source-001",
+      "split": "train",
+      "technical_correctness": 1.0
+    },
+    {
+      "case_id": "podcast-en-two-speaker",
+      "cost_usd": 0.0,
+      "creator_id": "synthetic-creator-002",
+      "latency_ms": 4.609,
+      "passed": true,
+      "probe": {
+        "actual": {
+          "duration_ms": 12000,
+          "has_audio": true,
+          "has_video": true,
+          "height": 240,
+          "orientation": "square",
+          "width": 240
+        },
+        "expected": {
+          "duration_ms": 12000,
+          "duration_tolerance_ms": 100,
+          "has_audio": true,
+          "has_video": true,
+          "no_good_clip": false,
+          "orientation": "square"
+        },
+        "failures": []
+      },
+      "slices": {
+        "aspect_ratio": "1:1",
+        "audio_difficulty": "mixed_speakers",
+        "duration_bucket": "short",
+        "language": "en",
+        "media_type": "synthetic_dialogue",
+        "niche": "podcast",
+        "no_good_clip": false,
+        "speaker_count": 2,
+        "split": "train",
+        "visual_difficulty": "speaker_grid"
+      },
+      "source_id": "synthetic-source-002",
+      "split": "train",
+      "technical_correctness": 1.0
+    },
+    {
+      "case_id": "education-bn-screenshare",
+      "cost_usd": 0.0,
+      "creator_id": "synthetic-creator-003",
+      "latency_ms": 6.608,
+      "passed": true,
+      "probe": {
+        "actual": {
+          "duration_ms": 20000,
+          "has_audio": true,
+          "has_video": true,
+          "height": 180,
+          "orientation": "landscape",
+          "width": 320
+        },
+        "expected": {
+          "duration_ms": 20000,
+          "duration_tolerance_ms": 100,
+          "has_audio": true,
+          "has_video": true,
+          "no_good_clip": false,
+          "orientation": "landscape"
+        },
+        "failures": []
+      },
+      "slices": {
+        "aspect_ratio": "16:9",
+        "audio_difficulty": "clean",
+        "duration_bucket": "short",
+        "language": "bn",
+        "media_type": "synthetic_screenshare",
+        "niche": "education",
+        "no_good_clip": false,
+        "speaker_count": 1,
+        "split": "validation",
+        "visual_difficulty": "screenshare"
+      },
+      "source_id": "synthetic-source-003",
+      "split": "validation",
+      "technical_correctness": 1.0
+    },
+    {
+      "case_id": "commentary-es-noisy-vertical",
+      "cost_usd": 0.0,
+      "creator_id": "synthetic-creator-004",
+      "latency_ms": 4.692,
+      "passed": true,
+      "probe": {
+        "actual": {
+          "duration_ms": 45000,
+          "has_audio": true,
+          "has_video": true,
+          "height": 320,
+          "orientation": "portrait",
+          "width": 180
+        },
+        "expected": {
+          "duration_ms": 45000,
+          "duration_tolerance_ms": 100,
+          "has_audio": true,
+          "has_video": true,
+          "no_good_clip": false,
+          "orientation": "portrait"
+        },
+        "failures": []
+      },
+      "slices": {
+        "aspect_ratio": "9:16",
+        "audio_difficulty": "noisy",
+        "duration_bucket": "medium",
+        "language": "es",
+        "media_type": "synthetic_vertical",
+        "niche": "commentary",
+        "no_good_clip": false,
+        "speaker_count": 1,
+        "split": "validation",
+        "visual_difficulty": "vertical_bars"
+      },
+      "source_id": "synthetic-source-004",
+      "split": "validation",
+      "technical_correctness": 1.0
+    },
+    {
+      "case_id": "product-en-medium",
+      "cost_usd": 0.0,
+      "creator_id": "synthetic-creator-005",
+      "latency_ms": 8.303,
+      "passed": true,
+      "probe": {
+        "actual": {
+          "duration_ms": 60000,
+          "has_audio": true,
+          "has_video": true,
+          "height": 180,
+          "orientation": "landscape",
+          "width": 320
+        },
+        "expected": {
+          "duration_ms": 60000,
+          "duration_tolerance_ms": 100,
+          "has_audio": true,
+          "has_video": true,
+          "no_good_clip": false,
+          "orientation": "landscape"
+        },
+        "failures": []
+      },
+      "slices": {
+        "aspect_ratio": "16:9",
+        "audio_difficulty": "clean",
+        "duration_bucket": "medium",
+        "language": "en",
+        "media_type": "synthetic_product",
+        "niche": "product",
+        "no_good_clip": false,
+        "speaker_count": 1,
+        "split": "test",
+        "visual_difficulty": "product_motion"
+      },
+      "source_id": "synthetic-source-005",
+      "split": "test",
+      "technical_correctness": 1.0
+    },
+    {
+      "case_id": "unclear-none-long-silent",
+      "cost_usd": 0.0,
+      "creator_id": "synthetic-creator-006",
+      "latency_ms": 3.163,
+      "passed": true,
+      "probe": {
+        "actual": {
+          "duration_ms": 600000,
+          "has_audio": false,
+          "has_video": true,
+          "height": 90,
+          "orientation": "landscape",
+          "width": 160
+        },
+        "expected": {
+          "duration_ms": 600000,
+          "duration_tolerance_ms": 100,
+          "has_audio": false,
+          "has_video": true,
+          "no_good_clip": true,
+          "orientation": "landscape"
+        },
+        "failures": []
+      },
+      "slices": {
+        "aspect_ratio": "16:9",
+        "audio_difficulty": "silent",
+        "duration_bucket": "long_form",
+        "language": "none",
+        "media_type": "synthetic_silence",
+        "niche": "unclear",
+        "no_good_clip": true,
+        "speaker_count": 0,
+        "split": "test",
+        "visual_difficulty": "dark_static"
+      },
+      "source_id": "synthetic-source-006",
+      "split": "test",
+      "technical_correctness": 1.0
+    }
+  ],
+  "environment": {
+    "ffprobe": "ffprobe version 9.0-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "libav": {
+      "libavcodec": "62.28.102",
+      "libavdevice": "62.3.102",
+      "libavfilter": "11.14.102",
+      "libavformat": "62.12.102",
+      "libavutil": "60.26.102",
+      "libswresample": "6.3.102",
+      "libswscale": "9.5.102"
+    },
+    "os": "Windows-10-10.0.26200-SP0",
+    "pid": 34220,
+    "pyav": "18.1.0",
+    "python": "3.11.4"
+  },
+  "failures": [],
+  "generated_at": "2026-08-24T14:58:31.932149Z",
+  "manifest_id": "takeclipps-f40-multi-niche",
+  "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+  "manifest_version": "v1",
+  "run_id": "f41-gate-champion.v1-1787583511932",
+  "schema_version": "f40-evaluation-result.v1",
+  "slices": {
+    "aspect_ratio=16:9": {
+      "case_count": 4,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 8.329,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "aspect_ratio=1:1": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.609,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "aspect_ratio=9:16": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.692,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "audio_difficulty=clean": {
+      "case_count": 3,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 10.052,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "audio_difficulty=mixed_speakers": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.609,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "audio_difficulty=noisy": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.692,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "audio_difficulty=silent": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 3.163,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "duration_bucket=long_form": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 3.163,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "duration_bucket=medium": {
+      "case_count": 2,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 6.498,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "duration_bucket=short": {
+      "case_count": 2,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 5.608,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "duration_bucket=very_short": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 15.244,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "language=bn": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 6.608,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "language=en": {
+      "case_count": 3,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 9.385,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "language=es": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.692,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "language=none": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 3.163,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "media_type=synthetic_dialogue": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.609,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "media_type=synthetic_motion": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 15.244,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "media_type=synthetic_product": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 8.303,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "media_type=synthetic_screenshare": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 6.608,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "media_type=synthetic_silence": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 3.163,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "media_type=synthetic_vertical": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.692,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "niche=commentary": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.692,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "niche=education": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 6.608,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "niche=gaming": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 15.244,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "niche=podcast": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.609,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "niche=product": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 8.303,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "niche=unclear": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 3.163,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "no_good_clip=false": {
+      "case_count": 5,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 7.891,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "no_good_clip=true": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 3.163,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "speaker_count=0": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 3.163,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "speaker_count=1": {
+      "case_count": 4,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 8.712,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "speaker_count=2": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.609,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "split=test": {
+      "case_count": 2,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 5.733,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "split=train": {
+      "case_count": 2,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 9.927,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "split=validation": {
+      "case_count": 2,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 5.65,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "visual_difficulty=dark_static": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 3.163,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "visual_difficulty=fast_motion": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 15.244,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "visual_difficulty=product_motion": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 8.303,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "visual_difficulty=screenshare": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 6.608,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "visual_difficulty=speaker_grid": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.609,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    },
+    "visual_difficulty=vertical_bars": {
+      "case_count": 1,
+      "cost_usd": 0.0,
+      "mean_latency_ms": 4.692,
+      "pass_rate": 1.0,
+      "technical_correctness_mean": 1.0
+    }
+  },
+  "system_id": "f41-gate-champion.v1"
+}

@@ -1,0 +1,10 @@
+{
+  "t0":{"product_specs":[7,7],"f40_static":[15,15],"guideline":[20,20],"project":[22,22],"video_context":[26,26],"confirmed_fixes":[11,11],"foundation":[17,17],"javascript":[1,1],"php_lint":[37,37],"python_compile":[4,4],"json_parse":[12,12],"powershell_parse":[2,2]},
+  "t1":{"php":[6,6],"python":[40,40],"f40_python":[11,11]},
+  "t2":{"python":[10,10],"f40_actual_media":[2,2],"mysql_tables":[99,99]},
+  "t3":{"f40":[8,8],"video_context":[27,27],"guideline":[28,28],"project_management":[25,25],"project_concurrency":[5,5]},
+  "champion":{"cases":6,"passed":6,"failed":0,"pass_rate":1.0,"latency_ms":{"p50":72.635,"p95":82.654,"p99":84.935,"total":486.964},"peak_memory_bytes":2142485,"cost_usd":0.0},
+  "challenger":{"cases":6,"passed":6,"failed":0,"pass_rate":1.0,"latency_ms":{"p50":69.115,"p95":77.442,"p99":77.992,"total":459.231},"peak_memory_bytes":2142485,"cost_usd":0.0},
+  "comparison":{"slice_count":41,"critical_regressions":0,"human_review":"not_required-objective","gate":"pass"},
+  "final_failures":0
+}

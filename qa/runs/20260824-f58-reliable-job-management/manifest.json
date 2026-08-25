@@ -1,0 +1,21 @@
+{
+  "run_id": "20260824-f58-reliable-job-management",
+  "feature_id": "F58",
+  "started_at": "2026-08-24T00:00:00+06:00",
+  "hypothesis": "A single deterministic lease-guarded job runtime will satisfy F58 T0-T3 without regressing verified features.",
+  "frozen_inputs": {
+    "f58_spec": {"path": "docs/product/features/F58-reliable-job-management.md", "sha256": "4C4B29E47BBD673BBF151D197250C5843D74EBDB0A80290E37E446C557AE090B"},
+    "f40_manifest": {"path": "evals/manifests/f40-multi-niche-v1.json", "sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E"},
+    "f41_registry": {"path": "qa/gates/quality-gate-registry.v1.json", "sha256": "16E7717DC179AE8895BCA355F1519F7920147EE8C5B47AF4D7A6C4C3D7C2AA09"},
+    "job_cases": {"path": "tests/fixtures/f58/job-runtime-cases.v1.json", "sha256": "F4AC1449656024315C84AE9F13F953D2C7A47BD3D8C4929BB47CF9BE60F9DE40"}
+  },
+  "baseline": {
+    "schema_sha256": "C737E855F3999E3B060F223FE0C8531762DD21D43C710623F3B891EF7D44663E",
+    "worker_sha256": "CCB58BC4583A1E798B68CEF6001C428ECA3BE36F251598669BDA0D86F0953E4D",
+    "jobs_api_sha256": "B8B458ED85F07B87CB5A1C915889A4A4A0E88AF01DE2E75D9C31090D5EA8184F",
+    "database_dump": "baseline/clip_saas-pre-f58.sql",
+    "database_dump_sha256": "F1DDDCC9A735F13807DBA77E2206D49E3D943869910CE52C49CB478FECC4F3FE"
+  },
+  "required_tiers": ["T0", "T1", "T2", "T3"],
+  "t5_t6_claimed": false
+}

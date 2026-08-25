@@ -1,0 +1,246 @@
+{
+  "aggregate": {
+    "cases": 6,
+    "cost_usd": 0.0,
+    "failed": 0,
+    "latency_ms_mean": 15.639,
+    "latency_ms_p95": 15.902,
+    "latency_ms_total": 114.761,
+    "passed": 6,
+    "peak_memory_bytes": 1732597
+  },
+  "cases": [
+    {
+      "case_id": "gaming-en-very-short",
+      "compatible_cache_reused": true,
+      "duration_bucket": "very_short",
+      "language": "en",
+      "latency_ms": 15.894,
+      "media_type": "synthetic_motion",
+      "niche": "gaming",
+      "no_good_clip": false,
+      "optional_failure_visible": true,
+      "passed": true,
+      "quality_claim": "not_assessed_by_contract_fake",
+      "required_failure_blocked": true,
+      "stage_lineage_complete": true
+    },
+    {
+      "case_id": "podcast-en-two-speaker",
+      "compatible_cache_reused": true,
+      "duration_bucket": "short",
+      "language": "en",
+      "latency_ms": 15.902,
+      "media_type": "synthetic_dialogue",
+      "niche": "podcast",
+      "no_good_clip": false,
+      "optional_failure_visible": true,
+      "passed": true,
+      "quality_claim": "not_assessed_by_contract_fake",
+      "required_failure_blocked": true,
+      "stage_lineage_complete": true
+    },
+    {
+      "case_id": "education-bn-screenshare",
+      "compatible_cache_reused": true,
+      "duration_bucket": "short",
+      "language": "bn",
+      "latency_ms": 15.771,
+      "media_type": "synthetic_screenshare",
+      "niche": "education",
+      "no_good_clip": false,
+      "optional_failure_visible": true,
+      "passed": true,
+      "quality_claim": "not_assessed_by_contract_fake",
+      "required_failure_blocked": true,
+      "stage_lineage_complete": true
+    },
+    {
+      "case_id": "commentary-es-noisy-vertical",
+      "compatible_cache_reused": true,
+      "duration_bucket": "medium",
+      "language": "es",
+      "latency_ms": 15.381,
+      "media_type": "synthetic_vertical",
+      "niche": "commentary",
+      "no_good_clip": false,
+      "optional_failure_visible": true,
+      "passed": true,
+      "quality_claim": "not_assessed_by_contract_fake",
+      "required_failure_blocked": true,
+      "stage_lineage_complete": true
+    },
+    {
+      "case_id": "product-en-medium",
+      "compatible_cache_reused": true,
+      "duration_bucket": "medium",
+      "language": "en",
+      "latency_ms": 15.536,
+      "media_type": "synthetic_product",
+      "niche": "product",
+      "no_good_clip": false,
+      "optional_failure_visible": true,
+      "passed": true,
+      "quality_claim": "not_assessed_by_contract_fake",
+      "required_failure_blocked": true,
+      "stage_lineage_complete": true
+    },
+    {
+      "case_id": "unclear-none-long-silent",
+      "compatible_cache_reused": true,
+      "duration_bucket": "long_form",
+      "language": "none",
+      "latency_ms": 15.349,
+      "media_type": "synthetic_silence",
+      "niche": "unclear",
+      "no_good_clip": true,
+      "optional_failure_visible": true,
+      "passed": true,
+      "quality_claim": "not_assessed_by_contract_fake",
+      "required_failure_blocked": true,
+      "stage_lineage_complete": true
+    }
+  ],
+  "evaluation_scope": "contract_resource_and_failure_slices",
+  "fixture_provenance": "F40 synthetic CC0 fixtures; media checksums reverified",
+  "human_review": {
+    "reason": "No production prompt, model, retrieval, ranking output, or renderer policy changed; this run makes no subjective quality claim.",
+    "status": "not_required"
+  },
+  "manifest_path": "evals/manifests/f40-multi-niche-v1.json",
+  "manifest_sha256": "1A192BD91895D12F591A436708EEEE636F705B6D7585C05413F42B5EAA459E4E",
+  "promotion_scope": "T0-T3 functional implementation only; this technical T4 does not confer Evaluated or Production-ready status",
+  "schema_version": "f36-f38-technical-evaluation.v1",
+  "slices": {
+    "duration_bucket:long_form": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.349
+    },
+    "duration_bucket:medium": {
+      "cases": 2,
+      "failed": 0,
+      "latency_ms_mean": 15.459
+    },
+    "duration_bucket:short": {
+      "cases": 2,
+      "failed": 0,
+      "latency_ms_mean": 15.836
+    },
+    "duration_bucket:very_short": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.894
+    },
+    "language:bn": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.771
+    },
+    "language:en": {
+      "cases": 3,
+      "failed": 0,
+      "latency_ms_mean": 15.777
+    },
+    "language:es": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.381
+    },
+    "language:none": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.349
+    },
+    "media_type:synthetic_dialogue": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.902
+    },
+    "media_type:synthetic_motion": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.894
+    },
+    "media_type:synthetic_product": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.536
+    },
+    "media_type:synthetic_screenshare": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.771
+    },
+    "media_type:synthetic_silence": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.349
+    },
+    "media_type:synthetic_vertical": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.381
+    },
+    "niche:commentary": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.381
+    },
+    "niche:education": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.771
+    },
+    "niche:gaming": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.894
+    },
+    "niche:podcast": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.902
+    },
+    "niche:product": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.536
+    },
+    "niche:unclear": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.349
+    },
+    "no_good_clip:false": {
+      "cases": 5,
+      "failed": 0,
+      "latency_ms_mean": 15.697
+    },
+    "no_good_clip:true": {
+      "cases": 1,
+      "failed": 0,
+      "latency_ms_mean": 15.349
+    }
+  },
+  "system": {
+    "adapter": "deterministic-contract-fake.v1",
+    "edit_plan_schema_version": "edit-plan.v1",
+    "pipeline_definition_version": "specialist-pipeline.v1",
+    "real_qwen_exercised": false,
+    "real_qwen_quality_claimed": false,
+    "stage_components": {
+      "candidate_ranking": "cliprank-rules.v1",
+      "deterministic_rendering": "ffmpeg.application-configured.v1",
+      "evidence_normalization": "evidence-normalizer.v1",
+      "media_probe": "ffprobe.application-configured.v1",
+      "preprocessing": "media-preprocessor.v1",
+      "qa_handoff": "clipguard-handoff.v1",
+      "qwen_synthesis": "qwen3-vl:2b-instruct",
+      "speaker_diarization": "speaker-diarizer.optional.v1",
+      "structured_edit_planning": "edit-plan.v1",
+      "transcription": "faster-whisper.small-en",
+      "visual_analysis": "opencv-visual.v1"
+    }
+  }
+}
